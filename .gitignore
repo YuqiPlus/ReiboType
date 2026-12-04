@@ -1,0 +1,6 @@
+# Windows build outputs
+*.exe
+*.pdb
+/bin/
+/obj/
+/icon-preview.png

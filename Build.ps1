@@ -14,10 +14,10 @@ $references = @(
 
 $launcherPath = Join-Path $PSScriptRoot 'ReiboType.exe'
 $iconPath = Join-Path $PSScriptRoot 'ReiboType.ico'
-$sources = 'Practice.cs', 'KeyboardGuide.cs', 'AnnotatedPassage.cs', 'LanguageReadings.cs' | ForEach-Object {
+$sources = 'Practice.cs', 'KeyboardGuide.cs', 'AnnotatedPassage.cs', 'LanguageReadings.cs', 'MaterialContent.cs', 'MaterialImport.cs' | ForEach-Object {
     Join-Path $PSScriptRoot $_
 }
-$resources = 'Practice.xaml', 'Pinyin.txt', 'Pinyin.LICENSE.txt', 'JapaneseReadings.tsv.gz', 'JapaneseReadings.LICENSE.txt' | ForEach-Object {
+$resources = 'Practice.xaml', 'Reibo.png', 'Pinyin.txt', 'Pinyin.LICENSE.txt', 'JapaneseReadings.tsv.gz', 'JapaneseReadings.LICENSE.txt', 'material-template.json' | ForEach-Object {
     '/resource:' + (Join-Path $PSScriptRoot $_) + ',' + $_
 }
 & (Join-Path $frameworkDir 'csc.exe') /nologo /target:winexe /platform:anycpu /optimize+ /codepage:65001 "/win32icon:$iconPath" "/out:$launcherPath" @resources @references @sources

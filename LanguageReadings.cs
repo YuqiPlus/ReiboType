@@ -17,11 +17,24 @@ namespace QiaoZi
 
         public static string Code(PracticeLanguage language) { return Codes[(int)language]; }
 
+        public static bool TryFromCode(string code, out PracticeLanguage language)
+        {
+            int index = String.IsNullOrWhiteSpace(code) ? -1 : Array.IndexOf(Codes, code.Trim().ToLowerInvariant());
+            language = (PracticeLanguage)index;
+            return index >= 0;
+        }
+
+        public static bool NeedsWordSpace(PracticeLanguage language, string previous, string next)
+        {
+            return (language == PracticeLanguage.Korean || language == PracticeLanguage.English) &&
+                !Char.IsWhiteSpace(previous[previous.Length - 1]) && !Char.IsWhiteSpace(next[0]);
+        }
+
         public static PracticeLanguage ForArticle(Article article)
         {
-            int index = Array.IndexOf(Codes, article.Language);
-            if (index >= 0)
-                return (PracticeLanguage)index;
+            PracticeLanguage language;
+            if (TryFromCode(article.Language, out language))
+                return language;
 
             bool han = false;
             foreach (char character in article.Body)
@@ -69,6 +82,11 @@ namespace QiaoZi
         {
             return (value >= '\uAC00' && value <= '\uD7A3') ||
                 (value >= '\u1100' && value <= '\u11FF') || (value >= '\u3131' && value <= '\u318E');
+        }
+
+        public static bool IsWordSpace(string character)
+        {
+            return character != null && character.Length == 1 && Char.GetUnicodeCategory(character, 0) == UnicodeCategory.SpaceSeparator;
         }
 
         public static string ForCharacter(char value)
@@ -129,44 +147,44 @@ namespace QiaoZi
         };
         private static readonly Onset[] Liaison =
         {
-            Onset.Silent, Onset.G, Onset.Kk, Onset.S, Onset.N, Onset.J, Onset.N, Onset.D, Onset.R, Onset.G,
-            Onset.M, Onset.B, Onset.S, Onset.T, Onset.P, Onset.R, Onset.M, Onset.B, Onset.S, Onset.S,
+            Onset.Silent, Onset.G, Onset.Kk, Onset.Ss, Onset.N, Onset.J, Onset.N, Onset.D, Onset.R, Onset.G,
+            Onset.M, Onset.B, Onset.Ss, Onset.T, Onset.P, Onset.R, Onset.M, Onset.B, Onset.Ss, Onset.S,
             Onset.Ss, Onset.Silent, Onset.J, Onset.Ch, Onset.K, Onset.T, Onset.P, Onset.Silent
         };
 
-        public static string[] ForPassage(string[] characters)
+        public static string[] ForPassage(string[] characters, IList<int> captionEnds = null)
         {
             var readings = new string[characters.Length];
-            int start = 0;
-            while (start < characters.Length)
+            var syllables = new Syllable[characters.Length];
+            int previous = -1, caption = 0;
+            for (int i = 0; i < characters.Length; i++)
             {
-                if (!IsSyllable(characters[start]))
-                {
-                    start++;
-                    continue;
-                }
-
-                int end = start + 1;
-                while (end < characters.Length && IsSyllable(characters[end]))
-                    end++;
-                var syllables = new Syllable[end - start];
-                for (int i = start; i < end; i++)
+                if (IsSyllable(characters[i]))
                 {
                     int value = characters[i][0] - '\uAC00';
-                    syllables[i - start] = new Syllable
+                    syllables[i] = new Syllable
                     {
                         First = (Onset)(value / 588), Vowel = value / 28 % 21, Last = (Coda)(value % 28)
                     };
+                    if (previous >= 0)
+                        Link(ref syllables[previous], ref syllables[i], characters[previous][0], characters[i][0], i > previous + 1);
+                    previous = i;
                 }
-                for (int i = 0; i + 1 < syllables.Length; i++)
-                    Link(ref syllables[i], ref syllables[i + 1]);
-                for (int i = 0; i < syllables.Length; i++)
+                else if (!KoreanKeys.IsWordSpace(characters[i]))
+                    previous = -1;
+                if (captionEnds != null && caption < captionEnds.Count && i == captionEnds[caption])
                 {
-                    Syllable syllable = syllables[i];
-                    string first = syllable.Lateral ? "l" : OnsetLetters[(int)syllable.First];
-                    readings[start + i] = first + VowelLetters[syllable.Vowel] + Ending(WordFinal[(int)syllable.Last]);
+                    previous = -1;
+                    caption++;
                 }
-                start = end;
+            }
+            for (int i = 0; i < characters.Length; i++)
+            {
+                if (!IsSyllable(characters[i]))
+                    continue;
+                Syllable syllable = syllables[i];
+                string first = syllable.Lateral ? "l" : OnsetLetters[(int)syllable.First];
+                readings[i] = first + VowelLetters[syllable.Vowel] + Ending(FinalSound(syllable.Last, characters[i][0]));
             }
             return readings;
         }
@@ -176,20 +194,22 @@ namespace QiaoZi
             return character.Length == 1 && character[0] >= '\uAC00' && character[0] <= '\uD7A3';
         }
 
-        private static void Link(ref Syllable left, ref Syllable right)
+        private static void Link(ref Syllable left, ref Syllable right, char writtenLeft, char writtenRight, bool wordBreak)
         {
             if (left.Last == Coda.None)
                 return;
 
             if (right.First == Onset.Silent)
             {
-                if (left.Last == Coda.Ng)
+                if (InsertsN(writtenLeft, writtenRight, right.Vowel, wordBreak))
+                    right.First = Onset.N;
+                else
+                {
+                    bool lexical = wordBreak || writtenRight == '옷' || writtenRight == '없' ||
+                        (writtenRight == '있' && writtenLeft != '맛' && writtenLeft != '멋');
+                    LinkToVowel(ref left, ref right, writtenLeft, lexical);
                     return;
-                right.First = Liaison[(int)left.Last];
-                if (right.Vowel == 20 && (left.Last == Coda.D || left.Last == Coda.T))
-                    right.First = left.Last == Coda.D ? Onset.J : Onset.Ch;
-                left.Last = RetainedCoda(left.Last);
-                return;
+                }
             }
 
             if (left.Last == Coda.H || left.Last == Coda.Nh || left.Last == Coda.Lh)
@@ -202,17 +222,23 @@ namespace QiaoZi
                         right.First = Onset.T;
                     else if (right.First == Onset.J)
                         right.First = Onset.Ch;
+                    else
+                        right.First = Onset.Ss;
                     left.Last = left.Last == Coda.Nh ? Coda.N : left.Last == Coda.Lh ? Coda.L : Coda.None;
+                    return;
                 }
             }
 
-            if (left.Last == Coda.D && right.First == Onset.H && right.Vowel == 20)
+            if (!wordBreak && left.Last == Coda.Lg && right.First == Onset.G)
             {
-                left.Last = Coda.None;
-                right.First = Onset.Ch;
+                left.Last = Coda.L;
+                right.First = Onset.Kk;
+                return;
             }
 
-            Coda ending = left.Last == Coda.Lg && right.First == Onset.G ? Coda.L : WordFinal[(int)left.Last];
+            Coda ending = FinalSound(left.Last, writtenLeft);
+            if (right.First == Onset.H && Aspirate(ref left, ref right, ending, wordBreak))
+                return;
             if ((ending == Coda.L && (right.First == Onset.R || right.First == Onset.N)) ||
                 (ending == Coda.N && right.First == Onset.R))
             {
@@ -232,8 +258,86 @@ namespace QiaoZi
                     else if (ending == Coda.T)
                         ending = Coda.N;
                 }
+                else if (ending == Coda.K || ending == Coda.T || ending == Coda.P)
+                {
+                    switch (right.First)
+                    {
+                        case Onset.G: right.First = Onset.Kk; break;
+                        case Onset.D: right.First = Onset.Tt; break;
+                        case Onset.B: right.First = Onset.Pp; break;
+                        case Onset.S: right.First = Onset.Ss; break;
+                        case Onset.J: right.First = Onset.Jj; break;
+                    }
+                }
             }
             left.Last = ending;
+        }
+
+        private static Coda FinalSound(Coda ending, char written)
+        {
+            return written == '밟' && ending == Coda.Lb ? Coda.P : WordFinal[(int)ending];
+        }
+
+        private static void LinkToVowel(ref Syllable left, ref Syllable right, char writtenLeft, bool lexical)
+        {
+            if (left.Last == Coda.Ng)
+                return;
+            // A following particle takes the released coda. A separate lexical word takes
+            // its neutralized sound (꽃이 [꼬치], 꽃 위 [꼬뒤]).
+            if (lexical)
+            {
+                Coda final = FinalSound(left.Last, writtenLeft);
+                switch (final)
+                {
+                    case Coda.K: right.First = Onset.G; break;
+                    case Coda.T: right.First = Onset.D; break;
+                    case Coda.P: right.First = Onset.B; break;
+                    default: right.First = Liaison[(int)final]; break;
+                }
+                left.Last = Coda.None;
+                return;
+            }
+            right.First = Liaison[(int)left.Last];
+            if (right.Vowel == 20 && (left.Last == Coda.D || left.Last == Coda.T || left.Last == Coda.Lt))
+                right.First = left.Last == Coda.D ? Onset.J : Onset.Ch;
+            left.Last = RetainedCoda(left.Last);
+        }
+
+        private static bool InsertsN(char left, char right, int vowel, bool wordBreak)
+        {
+            // Common lexical compounds with an internal word boundary, e.g. 깻잎, 색연필, 담요.
+            if (right == '잎' || (left == '색' && right == '연') || (left == '담' && right == '요'))
+                return true;
+            // In connected speech two words may form a single phrase: 한 일, 옷 입다, 할 일.
+            // 있다 uses ordinary liaison, including after a written space.
+            return wordBreak && right != '있' && (vowel == 20 || vowel == 2 || vowel == 6 || vowel == 12 || vowel == 17);
+        }
+
+        private static bool Aspirate(ref Syllable left, ref Syllable right, Coda ending, bool wordBreak)
+        {
+            Coda retained = Coda.None;
+            if (!wordBreak && right.Vowel == 20)
+            {
+                switch (left.Last)
+                {
+                    case Coda.Nj: retained = Coda.N; ending = Coda.T; break;
+                    case Coda.Lg: retained = Coda.L; ending = Coda.K; break;
+                    case Coda.Lb:
+                    case Coda.Lp: retained = Coda.L; ending = Coda.P; break;
+                }
+            }
+            if (ending == Coda.K)
+                right.First = Onset.K;
+            else if (ending == Coda.P)
+                right.First = Onset.P;
+            else if (ending == Coda.T)
+                right.First = !wordBreak && right.Vowel == 20 &&
+                    (left.Last == Coda.D || left.Last == Coda.T || left.Last == Coda.J || left.Last == Coda.Ch || left.Last == Coda.Nj)
+                    ? Onset.Ch : Onset.T;
+            else
+                return false;
+            left.Last = retained;
+            return true;
         }
 
         private static Coda RetainedCoda(Coda ending)
@@ -271,6 +375,18 @@ namespace QiaoZi
 
     internal static class JapaneseReading
     {
+        public struct RomajiBoundary
+        {
+            public readonly int KanaEnd;
+            public readonly int KeyEnd;
+
+            public RomajiBoundary(int kanaEnd, int keyEnd)
+            {
+                KanaEnd = kanaEnd;
+                KeyEnd = keyEnd;
+            }
+        }
+
         private static readonly Lazy<Dictionary<string, string>> Dictionary =
             new Lazy<Dictionary<string, string>>(LoadDictionary);
         private static readonly Dictionary<string, string> Kana = CreateKanaTable();
@@ -281,42 +397,42 @@ namespace QiaoZi
                 (letter >= '\uFF66' && letter <= '\uFF9F');
         }
 
-        public static int Segment(string[] characters, int start, out string keys, out ReadingSpan[] ruby)
+        public static int Segment(string[] characters, int start, int limit, out string reading, out ReadingSpan[] ruby)
         {
             ruby = new ReadingSpan[0];
             string first = characters[start];
             char letter = first[0];
             if (letter >= '\u3400' && letter <= '\u9fff')
             {
-                int longest = Math.Min(14, characters.Length - start);
+                int longest = Math.Min(14, limit - start);
                 for (int length = longest; length > 0; length--)
                 {
-                    string reading;
-                    if (Dictionary.Value.TryGetValue(String.Join("", characters, start, length), out reading))
+                    string wordReading;
+                    if (Dictionary.Value.TryGetValue(String.Join("", characters, start, length), out wordReading))
                     {
-                        keys = Romaji(reading, false);
-                        ruby = AlignRuby(characters, start, length, ToHiragana(reading));
+                        reading = ToHiragana(wordReading);
+                        ruby = AlignRuby(characters, start, length, reading);
                         return length;
                     }
                 }
-                keys = null;
+                reading = null;
                 return 1;
             }
 
             int count = 1;
             if (!IsKana(letter))
             {
-                keys = null;
+                reading = null;
                 return count;
             }
 
             string kana = ToHiragana(first);
-            if (kana == "っ" && start + count < characters.Length && IsKana(characters[start + count][0]))
+            if (kana == "っ" && start + count < limit && IsKana(characters[start + count][0]))
             {
                 kana += ToHiragana(characters[start + count]);
                 count++;
             }
-            if (start + count < characters.Length && IsKana(characters[start + count][0]))
+            if (start + count < limit && IsKana(characters[start + count][0]))
             {
                 string next = ToHiragana(characters[start + count]);
                 string last = kana.Substring(kana.Length - 1);
@@ -326,7 +442,7 @@ namespace QiaoZi
                     count++;
                 }
             }
-            keys = Romaji(kana, false);
+            reading = kana;
             return count;
         }
 
@@ -362,7 +478,42 @@ namespace QiaoZi
             return read == reading.Length ? labels.ToArray() : new ReadingSpan[0];
         }
 
-        public static string Romaji(string value, bool allowLatin)
+        // Split the printed word only where both a written base and a complete key group end.
+        // A shared kanji reading, a digraph, or a doubled consonant stays together.
+        public static int[] AlignKeyEnds(string[] characters, int start, int length, ReadingSpan[] ruby,
+            List<RomajiBoundary> boundaries)
+        {
+            var ends = new int[length];
+            int writtenEnd = 0, kanaEnd = 0;
+            int label = 0, group = 0;
+            while (writtenEnd < length && group < boundaries.Count)
+            {
+                if (label < ruby.Length && ruby[label].Start == writtenEnd)
+                {
+                    kanaEnd += ruby[label].Text.Length;
+                    writtenEnd += ruby[label].Length;
+                    label++;
+                }
+                else if (IsKana(characters[start + writtenEnd][0]))
+                {
+                    kanaEnd += ToHiragana(characters[start + writtenEnd]).Length;
+                    writtenEnd++;
+                }
+                else
+                    break;
+
+                while (group < boundaries.Count && boundaries[group].KanaEnd < kanaEnd)
+                    group++;
+                if (group < boundaries.Count && boundaries[group].KanaEnd == kanaEnd)
+                {
+                    ends[writtenEnd - 1] = boundaries[group].KeyEnd;
+                    group++;
+                }
+            }
+            return ends;
+        }
+
+        public static string Romaji(string value, bool allowLatin, List<RomajiBoundary> boundaries = null)
         {
             string kana = ToHiragana(value);
             var keys = new StringBuilder();
@@ -375,9 +526,11 @@ namespace QiaoZi
                     string next;
                     if (i + 1 < kana.Length && Kana.TryGetValue(kana[i + 1].ToString(), out next) &&
                         "aeioun".IndexOf(next[0]) < 0)
+                    {
                         keys.Append(next[0]);
-                    else
-                        keys.Append("xtu");
+                        continue;
+                    }
+                    keys.Append("xtu");
                 }
                 else if (i + 1 < kana.Length && Kana.TryGetValue(kana.Substring(i, 2), out reading))
                 {
@@ -392,6 +545,8 @@ namespace QiaoZi
                     keys.Append(Char.ToLowerInvariant(kana[i]));
                 else
                     return null;
+                if (boundaries != null)
+                    boundaries.Add(new RomajiBoundary(i + 1, keys.Length));
             }
             return keys.ToString();
         }

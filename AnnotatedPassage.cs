@@ -64,33 +64,52 @@ namespace QiaoZi
 
     internal sealed class AnnotatedPassage : FrameworkElement
     {
+        internal static readonly FontFamily JapaneseFontFamily = new FontFamily("Noto Sans JP, Yu Gothic, Meiryo");
+        internal static readonly FontWeight JapaneseTextWeight = FontWeights.Medium;
+        private static readonly Typeface JapaneseGlyphFace = new Typeface(JapaneseFontFamily,
+            FontStyles.Normal, JapaneseTextWeight, FontStretches.Normal);
+        private static readonly Typeface JapaneseReadingFace = new Typeface(JapaneseFontFamily,
+            FontStyles.Normal, FontWeights.Normal, FontStretches.Normal);
         private const double BaseLineHeight = 65;
         private const double ReadingHeight = 18;
         private const double TopInset = 3;
         private const double KeyBandOffset = 33;
         private const double KeyBandHeight = 23;
-        private const double TranslationOffset = KeyBandOffset + KeyBandHeight + 5;
         private const double TranslationIndent = 39;
-        private const double LetterGap = 1;
+        private const double KeyGroupGap = 3;
+        private const double ReadingGap = 1.5;
+        private const double KoreanWordSpace = 12;
         private static readonly Typeface KeyFace = new Typeface(new FontFamily("Consolas, Microsoft YaHei UI"),
             FontStyles.Normal, FontWeights.SemiBold, FontStretches.Normal);
         private static readonly Brush Ink = Color("#0F1115");
         private static readonly Brush HintInk = Color("#61666B");
-        private static readonly Brush KeyBandFill = Color("#F5F7FA");
         private static readonly Typeface TranslationFace = new Typeface("Microsoft YaHei UI, Microsoft YaHei");
         private static readonly Brush TranslationInk = Color("#81858C");
         private static readonly Brush ReadingInk = Color("#61666B");
-        private static readonly Brush Correct = Color("#22C55E");
-        private static readonly Brush CorrectFill = Color("#E6FAED");
-        private static readonly Brush Active = Color("#4176E6");
-        private static readonly Brush ActiveFill = Color("#E4EDFD");
-        private static readonly Brush CursorFill = Color("#EDF3FE");
-        private static readonly Pen CursorOutline = new Pen(Color("#5686FE"), 1);
-        private static readonly Brush Error = Color("#EC1313");
-        private static readonly Brush ErrorFill = Color("#FEE2E2");
-        private static readonly Brush PreviewInk = Color("#5686FE");
-        private static readonly Brush PreviewFill = Color("#EDF3FE");
-        private static readonly Brush LatestKeyFill = Color("#4176E6");
+        private static readonly KeyStroke EditPinyin = new KeyStroke(Key.Back, "⌫");
+        private readonly Brush keyBandFill;
+        private readonly Brush correctInk;
+        private readonly Brush correctFill;
+        private readonly Brush accent;
+        private readonly Brush accentPale;
+        private readonly Brush accentSelected;
+        private readonly Pen cursorOutline;
+        private readonly Brush errorInk;
+        private readonly Brush errorFill;
+
+        public AnnotatedPassage(ResourceDictionary theme)
+        {
+            keyBandFill = (Brush)theme["Hover"];
+            correctInk = (Brush)theme["Success"];
+            correctFill = (Brush)theme["SuccessPale"];
+            accent = (Brush)theme["Accent"];
+            accentPale = (Brush)theme["AccentPale"];
+            accentSelected = (Brush)theme["AccentSelected"];
+            cursorOutline = new Pen((Brush)theme["AccentOutline"], 1);
+            cursorOutline.Freeze();
+            errorInk = (Brush)theme["Danger"];
+            errorFill = (Brush)theme["DangerPale"];
+        }
 
         private sealed class Cell
         {
@@ -99,13 +118,34 @@ namespace QiaoZi
             public string Character;
             public string Glyph;
             public KeyStroke[] Keys;
+            public double[] KeyOffsets;
             public ReadingSpan[] Readings;
-            public double Width;
-            public double HintWidth;
+            public double[] ReadingOffsets;
+            public DisplaySpan[] Spans;
             public int Row;
-            public double Left;
             public string Translation;
+            public bool EndsLine;
             public bool IsSentenceSeparator;
+        }
+
+        private sealed class DisplaySpan
+        {
+            public int Start, Length;
+            public int FirstKey, EndKey;
+            public int FirstReading, EndReading;
+            public string Glyph;
+            public double Left, Width, GlyphWidth, HintWidth;
+            public double RubyLeft = Double.PositiveInfinity;
+            public double RubyRight = Double.NegativeInfinity;
+            public double GlyphLeft { get { return Left + (Width - GlyphWidth) / 2; } }
+            public double HintLeft { get { return Left + (Width - HintWidth) / 2; } }
+        }
+
+        // Each row can use the spare space in one annotation line independently of the other.
+        private struct RowEdges
+        {
+            public double Text, Keys, Ruby;
+            public double Width { get { return Math.Max(Text, Math.Max(Keys, Ruby)); } }
         }
 
         private sealed class PassageRow
@@ -133,6 +173,7 @@ namespace QiaoZi
         private KeystrokePractice strokes;
         private bool showCursor;
         private bool previewMatches;
+        private bool suggestPinyinEdit;
         private int previewCell = -1;
         private int previewStart = -1;
         private int nextInputCell = -1;
@@ -154,9 +195,9 @@ namespace QiaoZi
         {
             original = characters;
             language = practiceLanguage;
-            glyphFace = new Typeface(language == PracticeLanguage.Japanese ? "Yu Gothic UI, Meiryo"
-                : language == PracticeLanguage.Korean ? "Malgun Gothic" : "Georgia, Microsoft YaHei");
-            readingFace = language == PracticeLanguage.Japanese ? glyphFace : new Typeface("Segoe UI");
+            glyphFace = language == PracticeLanguage.Japanese ? JapaneseGlyphFace
+                : new Typeface(language == PracticeLanguage.Korean ? "Malgun Gothic" : "Georgia, Microsoft YaHei");
+            readingFace = language == PracticeLanguage.Japanese ? JapaneseReadingFace : new Typeface("Segoe UI");
             glyphWidths.Clear();
             var prepared = new List<Cell>();
             cellByPosition = new int[characters.Length];
@@ -165,13 +206,16 @@ namespace QiaoZi
             var known = new Dictionary<string, KeyStroke[]>();
             var noKeys = new KeyStroke[0];
             var noReadings = new ReadingSpan[0];
+            var boundaries = new List<JapaneseReading.RomajiBoundary>();
             var translationsByEnd = new Dictionary<int, string>();
             var sentenceSeparators = new HashSet<int>();
+            List<int> lineEnds = translationLengths == null ? new List<int>()
+                : SentenceTranslations.EndsByLength(characters, translationLengths);
             translationHelp = "";
-            if (language != PracticeLanguage.Chinese && translations != null && translations.Length != 0)
+            if (translations != null && translations.Length != 0)
             {
                 List<int> ends = translationLengths == null ? SentenceTranslations.SentenceEnds(characters, language)
-                    : SentenceTranslations.EndsByLength(characters, translationLengths);
+                    : lineEnds;
                 if (ends.Count == translations.Length)
                 {
                     for (int index = 0; index < ends.Count; index++)
@@ -187,21 +231,27 @@ namespace QiaoZi
                     translationHelp = String.Join("\n", translations);
                 }
             }
-            string[] koreanReadings = language == PracticeLanguage.Korean ? KoreanReading.ForPassage(characters) : null;
+            string[] koreanReadings = language == PracticeLanguage.Korean ? KoreanReading.ForPassage(characters, lineEnds) : null;
+            int line = 0;
+            int lineLimit = lineEnds.Count == 0 ? characters.Length : lineEnds[0] + 1;
             for (int i = 0; i < characters.Length;)
             {
                 int length = 1;
                 string reading = null;
                 ReadingSpan[] labels = noReadings;
+                boundaries.Clear();
                 if (language == PracticeLanguage.Japanese)
-                    length = JapaneseReading.Segment(characters, i, out reading, out labels);
+                    length = JapaneseReading.Segment(characters, i, lineLimit, out reading, out labels);
                 else if (koreanReadings != null && koreanReadings[i] != null)
                     labels = new[] { new ReadingSpan(0, 1, koreanReadings[i]) };
 
                 string character = length == 1 ? characters[i] : String.Join("", characters, i, length);
                 KeyStroke[] keys;
-                if (reading != null)
-                    keys = guide.ForReading(reading);
+                string romaji = reading == null ? null : JapaneseReading.Romaji(reading, false, boundaries);
+                if (romaji == null)
+                    boundaries.Clear();
+                if (romaji != null)
+                    keys = guide.ForReading(romaji);
                 else if (!known.TryGetValue(character, out keys))
                 {
                     keys = guide.StrokesFor(character, language);
@@ -216,37 +266,27 @@ namespace QiaoZi
                         plan[j] = noKeys;
                 }
 
-                string glyph = character == "\n" ? "↵" : character;
-                double hintWidth = 0;
-                foreach (KeyStroke key in keys)
-                    hintWidth += MeasureKey(key.Label) + LetterGap;
-                hintWidth = Math.Max(0, hintWidth - LetterGap);
-                double width = language == PracticeLanguage.English
-                    ? Math.Max(14, Math.Max(MeasureGlyph(glyph) + 2, hintWidth + 3))
-                    : Math.Max(17, Math.Max(MeasureGlyph(glyph) + 7, hintWidth + 9));
-                foreach (ReadingSpan label in labels)
-                {
-                    double center = ReadingCenter(i, label) - MeasureGlyph(glyph) / 2;
-                    double labelWidth = Format(label.Text, readingFace, 13, ReadingInk).WidthIncludingTrailingWhitespace;
-                    width = Math.Max(width, 2 * Math.Abs(center) + labelWidth + 6);
-                }
-
                 string translation;
                 translationsByEnd.TryGetValue(i + length - 1, out translation);
-                prepared.Add(new Cell
+                var cell = new Cell
                 {
                     Start = i,
                     Length = length,
                     Character = character,
-                    Glyph = glyph,
+                    Glyph = character == "\n" ? "↵" : character,
                     Keys = keys,
+                    KeyOffsets = new double[keys.Length],
                     Readings = labels,
-                    HintWidth = hintWidth,
-                    Width = width,
+                    ReadingOffsets = labels.Length == 0 ? null : new double[labels.Length],
                     Translation = translation,
+                    EndsLine = character == "\n" || translation != null || i + length == lineLimit,
                     IsSentenceSeparator = sentenceSeparators.Contains(i)
-                });
+                };
+                cell.Spans = MeasureSpans(cell, boundaries);
+                prepared.Add(cell);
                 i += length;
+                if (i == lineLimit && line + 1 < lineEnds.Count)
+                    lineLimit = lineEnds[++line] + 1;
             }
             cells = prepared.ToArray();
             article = String.Concat(characters);
@@ -254,6 +294,70 @@ namespace QiaoZi
             InvalidateMeasure();
             InvalidateVisual();
             return plan;
+        }
+
+        private DisplaySpan[] MeasureSpans(Cell cell, List<JapaneseReading.RomajiBoundary> boundaries)
+        {
+            int[] keyEnds = cell.Length > 1 && boundaries.Count > 1
+                ? JapaneseReading.AlignKeyEnds(original, cell.Start, cell.Length, cell.Readings, boundaries) : null;
+            var spans = new List<DisplaySpan>();
+            int first = 0, firstKey = 0;
+            int reading = 0, boundary = 0;
+            for (int end = 1; end <= cell.Length; end++)
+            {
+                if (end < cell.Length && (keyEnds == null || keyEnds[end - 1] == 0))
+                    continue;
+
+                var span = new DisplaySpan
+                {
+                    Start = cell.Start + first, Length = end - first,
+                    FirstKey = firstKey, EndKey = end == cell.Length ? cell.Keys.Length : keyEnds[end - 1],
+                    FirstReading = reading,
+                    Glyph = end - first == cell.Length ? cell.Glyph : String.Join("", original, cell.Start + first, end - first)
+                };
+                span.GlyphWidth = MeasureGlyph(span.Glyph);
+                for (int key = firstKey; key < span.EndKey; key++)
+                {
+                    if (boundary < boundaries.Count && key == boundaries[boundary].KeyEnd)
+                    {
+                        if (key > firstKey)
+                            span.HintWidth += KeyGroupGap;
+                        boundary++;
+                    }
+                    cell.KeyOffsets[key] = span.HintWidth;
+                    span.HintWidth += MeasureKey(cell.Keys[key].Label);
+                }
+                span.Width = span.GlyphWidth;
+                if (language == PracticeLanguage.Korean && KoreanKeys.IsWordSpace(cell.Character))
+                    span.Width = Math.Max(span.Width, KoreanWordSpace);
+
+                MeasureReadings(cell, span);
+                spans.Add(span);
+                first = end;
+                firstKey = span.EndKey;
+                reading = span.EndReading;
+            }
+            return spans.ToArray();
+        }
+
+        private void MeasureReadings(Cell cell, DisplaySpan span)
+        {
+            int index = span.FirstReading;
+            while (index < cell.Readings.Length)
+            {
+                ReadingSpan label = cell.Readings[index];
+                int start = cell.Start + label.Start;
+                if (start >= span.Start + span.Length)
+                    break;
+                double before = start == span.Start ? 0 : MeasureGlyph(String.Join("", original, span.Start, start - span.Start));
+                double center = before + MeasureGlyph(String.Join("", original, start, label.Length)) / 2;
+                double width = Format(label.Text, readingFace, 13, ReadingInk).WidthIncludingTrailingWhitespace;
+                cell.ReadingOffsets[index] = center - width / 2;
+                span.RubyLeft = Math.Min(span.RubyLeft, center - width / 2);
+                span.RubyRight = Math.Max(span.RubyRight, center + width / 2);
+                index++;
+            }
+            span.EndReading = index;
         }
 
         public int PreviewPosition { get; private set; }
@@ -277,6 +381,7 @@ namespace QiaoZi
             PreviewPosition = -1;
             previewCell = -1;
             previewMatches = false;
+            suggestPinyinEdit = false;
             if (String.IsNullOrEmpty(composition) || typed.Length >= original.Length)
                 return;
 
@@ -325,7 +430,12 @@ namespace QiaoZi
                     PreviewPosition = cell.Start;
                 }
                 if (matched == 0 || matched < cell.Keys.Length)
+                {
+                    // An IME can still resolve abbreviated pinyin. Suggest editing without scoring it.
+                    suggestPinyinEdit = language == PracticeLanguage.Chinese && onlyLetters &&
+                        offset < letters.Length && MandarinPinyin.GetReadings(cell.Character).Length > 0;
                     break;
+                }
             }
             previewMatches = onlyLetters && letters.Length > 0 && offset == letters.Length;
         }
@@ -381,6 +491,8 @@ namespace QiaoZi
         {
             canConfirm = canConfirmInput;
             character = null;
+            if (suggestPinyinEdit)
+                return EditPinyin;
             if (nextInputCell < 0)
                 return null;
 
@@ -421,40 +533,42 @@ namespace QiaoZi
             while (start < cells.Length)
             {
                 int end = start;
-                double used = 0;
-                while (end < cells.Length && (end == start || used + cells[end].Width <= width))
+                var edges = new RowEdges { Keys = -KeyGroupGap, Ruby = -ReadingGap };
+                while (end < cells.Length)
                 {
-                    Cell cell = cells[end++];
-                    used += cell.Width;
-                    if (cell.Character == "\n" || cell.Translation != null)
+                    Cell cell = cells[end];
+                    RowEdges placed = PlaceSpans(cell, edges);
+                    if (end > start && placed.Width > width)
+                        break;
+                    edges = placed;
+                    end++;
+                    if (cell.EndsLine)
                         break;
                 }
-                if (end < cells.Length && end > start + 1 &&
-                    cells[end - 1].Character != "\n" && cells[end - 1].Translation == null)
+                if (end < cells.Length && end > start + 1 && !cells[end - 1].EndsLine)
                 {
                     int boundary = end;
-                    // Keep a sentence-ending space or Enter key beside some of its source text.
-                    if (cells[boundary].IsSentenceSeparator)
+                    // Keep a separator's key with the text it follows whenever both fit.
+                    if (IsWrapSeparator(cells[boundary]))
                     {
-                        while (boundary > start && (cells[boundary - 1].IsSentenceSeparator ||
+                        while (boundary > start && (IsWrapSeparator(cells[boundary - 1]) ||
                             Char.IsPunctuation(cells[boundary - 1].Character, 0)))
                             boundary--;
                         if (boundary > start)
                             boundary--;
                     }
-                    while (boundary > start && IsLatinLetter(cells[boundary - 1]) && IsLatinLetter(cells[boundary]))
+                    while (boundary > start && IsWordLetter(boundary - 1) && IsWordLetter(boundary))
                         boundary--;
-                    if (boundary > start)
+                    int firstText = start;
+                    if (language == PracticeLanguage.Korean)
+                        while (firstText < boundary && KoreanKeys.IsWordSpace(cells[firstText].Character))
+                            firstText++;
+                    if (boundary > firstText)
                         end = boundary;
                 }
 
-                double x = 0;
                 for (int index = start; index < end; index++)
-                {
                     cells[index].Row = rows.Count;
-                    cells[index].Left = x;
-                    x += cells[index].Width;
-                }
                 var row = new PassageRow { Start = start, End = end, Top = top, Height = lineHeight };
                 string translation = cells[end - 1].Translation;
                 if (translation != null)
@@ -471,12 +585,52 @@ namespace QiaoZi
             layoutHeight = top;
         }
 
-        private static bool IsLatinLetter(Cell cell)
+        private RowEdges PlaceSpans(Cell cell, RowEdges edges)
         {
+            foreach (DisplaySpan span in cell.Spans)
+            {
+                span.Left = edges.Text;
+                if (language != PracticeLanguage.English)
+                {
+                    // Anchor both annotations to the base. Widen this join only for an actual collision.
+                    if (span.FirstKey < span.EndKey)
+                        span.Left = Math.Max(span.Left, edges.Keys + KeyGroupGap - (span.Width - span.HintWidth) / 2);
+                    if (span.FirstReading < span.EndReading)
+                        span.Left = Math.Max(span.Left, edges.Ruby + ReadingGap - span.RubyLeft);
+                    if (span.FirstKey < span.EndKey)
+                        edges.Keys = span.HintLeft + span.HintWidth;
+                    if (span.FirstReading < span.EndReading)
+                        edges.Ruby = span.Left + span.RubyRight;
+                }
+                edges.Text = span.Left + span.Width;
+            }
+            return edges;
+        }
+
+        private bool IsWordLetter(int index)
+        {
+            Cell cell = cells[index];
+            if (language == PracticeLanguage.English)
+            {
+                if (Char.IsLetterOrDigit(cell.Character, 0))
+                    return true;
+                // Keep contractions such as "we'll" together when a row wraps.
+                return (cell.Character == "'" || cell.Character == "’") && index > 0 && index + 1 < cells.Length &&
+                    !cells[index - 1].EndsLine && !cell.EndsLine &&
+                    Char.IsLetterOrDigit(cells[index - 1].Character, 0) && Char.IsLetterOrDigit(cells[index + 1].Character, 0);
+            }
+            if (language == PracticeLanguage.Korean)
+                return Char.IsLetterOrDigit(cell.Character, 0);
             if (cell.Glyph.Length != 1)
                 return false;
             char letter = cell.Glyph[0];
             return (letter >= 'a' && letter <= 'z') || (letter >= 'A' && letter <= 'Z');
+        }
+
+        private bool IsWrapSeparator(Cell cell)
+        {
+            return cell.IsSentenceSeparator || (language == PracticeLanguage.English && cell.Character == " ") ||
+                (language == PracticeLanguage.Korean && KoreanKeys.IsWordSpace(cell.Character));
         }
 
         protected override void OnRender(DrawingContext drawing)
@@ -489,15 +643,17 @@ namespace QiaoZi
             for (int index = firstRow; index < rows.Count && rows[index].Top < visibleBottom; index++)
             {
                 PassageRow row = rows[index];
-                double glyphTop = row.Top + ReadingLane;
-                drawing.DrawRoundedRectangle(KeyBandFill, null,
-                    new Rect(0, glyphTop + KeyBandOffset, width, KeyBandHeight), 5, 5);
+                double glyphTop = language == PracticeLanguage.Japanese ? row.Top + ReadingHeight : row.Top;
+                double keyBandTop = row.Top + ReadingLane + KeyBandOffset;
+                double readingTop = language == PracticeLanguage.Korean ? keyBandTop - ReadingHeight : row.Top;
+                drawing.DrawRoundedRectangle(keyBandFill, null,
+                    new Rect(0, keyBandTop, width, KeyBandHeight), 5, 5);
                 for (int cellIndex = row.Start; cellIndex < row.End; cellIndex++)
-                    DrawCell(drawing, cellIndex, position, row.Top, glyphTop);
+                    DrawCell(drawing, cellIndex, position, readingTop, glyphTop, keyBandTop + 3);
 
                 if (row.Translation != null)
                 {
-                    double translationTop = glyphTop + TranslationOffset;
+                    double translationTop = keyBandTop + KeyBandHeight + 5;
                     drawing.DrawText(Format("译文", TranslationFace, 12, HintInk), new Point(5, translationTop + 2));
                     drawing.DrawText(row.Translation, new Point(TranslationIndent, translationTop));
                 }
@@ -520,23 +676,38 @@ namespace QiaoZi
             return first;
         }
 
-        private void DrawCell(DrawingContext drawing, int index, int position, double top, double y)
+        private void DrawCell(DrawingContext drawing, int index, int position, double readingTop, double y, double keyTop)
         {
             Cell cell = cells[index];
             bool isCurrent = showCursor && position >= cell.Start && position < cell.Start + cell.Length;
             bool entered = cell.Start + cell.Length <= position && (strokes == null || cell.Keys.Length > 0);
-            bool wrong = DrawGlyphs(drawing, cell, position, y, isCurrent, entered);
-            DrawReadings(drawing, cell, top);
+            if (isCurrent)
+            {
+                double left = cell.Spans[0].Left;
+                DisplaySpan last = cell.Spans[cell.Spans.Length - 1];
+                double inset = language == PracticeLanguage.English ? 0 : 1;
+                drawing.DrawRoundedRectangle(accentPale, cursorOutline,
+                    new Rect(left + inset, y, Math.Max(1, last.Left + last.Width - left - 2 * inset), 28), 4, 4);
+            }
 
-            double x = cell.Left + (cell.Width - cell.HintWidth) / 2;
-            double keyTop = y + KeyBandOffset + 3;
+            bool wrong = false;
+            foreach (DisplaySpan span in cell.Spans)
+            {
+                wrong |= DrawGlyphs(drawing, span, position, y, isCurrent, entered);
+                for (int label = span.FirstReading; label < span.EndReading; label++)
+                {
+                    FormattedText reading = Format(cell.Readings[label].Text, readingFace, 13, ReadingInk);
+                    drawing.DrawText(reading, new Point(span.GlyphLeft + cell.ReadingOffsets[label], readingTop));
+                }
+            }
             int previewOffset = index - previewStart;
             int previewed = previewOffset >= 0 && previewOffset < previewCounts.Count
                 ? previewCounts[previewOffset] : 0;
+            int spanIndex = 0;
             for (int key = 0; key < cell.Keys.Length; key++)
             {
-                string label = cell.Keys[key].Label;
-                double width = MeasureKey(label);
+                if (key == cell.Spans[spanIndex].EndKey)
+                    spanIndex++;
                 bool directTarget = isCurrent && strokes != null && key == strokes.Letter;
                 bool pending = directTarget || (index == nextInputCell && key == nextInputLetter);
                 bool retry = directTarget && strokes.Wrong;
@@ -547,74 +718,83 @@ namespace QiaoZi
                 Brush ink = HintInk;
                 if (retry || wrong)
                 {
-                    fill = ErrorFill;
-                    ink = Error;
+                    fill = errorFill;
+                    ink = errorInk;
                 }
                 else if (correct)
                 {
-                    fill = CorrectFill;
-                    ink = Correct;
+                    fill = correctFill;
+                    ink = correctInk;
                 }
                 else if (preview)
                 {
-                    fill = latest ? LatestKeyFill : PreviewFill;
-                    ink = latest ? Brushes.White : PreviewInk;
+                    fill = latest ? accent : accentPale;
+                    ink = latest ? Brushes.White : accent;
                 }
                 else if (pending)
                 {
-                    fill = ActiveFill;
-                    ink = Active;
+                    fill = accentSelected;
+                    ink = accent;
                 }
-                if (fill != null)
-                    drawing.DrawRoundedRectangle(fill, null, new Rect(x, keyTop, width, 17), 3, 3);
-                drawing.DrawText(Format(label, KeyFace, 13, ink), new Point(x + 2, keyTop));
-                x += width + LetterGap;
+                DrawKeyHint(drawing, cell.Spans[spanIndex], cell.Keys[key], cell.KeyOffsets[key], keyTop, ink, fill);
             }
         }
 
-        private double ReadingCenter(int cellStart, ReadingSpan label)
+        private void DrawKeyHint(DrawingContext drawing, DisplaySpan span, KeyStroke key, double offset,
+            double top, Brush ink, Brush fill)
         {
-            double before = label.Start == 0 ? 0 : MeasureGlyph(String.Join("", original, cellStart, label.Start));
-            string written = String.Join("", original, cellStart + label.Start, label.Length);
-            return before + MeasureGlyph(written) / 2;
-        }
-
-        private void DrawReadings(DrawingContext drawing, Cell cell, double top)
-        {
-            if (cell.Readings.Length == 0)
-                return;
-
-            double left = cell.Left + (cell.Width - MeasureGlyph(cell.Glyph)) / 2;
-            foreach (ReadingSpan label in cell.Readings)
+            if (language == PracticeLanguage.English)
             {
-                FormattedText reading = Format(label.Text, readingFace, 13, ReadingInk);
-                double center = left + ReadingCenter(cell.Start, label);
-                drawing.DrawText(reading, new Point(center - reading.WidthIncludingTrailingWhitespace / 2, top));
+                // Each English key belongs to one glyph. Fit the hint inside its natural advance.
+                if (fill != null)
+                    drawing.DrawRoundedRectangle(fill, null, new Rect(span.Left, top - 2, span.Width, 21), 2, 2);
+                string label = key.Key == Key.Return ? "↵" : key.Label;
+                if (label.StartsWith("⇧", StringComparison.Ordinal))
+                {
+                    DrawCenteredHint(drawing, span, "⇧", 8, top - 3, ink);
+                    label = label.Substring(1);
+                }
+                DrawCenteredHint(drawing, span, label, 12, top + 3, ink);
+                return;
             }
+
+            double x = span.HintLeft + offset;
+            if (fill != null)
+                drawing.DrawRoundedRectangle(fill, null, new Rect(x, top, MeasureKey(key.Label), 17), 2, 2);
+            drawing.DrawText(Format(key.Label, KeyFace, 13, ink), new Point(x, top));
         }
 
-        private bool DrawGlyphs(DrawingContext drawing, Cell cell, int position, double y, bool isCurrent, bool entered)
+        private void DrawCenteredHint(DrawingContext drawing, DisplaySpan span, string label, double size, double top, Brush ink)
         {
-            if (isCurrent)
-                drawing.DrawRoundedRectangle(CursorFill, CursorOutline, new Rect(cell.Left + 1, y, cell.Width - 2, 28), 4, 4);
+            FormattedText hint = Format(label, KeyFace, size, ink);
+            double width = hint.WidthIncludingTrailingWhitespace;
+            double center = span.Left + span.Width / 2;
+            if (width > span.Width)
+                drawing.PushTransform(new ScaleTransform(span.Width / width, 1, center, top));
+            drawing.DrawText(hint, new Point(center - width / 2, top));
+            if (width > span.Width)
+                drawing.Pop();
+        }
 
-            Brush color = entered && strokes != null ? Correct : isCurrent ? Active : Ink;
-            FormattedText glyph = Format(cell.Glyph, glyphFace, 22, color);
-            double left = cell.Left + (cell.Width - glyph.WidthIncludingTrailingWhitespace) / 2;
+        private bool DrawGlyphs(DrawingContext drawing, DisplaySpan span, int position, double y, bool isCurrent, bool entered)
+        {
+            Brush color = entered && strokes != null ? correctInk : isCurrent ? accent : Ink;
+            FormattedText glyph = Format(span.Glyph, glyphFace, 22, color);
+            double left = span.GlyphLeft;
             bool wrong = false;
-            if (strokes == null && position > cell.Start)
+            if (strokes == null && position > span.Start)
             {
                 int textOffset = 0;
                 double glyphOffset = 0;
-                for (int i = cell.Start; i < Math.Min(position, cell.Start + cell.Length); i++)
+                for (int i = span.Start; i < Math.Min(position, span.Start + span.Length); i++)
                 {
                     string value = original[i] == "\n" ? "↵" : original[i];
                     bool mismatch = typed[i] != original[i];
-                    glyph.SetForegroundBrush(mismatch ? Error : Correct, textOffset, value.Length);
+                    glyph.SetForegroundBrush(mismatch ? errorInk : correctInk, textOffset, value.Length);
                     double width = MeasureGlyph(value);
                     if (mismatch)
-                        drawing.DrawRoundedRectangle(ErrorFill, null,
-                            new Rect(left + glyphOffset, y, Math.Max(width, 6), 28), 3, 3);
+                        drawing.DrawRoundedRectangle(errorFill, null,
+                            new Rect(left + glyphOffset, y, language == PracticeLanguage.English ? width : Math.Max(width, 6), 28), 3, 3);
                     wrong |= mismatch;
                     textOffset += value.Length;
                     glyphOffset += width;
@@ -640,7 +820,7 @@ namespace QiaoZi
             double width;
             if (!keyWidths.TryGetValue(label, out width))
             {
-                width = Format(label, KeyFace, 13, HintInk).WidthIncludingTrailingWhitespace + 4;
+                width = Format(label, KeyFace, 13, HintInk).WidthIncludingTrailingWhitespace;
                 keyWidths[label] = width;
             }
             return width;

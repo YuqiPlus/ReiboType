@@ -35,12 +35,10 @@ namespace QiaoZi
 
     internal sealed class KeyboardGuide
     {
-        private static readonly Brush KeyFill = ColorBrush("#F6F8FA");
-        private static readonly Brush KeyEdge = ColorBrush("#E3E7EC");
-        private static readonly Brush KeyText = ColorBrush("#23282E");
-        private static readonly Brush NextFill = ColorBrush("#4176E6");
-        private static readonly Brush NextEdge = ColorBrush("#4176E6");
-        private static readonly Brush NextText = ColorBrush("#FFFFFF");
+        private readonly Brush keyFill;
+        private readonly Brush keyEdge;
+        private readonly Brush keyText;
+        private readonly Brush accent;
 
         private sealed class Cap
         {
@@ -58,10 +56,14 @@ namespace QiaoZi
         private Key nextKey;
         private Key nextModifier;
 
-        public KeyboardGuide(StackPanel rows, TextBlock nextLabel)
+        public KeyboardGuide(StackPanel rows, TextBlock nextLabel, ResourceDictionary theme)
         {
             this.rows = rows;
             this.nextLabel = nextLabel;
+            keyFill = (Brush)theme["Panel"];
+            keyEdge = (Brush)theme["Border"];
+            keyText = (Brush)theme["Ink"];
+            accent = (Brush)theme["Accent"];
 
             StartRow();
             AddPair(Key.OemTilde, '`', '~');
@@ -128,7 +130,8 @@ namespace QiaoZi
             if (character.Length != 1)
                 return new KeyStroke[0];
 
-            char keyCharacter = MapPunctuation(character[0], language);
+            char keyCharacter = language == PracticeLanguage.Korean && KoreanKeys.IsWordSpace(character)
+                ? ' ' : MapPunctuation(character[0], language);
             Key key;
             bool shift = shiftedKeys.TryGetValue(keyCharacter, out key);
             if (!shift && !mainKeys.TryGetValue(keyCharacter, out key))
@@ -170,6 +173,11 @@ namespace QiaoZi
             nextKey = nextModifier = Key.None;
             if (paused)
                 nextLabel.Text = "已暂停";
+            else if (composing && stroke != null && stroke.Key == Key.Back)
+            {
+                nextKey = Key.Back;
+                nextLabel.Text = "可按退格修改拼音，或直接选字";
+            }
             else if (stroke != null)
             {
                 nextKey = stroke.Key;
@@ -191,9 +199,9 @@ namespace QiaoZi
             {
                 bool target = item.Key == nextKey || item.Key == nextModifier;
                 Cap cap = item.Value;
-                cap.Box.Background = target ? NextFill : KeyFill;
-                cap.Box.BorderBrush = target ? NextEdge : KeyEdge;
-                cap.Text.Foreground = target ? NextText : KeyText;
+                cap.Box.Background = target ? accent : keyFill;
+                cap.Box.BorderBrush = target ? accent : keyEdge;
+                cap.Text.Foreground = target ? Brushes.White : keyText;
             }
         }
 
@@ -271,12 +279,6 @@ namespace QiaoZi
             }
         }
 
-        private static Brush ColorBrush(string color)
-        {
-            var brush = (Brush)new BrushConverter().ConvertFromString(color);
-            brush.Freeze();
-            return brush;
-        }
     }
 
     internal static class MandarinPinyin

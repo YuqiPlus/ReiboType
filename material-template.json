@@ -1,0 +1,20 @@
+{
+  "language": "ja",
+  "category": "日常会话",
+  "items": [
+    {
+      "title": "早晨的问候",
+      "lines": [
+        { "text": "おはよう。", "translation": "早上好。" },
+        { "text": "今日はいい天気だね。", "translation": "今天天气真好啊。" }
+      ]
+    },
+    {
+      "title": "约个时间",
+      "lines": [
+        { "text": "明日は何時に会う？", "translation": "明天几点见？" },
+        { "text": "十時にしよう。" }
+      ]
+    }
+  ]
+}

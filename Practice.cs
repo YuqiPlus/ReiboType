@@ -13,6 +13,7 @@ using System.Windows.Documents;
 using System.Windows.Input;
 using System.Windows.Markup;
 using System.Windows.Media;
+using System.Windows.Media.Imaging;
 using System.Windows.Threading;
 using Microsoft.Win32;
 
@@ -23,6 +24,8 @@ namespace QiaoZi
 {
     public sealed class Article
     {
+        internal const string DefaultCategory = "日常练习";
+        internal const string SubtitleCategory = "其他字幕";
         public string Title { get; set; }
         public string Body { get; set; }
         public string Language { get; set; }
@@ -30,11 +33,32 @@ namespace QiaoZi
         public int[] TranslationLengths { get; set; }
         public string EpisodeTitle { get; set; }
         public string EpisodeTitleChinese { get; set; }
+        public string EpisodeId { get; set; }
+        public string SeriesTitle { get; set; }
         public string SourceUrl { get; set; }
+
+        internal string EpisodeKey
+        {
+            get
+            {
+                if (String.IsNullOrWhiteSpace(DisplayEpisodeTitle))
+                    return null;
+                if (!String.IsNullOrWhiteSpace(EpisodeId))
+                    return EpisodeId;
+                if (!String.IsNullOrWhiteSpace(SourceUrl))
+                    return SourceUrl;
+                return "title:" + (String.IsNullOrWhiteSpace(EpisodeTitle) ? DisplayEpisodeTitle : EpisodeTitle);
+            }
+        }
 
         internal string DisplayEpisodeTitle
         {
             get { return String.IsNullOrWhiteSpace(EpisodeTitleChinese) ? EpisodeTitle : EpisodeTitleChinese; }
+        }
+
+        internal string Category
+        {
+            get { return String.IsNullOrWhiteSpace(SeriesTitle) ? (EpisodeKey == null ? DefaultCategory : SubtitleCategory) : SeriesTitle.Trim(); }
         }
     }
 
@@ -144,7 +168,7 @@ namespace QiaoZi
                 .ToList();
         }
 
-        public static void Save(Article article)
+        public static List<Article[]> Save(IList<Article[]> imported)
         {
             Directory.CreateDirectory(Path.GetDirectoryName(LibraryPath));
             // Load the latest library inside the lock so a second running window cannot erase a new import.
@@ -156,7 +180,29 @@ namespace QiaoZi
                     catch (System.Threading.AbandonedMutexException) { }
 
                     var articles = Load();
-                    articles.Add(article);
+                    var known = articles.Where(article => article.EpisodeId != null).GroupBy(article => new
+                    {
+                        article.EpisodeId, article.Category, Language = Languages.ForArticle(article)
+                    }).ToDictionary(group => group.Key, group => group.ToArray());
+                    var saved = new List<Article[]>(imported.Count);
+                    int previousCount = articles.Count;
+                    foreach (Article[] item in imported)
+                    {
+                        Article first = item[0];
+                        var key = new { first.EpisodeId, first.Category, Language = Languages.ForArticle(first) };
+                        Article[] existing;
+                        if (first.EpisodeId != null && known.TryGetValue(key, out existing))
+                            saved.Add(existing);
+                        else
+                        {
+                            saved.Add(item);
+                            articles.AddRange(item);
+                            if (first.EpisodeId != null)
+                                known.Add(key, item);
+                        }
+                    }
+                    if (previousCount == articles.Count)
+                        return saved;
                     string temporary = LibraryPath + "." + Guid.NewGuid().ToString("N") + ".tmp";
                     try
                     {
@@ -170,6 +216,7 @@ namespace QiaoZi
                     {
                         File.Delete(temporary);
                     }
+                    return saved;
                 }
                 finally
                 {
@@ -279,6 +326,9 @@ namespace QiaoZi
             Correct = 0;
             for (int i = 0; i < Math.Min(Typed.Length, Original.Length); i++)
             {
+                if (language == PracticeLanguage.Korean && Typed[i] != Original[i] &&
+                    KoreanKeys.IsWordSpace(Original[i]) && KoreanKeys.IsWordSpace(Typed[i]))
+                    Typed[i] = Original[i];
                 if (Typed[i] == Original[i])
                     Correct++;
             }
@@ -466,52 +516,60 @@ namespace QiaoZi
     {
         private sealed class MaterialItem
         {
-            public Article Article { get; private set; }
-            public string EpisodeUrl { get; private set; }
+            public Article Segment { get; private set; }
+            public MaterialContent Content { get; private set; }
+            public string Category { get; private set; }
             public string Title { get; private set; }
+            public string OriginalTitle { get; private set; }
             public string Preview { get; private set; }
             public string SizeLabel { get; private set; }
             public string Action { get; private set; }
 
-            public MaterialItem(Article article, bool canContinue)
+            public MaterialItem(Article segment, bool canContinue)
             {
-                Article = article;
-                Title = article.Title;
-                string[] characters = PracticeSession.Elements(article.Body);
+                Segment = segment;
+                Title = segment.Title;
+                string[] characters = PracticeSession.Elements(segment.Body);
                 Preview = PreviewText(characters);
-                SizeLabel = characters.Length + " 字符";
+                SizeLabel = characters.Length.ToString("N0") + " 字符";
                 Action = canContinue ? "继续练习" : "开始跟打";
             }
 
-            public MaterialItem(IGrouping<string, Article> episode)
+            public MaterialItem(IGrouping<string, MaterialContent> category)
             {
-                Article first = episode.First();
-                EpisodeUrl = episode.Key;
-                Title = first.DisplayEpisodeTitle;
-                Preview = PreviewText(PracticeSession.Elements(first.Body));
-                SizeLabel = episode.Count() + " 个片段";
-                Action = "选择片段";
+                Category = Title = category.Key;
+                SizeLabel = category.Count() + " 项内容";
+            }
+
+            public MaterialItem(MaterialContent content, bool segmented, bool canContinue)
+            {
+                Content = content;
+                Title = content.Title;
+                if (!String.IsNullOrWhiteSpace(content.First.EpisodeTitle) && content.First.EpisodeTitle != Title)
+                    OriginalTitle = content.First.EpisodeTitle;
+                int parts = segmented ? content.Segments.Length : 0;
+                SizeLabel = (parts > 1 ? parts + " 段 · " : "") + content.CharacterCount.ToString("N0") + " 字符";
+                Action = parts > 1 ? "选择分段" : canContinue ? "继续练习" : "开始练习";
             }
 
             private static string PreviewText(string[] characters)
             {
-                const int previewLength = 108;
-                return String.Join("", characters, 0, Math.Min(characters.Length, previewLength)).Replace('\n', ' ')
+                const int previewLength = 64;
+                return String.Join("", characters, 0, Math.Min(characters.Length, previewLength)).Replace('\n', ' ').Trim()
                     + (characters.Length > previewLength ? "…" : "");
             }
         }
 
-        private static readonly string KeyboardPreferencePath = Path.Combine(
-            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "QiaoZi", "keyboard.txt");
-        private static readonly Brush FocusBorder = BrushFrom("#4176E6");
-        private static readonly Brush RestBorder = BrushFrom("#E3E7EC");
+        private static readonly string PreferenceDirectory = Path.Combine(
+            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "QiaoZi");
         private readonly Window window;
         private readonly ListBox languagePicker;
         private readonly Grid libraryView;
         private readonly Grid practiceView;
         private readonly ItemsControl materials;
         private readonly ScrollViewer materialScroll;
-        private readonly Button episodeBackButton;
+        private readonly Button libraryBackButton;
+        private readonly CheckBox splitPractice;
         private readonly TextBlock libraryTitle;
         private readonly TextBlock materialCount;
         private readonly TextBlock practiceTitle;
@@ -541,11 +599,15 @@ namespace QiaoZi
         private readonly KeyboardGuide keyboardGuide;
         private readonly Border keyboardPanel;
         private readonly CheckBox showKeyboard;
-        private readonly List<Article> library = new List<Article>();
+        private readonly List<MaterialContent> contents;
         private readonly int[] minutes = { 0, 1, 3, 5 };
         private Article selectedArticle;
-        private string selectedEpisode;
-        private double episodeListOffset;
+        private MaterialContent practiceContent;
+        private string selectedCategory;
+        private MaterialContent segmentContent;
+        private double categoryListOffset;
+        private double contentListOffset;
+        private double segmentListOffset;
         private PracticeSession session;
         private KeystrokePractice keys;
         private bool reconfiguring;
@@ -562,12 +624,27 @@ namespace QiaoZi
             using (Stream resource = Assembly.GetExecutingAssembly().GetManifestResourceStream("Practice.xaml"))
                 window = (Window)XamlReader.Load(resource);
 
+            using (Stream resource = Assembly.GetExecutingAssembly().GetManifestResourceStream("Reibo.png"))
+            {
+                // Display the wordmark and its shadow without the square artwork's outer margins.
+                var logo = new BitmapImage();
+                logo.BeginInit();
+                logo.CacheOption = BitmapCacheOption.OnLoad;
+                logo.StreamSource = resource;
+                logo.SourceRect = new Int32Rect(72, 364, 1104, 500);
+                logo.EndInit();
+                logo.Freeze();
+                Find<Image>("ReiboWordmark").Source = logo;
+            }
+
             languagePicker = Find<ListBox>("Language");
             libraryView = Find<Grid>("LibraryView");
             practiceView = Find<Grid>("PracticeView");
             materials = Find<ItemsControl>("Materials");
             materialScroll = Find<ScrollViewer>("MaterialScroll");
-            episodeBackButton = Find<Button>("EpisodeBackButton");
+            libraryBackButton = Find<Button>("LibraryBackButton");
+            splitPractice = Find<CheckBox>("SplitPractice");
+            splitPractice.IsChecked = ReadPreference("library-mode.txt") == "segments";
             libraryTitle = Find<TextBlock>("LibraryTitle");
             materialCount = Find<TextBlock>("MaterialCount");
             practiceTitle = Find<TextBlock>("PracticeTitle");
@@ -576,7 +653,7 @@ namespace QiaoZi
             duration = Find<ComboBox>("Duration");
             input = Find<TextBox>("Input");
             sourceScroll = Find<ScrollViewer>("SourceScroll");
-            sourceText = new AnnotatedPassage();
+            sourceText = new AnnotatedPassage(window.Resources);
             sourceScroll.Content = sourceText;
             inputFrame = Find<Border>("InputFrame");
             pauseButton = Find<Button>("PauseButton");
@@ -595,14 +672,15 @@ namespace QiaoZi
             clock = Find<TextBlock>("Clock");
             percent = Find<TextBlock>("Percent");
             count = Find<TextBlock>("Count");
-            keyboardGuide = new KeyboardGuide(Find<StackPanel>("KeyRows"), Find<TextBlock>("NextKey"));
+            keyboardGuide = new KeyboardGuide(Find<StackPanel>("KeyRows"), Find<TextBlock>("NextKey"), window.Resources);
             keyboardPanel = Find<Border>("KeyboardPanel");
             showKeyboard = Find<CheckBox>("ShowKeyboard");
-            showKeyboard.IsChecked = LoadKeyboardPreference();
+            showKeyboard.IsChecked = ReadPreference("keyboard.txt") != "hidden";
             SetKeyboardVisibility();
             showKeyboard.Checked += OnKeyboardPreferenceChanged;
             showKeyboard.Unchecked += OnKeyboardPreferenceChanged;
 
+            var library = new List<Article>();
             library.Add(new Article { Language = "zh", Title = "清晨的街道", Body =
                 "清晨，街角的面包店刚刚开门。店员把一篮新烤的面包放在窗边，香味顺着半开的门飘进小巷。送报的人停下自行车，和隔壁的花店老板打了个招呼。\n" +
                 "远处传来第一班公交车的声音，几只麻雀从屋檐飞到电线上。风把树叶吹得轻轻摇晃，路上的人不慌不忙，各自走向今天的目的地。" });
@@ -653,6 +731,7 @@ namespace QiaoZi
                 };
             }
 
+            contents = MaterialContent.Group(library);
             languagePicker.ItemsSource = Languages.Names;
             languagePicker.SelectedIndex = 0;
             duration.ItemsSource = new[] { "不限时", "1 分钟", "3 分钟", "5 分钟" };
@@ -661,35 +740,41 @@ namespace QiaoZi
             {
                 if (!reconfiguring && languagePicker.SelectedIndex >= 0)
                 {
-                    selectedEpisode = null;
-                    ShowLibrary();
+                    ShowLanguageLibrary();
                 }
             };
             languagePicker.PreviewMouseLeftButtonUp += delegate(object sender, MouseButtonEventArgs args)
             {
                 var source = args.OriginalSource as DependencyObject;
-                if ((IsPracticing || selectedEpisode != null) && source != null &&
+                if ((IsPracticing || selectedCategory != null) && source != null &&
                     ItemsControl.ContainerFromElement(languagePicker, source) is ListBoxItem)
                 {
-                    selectedEpisode = null;
-                    ShowLibrary();
+                    ShowLanguageLibrary();
                 }
             };
             languagePicker.PreviewKeyDown += delegate(object sender, KeyEventArgs args)
             {
                 if (args.Key == Key.Enter && languagePicker.SelectedIndex >= 0)
                 {
-                    selectedEpisode = null;
-                    ShowLibrary();
+                    ShowLanguageLibrary();
                     args.Handled = true;
                 }
             };
             materials.AddHandler(Button.ClickEvent, new RoutedEventHandler(OnMaterialSelected));
-            episodeBackButton.Click += delegate
+            splitPractice.Checked += OnLibraryModeChanged;
+            splitPractice.Unchecked += OnLibraryModeChanged;
+            libraryBackButton.Click += delegate
             {
-                selectedEpisode = null;
-                ShowLibrary();
-                materialScroll.ScrollToVerticalOffset(episodeListOffset);
+                if (segmentContent != null)
+                {
+                    segmentContent = null;
+                    ShowLibrary(contentListOffset);
+                }
+                else
+                {
+                    selectedCategory = null;
+                    ShowLibrary(categoryListOffset);
+                }
             };
             practiceMode.SelectionChanged += delegate { ResetPractice(false); };
             duration.SelectionChanged += delegate { ResetPractice(false); };
@@ -698,9 +783,9 @@ namespace QiaoZi
             Find<Button>("ImportButton").Click += delegate { ImportArticle(); };
             Find<Button>("BackButton").Click += delegate
             {
-                ShowLibrary();
-                if (selectedEpisode != null)
-                    episodeBackButton.Focus();
+                ShowLibrary(segmentContent == null ? contentListOffset : segmentListOffset);
+                if (selectedCategory != null)
+                    libraryBackButton.Focus();
                 else
                     languagePicker.Focus();
             };
@@ -710,10 +795,6 @@ namespace QiaoZi
             window.PreviewKeyDown += OnShortcut;
 
             input.TextChanged += delegate { ReadInput(); };
-            input.IsKeyboardFocusedChanged += delegate
-            {
-                inputFrame.BorderBrush = input.IsKeyboardFocused ? FocusBorder : RestBorder;
-            };
             input.AddHandler(TextCompositionManager.PreviewTextInputStartEvent,
                 new TextCompositionEventHandler(OnComposition), true);
             input.AddHandler(TextCompositionManager.PreviewTextInputUpdateEvent,
@@ -757,11 +838,11 @@ namespace QiaoZi
             return (T)window.FindName(name);
         }
 
-        private static bool LoadKeyboardPreference()
+        private static string ReadPreference(string file)
         {
-            try { return File.ReadAllText(KeyboardPreferencePath).Trim() != "hidden"; }
-            catch (IOException) { return true; }
-            catch (UnauthorizedAccessException) { return true; }
+            try { return File.ReadAllText(Path.Combine(PreferenceDirectory, file)).Trim(); }
+            catch (IOException) { return null; }
+            catch (UnauthorizedAccessException) { return null; }
         }
 
         private void SetKeyboardVisibility()
@@ -772,20 +853,47 @@ namespace QiaoZi
         private void OnKeyboardPreferenceChanged(object sender, RoutedEventArgs args)
         {
             SetKeyboardVisibility();
+            WritePreference("keyboard.txt", showKeyboard.IsChecked == true ? "visible" : "hidden");
+            FocusInput();
+        }
+
+        private static void WritePreference(string file, string value)
+        {
             try
             {
-                Directory.CreateDirectory(Path.GetDirectoryName(KeyboardPreferencePath));
-                File.WriteAllText(KeyboardPreferencePath, showKeyboard.IsChecked == true ? "visible" : "hidden");
+                Directory.CreateDirectory(PreferenceDirectory);
+                File.WriteAllText(Path.Combine(PreferenceDirectory, file), value);
             }
             catch (IOException) { }
             catch (UnauthorizedAccessException) { }
-            FocusInput();
+        }
+
+        private void OnLibraryModeChanged(object sender, RoutedEventArgs args)
+        {
+            bool segmented = splitPractice.IsChecked == true;
+            WritePreference("library-mode.txt", segmented ? "segments" : "whole");
+            double offset = materialScroll.VerticalOffset;
+            if (!segmented && segmentContent != null)
+            {
+                segmentContent = null;
+                offset = contentListOffset;
+            }
+            if (!IsPracticing)
+                ShowLibrary(offset);
         }
 
         private PracticeLanguage SelectedLanguage { get { return (PracticeLanguage)languagePicker.SelectedIndex; } }
         private bool IsPracticing { get { return practiceView.Visibility == Visibility.Visible; } }
 
-        private void ShowLibrary()
+        private void ShowLanguageLibrary()
+        {
+            selectedCategory = null;
+            segmentContent = null;
+            categoryListOffset = contentListOffset = segmentListOffset = 0;
+            ShowLibrary();
+        }
+
+        private void ShowLibrary(double offset = 0)
         {
             if (IsPracticing && session != null && session.Phase == PracticePhase.Running)
                 TogglePause();
@@ -793,31 +901,37 @@ namespace QiaoZi
             practiceView.Visibility = Visibility.Collapsed;
             libraryView.Visibility = Visibility.Visible;
             PracticeLanguage language = SelectedLanguage;
-            var articles = library.Where(article => Languages.ForArticle(article) == language).ToArray();
-            var episode = selectedEpisode == null ? new Article[0] : articles
-                .Where(article => article.SourceUrl == selectedEpisode && !String.IsNullOrEmpty(article.EpisodeTitle)).ToArray();
-            episodeBackButton.Visibility = episode.Length == 0 ? Visibility.Collapsed : Visibility.Visible;
-            if (episode.Length != 0)
+            string languageName = Languages.Names[(int)language];
+            var available = contents.Where(content => content.Language == language);
+            materials.ItemTemplate = (DataTemplate)window.FindResource(selectedCategory == null ? "LibraryCategoryRow" : "LibraryEntryRow");
+            libraryBackButton.Visibility = selectedCategory == null ? Visibility.Collapsed : Visibility.Visible;
+            string backLabel = segmentContent == null ? "返回分类" : "返回内容";
+            libraryBackButton.Content = "‹ " + backLabel;
+            System.Windows.Automation.AutomationProperties.SetName(libraryBackButton, backLabel);
+            if (segmentContent != null)
             {
-                libraryTitle.Text = episode[0].DisplayEpisodeTitle;
-                materialCount.Text = episode.Length + " 个韩中字幕片段";
-                materials.ItemsSource = episode.Select(item => new MaterialItem(item, CanResume(item))).ToArray();
+                libraryTitle.Text = segmentContent.Title;
+                Article[] parts = segmentContent.Segments;
+                materialCount.Text = languageName + " / " + selectedCategory + "  ·  " + parts.Length + " 段";
+                materials.ItemsSource = parts.Select(part => new MaterialItem(part, CanResume(part))).ToArray();
+            }
+            else if (selectedCategory != null)
+            {
+                libraryTitle.Text = selectedCategory;
+                var entries = available.Where(content => content.Category == selectedCategory).ToArray();
+                materialCount.Text = languageName + "  ·  " + entries.Length + " 项内容";
+                materials.ItemsSource = entries.Select(content => new MaterialItem(content, splitPractice.IsChecked == true,
+                    content == practiceContent && CanResume(content.Whole))).ToArray();
             }
             else
             {
-                var videos = articles.Where(HasEpisode).GroupBy(article => article.SourceUrl).ToArray();
-                var other = articles.Where(article => !HasEpisode(article)).ToArray();
-                libraryTitle.Text = Languages.Names[(int)language] + " 练习素材";
-                materialCount.Text = other.Length + " 篇素材" + (videos.Length == 0 ? "" : " · " + videos.Length + " 集视频字幕");
-                materials.ItemsSource = videos.Select(video => new MaterialItem(video))
-                    .Concat(other.Select(item => new MaterialItem(item, CanResume(item)))).ToArray();
+                var categories = available.GroupBy(content => content.Category)
+                    .OrderBy(group => group.Key == Article.DefaultCategory).ToArray();
+                libraryTitle.Text = languageName + " 素材库";
+                materialCount.Text = categories.Length + " 个分类";
+                materials.ItemsSource = categories.Select(category => new MaterialItem(category)).ToArray();
             }
-            materialScroll.ScrollToTop();
-        }
-
-        private static bool HasEpisode(Article article)
-        {
-            return !String.IsNullOrEmpty(article.SourceUrl) && !String.IsNullOrEmpty(article.EpisodeTitle);
+            materialScroll.ScrollToVerticalOffset(offset);
         }
 
         private bool CanResume(Article article)
@@ -831,17 +945,38 @@ namespace QiaoZi
             var item = button == null ? null : button.DataContext as MaterialItem;
             if (item == null)
                 return;
-            if (item.EpisodeUrl != null)
+            if (item.Category != null)
             {
-                episodeListOffset = materialScroll.VerticalOffset;
-                selectedEpisode = item.EpisodeUrl;
+                categoryListOffset = materialScroll.VerticalOffset;
+                selectedCategory = item.Category;
                 ShowLibrary();
             }
+            else if (item.Content != null)
+            {
+                contentListOffset = materialScroll.VerticalOffset;
+                ChooseContent(item.Content, false);
+            }
             else
-                OpenArticle(item.Article);
+            {
+                segmentListOffset = materialScroll.VerticalOffset;
+                OpenArticle(segmentContent, item.Segment);
+            }
         }
 
-        private void OpenArticle(Article article)
+        private void ChooseContent(MaterialContent content, bool startFirstSegment)
+        {
+            selectedCategory = content.Category;
+            segmentContent = splitPractice.IsChecked == true && content.Segments.Length > 1 ? content : null;
+            segmentListOffset = 0;
+            if (segmentContent == null)
+                OpenArticle(content, content.Whole);
+            else if (startFirstSegment)
+                OpenArticle(content, content.Segments[0]);
+            else
+                ShowLibrary();
+        }
+
+        private void OpenArticle(MaterialContent content, Article article)
         {
             reconfiguring = true;
             PracticeLanguage language = Languages.ForArticle(article);
@@ -851,10 +986,11 @@ namespace QiaoZi
             practiceMode.ItemsSource = new[] { "输入法跟打", keyModeNames[(int)language] };
             practiceMode.SelectedIndex = mode;
             reconfiguring = false;
-            selectedEpisode = HasEpisode(article) ? article.SourceUrl : null;
-            practiceTitle.Text = article.Title;
-            practiceEpisode.Text = article.DisplayEpisodeTitle;
-            practiceEpisode.Visibility = selectedEpisode == null ? Visibility.Collapsed : Visibility.Visible;
+            practiceContent = content;
+            practiceTitle.Text = segmentContent == null ? content.Title : article.Title;
+            practiceEpisode.Text = Languages.Names[(int)language] + " / " + content.Category +
+                (segmentContent == null ? "" : " / " + content.Title);
+            practiceEpisode.Visibility = Visibility.Visible;
             libraryView.Visibility = Visibility.Collapsed;
             practiceView.Visibility = Visibility.Visible;
             if (CanResume(article))
@@ -870,8 +1006,9 @@ namespace QiaoZi
         private void ConfigureInput(bool textMode, PracticeLanguage language)
         {
             InputMethod.SetIsInputMethodEnabled(input, textMode);
-            input.FontFamily = new FontFamily(language == PracticeLanguage.Japanese ? "Yu Gothic UI, Meiryo"
-                : language == PracticeLanguage.Korean ? "Malgun Gothic" : "Georgia, Microsoft YaHei");
+            input.FontFamily = language == PracticeLanguage.Japanese ? AnnotatedPassage.JapaneseFontFamily
+                : new FontFamily(language == PracticeLanguage.Korean ? "Malgun Gothic" : "Georgia, Microsoft YaHei");
+            input.FontWeight = language == PracticeLanguage.Japanese ? AnnotatedPassage.JapaneseTextWeight : FontWeights.Normal;
         }
 
         private void ResetPractice(bool focusInput)
@@ -1220,19 +1357,17 @@ namespace QiaoZi
             if (resume)
                 TogglePause();
 
-            Article article = ImportWindow.Show(window, SelectedLanguage);
-            if (article != null)
+            List<Article[]> imported = ImportWindow.Show(window, SelectedLanguage, contents, selectedCategory);
+            if (imported != null)
             {
                 try
                 {
-                    ArticleLibrary.Save(article);
-                    library.Add(article);
-                    OpenArticle(article);
+                    SaveImported(imported);
                     return;
                 }
                 catch (Exception error)
                 {
-                    ShowMessage(window, "保存文章失败。\n" + error.Message);
+                    ShowMessage(window, "保存素材失败。\n" + error.Message);
                 }
             }
 
@@ -1241,31 +1376,56 @@ namespace QiaoZi
             FocusInput();
         }
 
+        private void SaveImported(List<Article[]> imported)
+        {
+            var saved = ArticleLibrary.Save(imported);
+            MaterialContent firstContent = null;
+            foreach (Article[] entry in saved)
+            {
+                Article first = entry[0];
+                MaterialContent content = first.EpisodeKey == null ? null : contents.FirstOrDefault(item =>
+                    item.Language == Languages.ForArticle(first) && item.Category == first.Category && item.First.EpisodeKey == first.EpisodeKey);
+                if (content == null)
+                {
+                    content = MaterialContent.Group(entry).Single();
+                    contents.Add(content);
+                }
+                if (firstContent == null)
+                    firstContent = content;
+            }
+            categoryListOffset = contentListOffset = segmentListOffset = 0;
+            if (saved.Count == 1)
+            {
+                ChooseContent(firstContent, true);
+                return;
+            }
+            reconfiguring = true;
+            languagePicker.SelectedIndex = (int)firstContent.Language;
+            reconfiguring = false;
+            selectedCategory = firstContent.Category;
+            segmentContent = null;
+            ShowLibrary();
+        }
+
         internal static void ShowMessage(Window owner, string message)
         {
             MessageBox.Show(owner, message, "ReiboType", MessageBoxButton.OK, MessageBoxImage.Information);
         }
 
-        private static Brush BrushFrom(string hex)
-        {
-            var brush = (Brush)new BrushConverter().ConvertFromString(hex);
-            brush.Freeze();
-            return brush;
-        }
     }
 
     internal static class ImportWindow
     {
-        public static Article Show(Window owner, PracticeLanguage currentLanguage)
+        public static List<Article[]> Show(Window owner, PracticeLanguage currentLanguage, IList<MaterialContent> contents, string initialCategory)
         {
             var dialog = new Window
             {
-                Title = "导入文章",
+                Title = "导入素材",
                 Owner = owner,
                 Width = 550,
-                Height = currentLanguage == PracticeLanguage.Chinese ? 490 : 550,
-                MinWidth = 420,
-                MinHeight = 410,
+                Height = 590,
+                MinWidth = 450,
+                MinHeight = 460,
                 WindowStartupLocation = WindowStartupLocation.CenterOwner,
                 Background = owner.Background,
                 Foreground = owner.Foreground,
@@ -1273,25 +1433,49 @@ namespace QiaoZi
                 FontSize = 14,
                 ShowInTaskbar = false
             };
-            var layout = new DockPanel { Margin = new Thickness(22) };
-            dialog.Content = layout;
-
+            dialog.Resources[typeof(TextBox)] = owner.FindResource("ThemedTextEntry");
+            dialog.Resources[SystemColors.HighlightBrushKey] = owner.FindResource("AccentSelected");
+            dialog.Resources[SystemColors.HighlightTextBrushKey] = owner.FindResource("Ink");
+            dialog.Resources[SystemColors.InactiveSelectionHighlightBrushKey] = owner.FindResource("AccentPale");
+            var outer = new DockPanel { Margin = new Thickness(22) };
+            dialog.Content = outer;
+            var footer = new DockPanel { Margin = new Thickness(0, 10, 0, 0) };
+            DockPanel.SetDock(footer, Dock.Bottom);
+            outer.Children.Add(footer);
+            var choose = new Button { Content = "打开文件…", Style = (Style)owner.FindResource("ButtonBase"), ToolTip = "TXT 原文或 JSON 素材包" };
+            var template = new Button { Content = "保存模板…", Style = (Style)owner.FindResource("ButtonBase"), Margin = new Thickness(6, 0, 0, 0) };
+            footer.Children.Add(choose);
+            footer.Children.Add(template);
             var actions = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right };
-            DockPanel.SetDock(actions, Dock.Bottom);
-            layout.Children.Add(actions);
+            footer.Children.Add(actions);
             var cancel = new Button { Content = "取消", IsCancel = true, Style = (Style)owner.FindResource("ButtonBase") };
             var save = new Button { Content = "保存并练习", Style = (Style)owner.FindResource("PrimaryButton"), Margin = new Thickness(8, 0, 0, 0) };
             actions.Children.Add(cancel);
             actions.Children.Add(save);
 
+            var panels = new Grid();
+            outer.Children.Add(panels);
+            var layout = new DockPanel();
+            panels.Children.Add(layout);
+            var preview = new DockPanel { Visibility = Visibility.Collapsed };
+            panels.Children.Add(preview);
+            var previewTop = new DockPanel { Margin = new Thickness(0, 0, 0, 12) };
+            DockPanel.SetDock(previewTop, Dock.Top);
+            preview.Children.Add(previewTop);
+            var edit = new Button { Content = "返回填写", Style = (Style)owner.FindResource("ButtonBase") };
+            DockPanel.SetDock(edit, Dock.Right);
+            previewTop.Children.Add(edit);
+            var summary = new TextBlock { FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center,
+                TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 0, 8, 0) };
+            previewTop.Children.Add(summary);
+            var titles = new ListBox();
+            AutomationName(titles, "待导入的内容");
+            preview.Children.Add(titles);
             var heading = new DockPanel { Margin = new Thickness(0, 0, 0, 12), LastChildFill = true };
             DockPanel.SetDock(heading, Dock.Top);
             layout.Children.Add(heading);
             var title = new TextBox { Padding = new Thickness(8, 5, 8, 5), MaxLength = 80, VerticalContentAlignment = VerticalAlignment.Center };
-            AutomationName(title, "文章标题");
-            var choose = new Button { Content = "打开 TXT 文件", Style = (Style)owner.FindResource("ButtonBase"), Margin = new Thickness(10, 0, 0, 0) };
-            DockPanel.SetDock(choose, Dock.Right);
-            heading.Children.Add(choose);
+            AutomationName(title, "素材标题");
             heading.Children.Add(new Label { Content = "标题", Target = title, Padding = new Thickness(0, 0, 8, 0), VerticalAlignment = VerticalAlignment.Center });
             heading.Children.Add(title);
 
@@ -1300,10 +1484,24 @@ namespace QiaoZi
             layout.Children.Add(languageRow);
             var language = new ComboBox { ItemsSource = Languages.Names, SelectedIndex = (int)currentLanguage,
                 Width = 126, Style = (Style)owner.FindResource("Picker") };
-            AutomationName(language, "文章语言");
+            AutomationName(language, "素材语言");
             languageRow.Children.Add(new Label { Content = "语言", Target = language,
                 Padding = new Thickness(0, 0, 8, 0), VerticalAlignment = VerticalAlignment.Center });
             languageRow.Children.Add(language);
+            var subtitle = new CheckBox { Content = "每行一句", Style = (Style)owner.FindResource("KeyboardSwitch"), Margin = new Thickness(15, 0, 0, 0),
+                VerticalAlignment = VerticalAlignment.Center };
+            languageRow.Children.Add(subtitle);
+
+            var categoryRow = new DockPanel { Margin = new Thickness(0, 0, 0, 12) };
+            DockPanel.SetDock(categoryRow, Dock.Top);
+            layout.Children.Add(categoryRow);
+            var category = new ComboBox { IsEditable = true, IsTextSearchEnabled = false,
+                Style = (Style)owner.FindResource("Picker"), VerticalContentAlignment = VerticalAlignment.Center,
+                ToolTip = "选择已有分类，也可以直接输入新的分类名称" };
+            AutomationName(category, "素材分类");
+            categoryRow.Children.Add(new Label { Content = "分类", Target = category, Padding = new Thickness(0, 0, 8, 0),
+                VerticalAlignment = VerticalAlignment.Center });
+            categoryRow.Children.Add(category);
 
             var translationPanel = new StackPanel { Margin = new Thickness(0, 0, 0, 12) };
             DockPanel.SetDock(translationPanel, Dock.Bottom);
@@ -1316,18 +1514,10 @@ namespace QiaoZi
                 TextWrapping = TextWrapping.Wrap,
                 Padding = new Thickness(9)
             };
-            translationPanel.Children.Add(new Label { Content = "中文译文（可选，每行对应正文一句）",
-                Target = translation, Padding = new Thickness(0, 0, 0, 6) });
+            var translationLabel = new Label { Target = translation, Padding = new Thickness(0, 0, 0, 6) };
+            translationPanel.Children.Add(translationLabel);
             translationPanel.Children.Add(translation);
             AutomationName(translation, "中文译文，每行对应正文一句");
-            Action updateTranslationField = delegate
-            {
-                translationPanel.Visibility = language.SelectedIndex == (int)PracticeLanguage.Chinese
-                    ? Visibility.Collapsed : Visibility.Visible;
-            };
-            language.SelectionChanged += delegate { updateTranslationField(); };
-            updateTranslationField();
-
             var body = new TextBox
             {
                 AcceptsReturn = true,
@@ -1336,16 +1526,67 @@ namespace QiaoZi
                 Margin = new Thickness(0, 0, 0, 12),
                 Padding = new Thickness(9)
             };
-            var label = new Label { Content = "正文（可直接粘贴）", Target = body, Padding = new Thickness(0, 0, 0, 6) };
+            var label = new Label { Target = body, Padding = new Thickness(0, 0, 0, 6) };
             DockPanel.SetDock(label, Dock.Top);
             layout.Children.Add(label);
             layout.Children.Add(body);
-            AutomationName(body, "文章正文");
+            AutomationName(body, "素材原文");
 
-            Article imported = null;
+            Action updateFields = delegate
+            {
+                label.Content = subtitle.IsChecked == true ? "原文（每行一句）" : "原文";
+                translationLabel.Content = subtitle.IsChecked == true ? "中文译文（可选，逐行对应，缺译可留空）" : "中文译文（可选，每行对应原文一句）";
+            };
+            Action updateCategories = delegate
+            {
+                var selected = (PracticeLanguage)language.SelectedIndex;
+                category.ItemsSource = contents.Where(item => item.Language == selected)
+                    .Select(item => item.Category).Distinct().ToArray();
+                category.Text = selected == currentLanguage && initialCategory != null ? initialCategory : Article.DefaultCategory;
+                updateFields();
+            };
+            language.SelectionChanged += delegate { updateCategories(); };
+            subtitle.Checked += delegate { updateFields(); };
+            subtitle.Unchecked += delegate { updateFields(); };
+            updateCategories();
+
+            List<Article[]> imported = null;
+            List<Article[]> pending = null;
+            Action showEditor = delegate
+            {
+                pending = null;
+                preview.Visibility = Visibility.Collapsed;
+                layout.Visibility = Visibility.Visible;
+                save.Content = "保存并练习";
+                body.Focus();
+            };
+            edit.Click += delegate { showEditor(); };
             save.Click += delegate
             {
-                string value = body.Text.Replace("\t", "    ").Trim();
+                if (pending != null)
+                {
+                    imported = pending;
+                    dialog.DialogResult = true;
+                    return;
+                }
+                var selectedLanguage = (PracticeLanguage)language.SelectedIndex;
+                string itemTitle = String.IsNullOrWhiteSpace(title.Text) ? "自定义素材" : title.Text.Trim();
+                string itemCategory = String.IsNullOrWhiteSpace(category.Text) ? Article.DefaultCategory : category.Text.Trim();
+                if (subtitle.IsChecked == true)
+                {
+                    try
+                    {
+                        imported = new List<Article[]> { MaterialImport.ReadSubtitles(selectedLanguage, itemCategory, itemTitle, body.Text, translation.Text) };
+                        dialog.DialogResult = true;
+                    }
+                    catch (ArgumentException error) { PracticeWindow.ShowMessage(dialog, error.Message); }
+                    catch (InvalidDataException error) { PracticeWindow.ShowMessage(dialog, error.Message); }
+                    return;
+                }
+
+                string value = body.Text.Replace("\t", "    ");
+                if (selectedLanguage != PracticeLanguage.Korean)
+                    value = value.Trim();
                 if (String.IsNullOrWhiteSpace(value) || value.Length > ArticleLibrary.MaxBodyLength || value.Contains("\0"))
                 {
                     PracticeWindow.ShowMessage(dialog, "请输入纯文本正文，长度须在 1 至 40,000 字符之间。");
@@ -1353,9 +1594,8 @@ namespace QiaoZi
                     return;
                 }
 
-                var selectedLanguage = (PracticeLanguage)language.SelectedIndex;
                 string[] translations = null;
-                if (selectedLanguage != PracticeLanguage.Chinese && !String.IsNullOrWhiteSpace(translation.Text))
+                if (!String.IsNullOrWhiteSpace(translation.Text))
                 {
                     if (translation.Text.Length > ArticleLibrary.MaxBodyLength || translation.Text.Contains("\0"))
                     {
@@ -1364,44 +1604,68 @@ namespace QiaoZi
                         return;
                     }
 
-                    translations = translation.Text.Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries)
-                        .Select(line => line.Trim()).Where(line => line.Length != 0).ToArray();
                     int sentenceCount = SentenceTranslations.SentenceEnds(PracticeSession.Elements(value), selectedLanguage).Count;
-                    if (translations.Length != sentenceCount)
+                    try { translations = MaterialImport.ReadTranslations(translation.Text, sentenceCount); }
+                    catch (InvalidDataException error)
                     {
-                        PracticeWindow.ShowMessage(dialog, "正文识别为 " + sentenceCount + " 句，请每句填写一行译文。"
-                            + "也可以在正文中换行标明句子边界。");
+                        PracticeWindow.ShowMessage(dialog, error.Message);
                         translation.Focus();
                         return;
                     }
                 }
 
-                imported = new Article { Title = String.IsNullOrWhiteSpace(title.Text) ? "自定义文章" : title.Text.Trim(),
-                    Body = value, Language = Languages.Code(selectedLanguage), Translations = translations };
+                imported = new List<Article[]> { new[] { new Article { Title = itemTitle, Body = value,
+                    Language = Languages.Code(selectedLanguage), SeriesTitle = itemCategory, Translations = translations } } };
                 dialog.DialogResult = true;
             };
             choose.Click += delegate
             {
-                var file = new OpenFileDialog { Filter = "文本文件 (*.txt)|*.txt", CheckFileExists = true };
+                var file = new OpenFileDialog { Filter = "练习素材 (*.json;*.txt)|*.json;*.txt|素材包 (*.json)|*.json|纯文本 (*.txt)|*.txt", CheckFileExists = true };
                 if (file.ShowDialog(dialog) != true)
                     return;
                 try
                 {
-                    string value = ArticleLibrary.ReadPlainText(file.FileName, (PracticeLanguage)language.SelectedIndex);
-                    if (value.Trim().Length > ArticleLibrary.MaxBodyLength || value.Contains("\0"))
+                    if (String.Equals(Path.GetExtension(file.FileName), ".json", StringComparison.OrdinalIgnoreCase))
                     {
-                        PracticeWindow.ShowMessage(dialog, "请选择 40,000 字符以内的纯文本文章。");
+                        var entries = MaterialImport.ReadPack(file.FileName);
+                        Article first = entries[0][0];
+                        summary.Text = Languages.Names[(int)Languages.ForArticle(first)] + " / " + first.Category + "  ·  " + entries.Count + " 项内容";
+                        titles.ItemsSource = entries.Select(item => item[0].DisplayEpisodeTitle).ToArray();
+                        pending = entries;
+                        layout.Visibility = Visibility.Collapsed;
+                        preview.Visibility = Visibility.Visible;
+                        save.Content = entries.Count == 1 ? "保存并练习" : "导入素材";
+                        save.Focus();
+                        return;
+                    }
+                    string value = ArticleLibrary.ReadPlainText(file.FileName, (PracticeLanguage)language.SelectedIndex);
+                    if ((subtitle.IsChecked != true && value.Trim().Length > ArticleLibrary.MaxBodyLength) || value.Contains("\0"))
+                    {
+                        PracticeWindow.ShowMessage(dialog, subtitle.IsChecked == true ? "请选择纯文本字幕。" : "请选择 40,000 字符以内的纯文本，或用「每行一句」导入长字幕。");
                         return;
                     }
                     string name = Path.GetFileNameWithoutExtension(file.FileName);
                     title.Text = name.Substring(0, Math.Min(name.Length, title.MaxLength));
                     body.Text = value;
-                    body.Focus();
+                    showEditor();
                 }
                 catch (Exception error)
                 {
-                    PracticeWindow.ShowMessage(dialog, "读取 TXT 失败。\n" + error.Message);
+                    PracticeWindow.ShowMessage(dialog, "读取素材失败。\n" + error.Message);
                 }
+            };
+            template.Click += delegate
+            {
+                var file = new SaveFileDialog { FileName = "素材模板.json", DefaultExt = ".json", Filter = "素材包 (*.json)|*.json" };
+                if (file.ShowDialog(dialog) != true)
+                    return;
+                try
+                {
+                    using (Stream resource = Assembly.GetExecutingAssembly().GetManifestResourceStream("material-template.json"))
+                    using (Stream destination = file.OpenFile())
+                        resource.CopyTo(destination);
+                }
+                catch (Exception error) { PracticeWindow.ShowMessage(dialog, "保存模板失败。\n" + error.Message); }
             };
             dialog.ContentRendered += delegate { body.Focus(); };
             return dialog.ShowDialog() == true ? imported : null;

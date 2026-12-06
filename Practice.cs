@@ -4,8 +4,10 @@ using System.Diagnostics;
 using System.Globalization;
 using System.IO;
 using System.Linq;
+using System.Net;
 using System.Reflection;
 using System.Text;
+using System.Threading.Tasks;
 using System.Web.Script.Serialization;
 using System.Windows;
 using System.Windows.Controls;
@@ -19,6 +21,9 @@ using Microsoft.Win32;
 
 [assembly: AssemblyTitle("ReiboType")]
 [assembly: AssemblyProduct("ReiboType")]
+[assembly: AssemblyVersion("0.2.0.0")]
+[assembly: AssemblyFileVersion("0.2.0.0")]
+[assembly: AssemblyInformationalVersion("0.2.0")]
 
 namespace QiaoZi
 {
@@ -518,6 +523,7 @@ namespace QiaoZi
         {
             public Article Segment { get; private set; }
             public MaterialContent Content { get; private set; }
+            public OnlineMaterial Online { get; private set; }
             public string Category { get; private set; }
             public string Title { get; private set; }
             public string OriginalTitle { get; private set; }
@@ -536,9 +542,21 @@ namespace QiaoZi
             }
 
             public MaterialItem(IGrouping<string, MaterialContent> category)
+                : this(category.Key, category.Count())
             {
-                Category = Title = category.Key;
-                SizeLabel = category.Count() + " 项内容";
+            }
+
+            public MaterialItem(string category, int count)
+            {
+                Category = Title = category;
+                SizeLabel = count + " 项内容";
+            }
+
+            public MaterialItem(OnlineMaterial entry, bool downloaded)
+            {
+                Online = entry;
+                Title = entry.Title;
+                SizeLabel = Action = downloaded ? "已下载" : "下载并练习";
             }
 
             public MaterialItem(MaterialContent content, bool segmented, bool canContinue)
@@ -560,6 +578,7 @@ namespace QiaoZi
             }
         }
 
+        private const string OnlineProxyPreference = "online-proxy.txt";
         private static readonly string PreferenceDirectory = Path.Combine(
             Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "QiaoZi");
         private readonly Window window;
@@ -569,6 +588,10 @@ namespace QiaoZi
         private readonly ItemsControl materials;
         private readonly ScrollViewer materialScroll;
         private readonly Button libraryBackButton;
+        private readonly Button onlineLibraryButton;
+        private readonly Button onlineRefreshButton;
+        private readonly Button onlineProxyButton;
+        private readonly TextBlock onlineStatus;
         private readonly CheckBox splitPractice;
         private readonly TextBlock libraryTitle;
         private readonly TextBlock materialCount;
@@ -600,6 +623,16 @@ namespace QiaoZi
         private readonly Border keyboardPanel;
         private readonly CheckBox showKeyboard;
         private readonly List<MaterialContent> contents;
+        private readonly OnlineMaterialLibrary onlineLibrary = new OnlineMaterialLibrary(
+            Path.Combine(PreferenceDirectory, "OnlineMaterials"));
+        private OnlineMaterial[] onlineEntries = new OnlineMaterial[0];
+        private OnlineMaterial onlinePracticeEntry;
+        private MaterialContent onlinePracticeContent;
+        private bool showingOnline;
+        private bool onlineCatalogRequested;
+        private bool onlineBusy;
+        private string onlineNotice;
+        private int libraryViewVersion;
         private readonly int[] minutes = { 0, 1, 3, 5 };
         private Article selectedArticle;
         private MaterialContent practiceContent;
@@ -643,6 +676,16 @@ namespace QiaoZi
             materials = Find<ItemsControl>("Materials");
             materialScroll = Find<ScrollViewer>("MaterialScroll");
             libraryBackButton = Find<Button>("LibraryBackButton");
+            onlineLibraryButton = Find<Button>("OnlineLibraryButton");
+            onlineRefreshButton = Find<Button>("OnlineRefreshButton");
+            onlineProxyButton = Find<Button>("OnlineProxyButton");
+            onlineStatus = Find<TextBlock>("OnlineStatus");
+            string savedProxy = ReadPreference(OnlineProxyPreference);
+            if (savedProxy != null)
+            {
+                try { onlineLibrary.ProxyPrefix = savedProxy; }
+                catch (ArgumentException) { onlineNotice = "已恢复默认备用地址，原设置格式无效。"; }
+            }
             splitPractice = Find<CheckBox>("SplitPractice");
             splitPractice.IsChecked = ReadPreference("library-mode.txt") == "segments";
             libraryTitle = Find<TextBlock>("LibraryTitle");
@@ -761,6 +804,20 @@ namespace QiaoZi
                 }
             };
             materials.AddHandler(Button.ClickEvent, new RoutedEventHandler(OnMaterialSelected));
+            onlineLibraryButton.Click += async delegate
+            {
+                showingOnline = !showingOnline;
+                if (showingOnline && !onlineCatalogRequested)
+                {
+                    onlineEntries = onlineLibrary.ReadCatalog();
+                    onlineCatalogRequested = onlineEntries.Length != 0;
+                }
+                ShowLanguageLibrary();
+                if (showingOnline && !onlineCatalogRequested)
+                    await RefreshOnlineCatalog();
+            };
+            onlineRefreshButton.Click += async delegate { await RefreshOnlineCatalog(); };
+            onlineProxyButton.Click += delegate { ConfigureOnlineProxy(); };
             splitPractice.Checked += OnLibraryModeChanged;
             splitPractice.Unchecked += OnLibraryModeChanged;
             libraryBackButton.Click += delegate
@@ -857,15 +914,16 @@ namespace QiaoZi
             FocusInput();
         }
 
-        private static void WritePreference(string file, string value)
+        private static bool WritePreference(string file, string value)
         {
             try
             {
                 Directory.CreateDirectory(PreferenceDirectory);
                 File.WriteAllText(Path.Combine(PreferenceDirectory, file), value);
+                return true;
             }
-            catch (IOException) { }
-            catch (UnauthorizedAccessException) { }
+            catch (IOException) { return false; }
+            catch (UnauthorizedAccessException) { return false; }
         }
 
         private void OnLibraryModeChanged(object sender, RoutedEventArgs args)
@@ -895,11 +953,13 @@ namespace QiaoZi
 
         private void ShowLibrary(double offset = 0)
         {
+            libraryViewVersion++;
             if (IsPracticing && session != null && session.Phase == PracticePhase.Running)
                 TogglePause();
 
             practiceView.Visibility = Visibility.Collapsed;
             libraryView.Visibility = Visibility.Visible;
+            ShowOnlineStatus();
             PracticeLanguage language = SelectedLanguage;
             string languageName = Languages.Names[(int)language];
             var available = contents.Where(content => content.Language == language);
@@ -914,6 +974,24 @@ namespace QiaoZi
                 Article[] parts = segmentContent.Segments;
                 materialCount.Text = languageName + " / " + selectedCategory + "  ·  " + parts.Length + " 段";
                 materials.ItemsSource = parts.Select(part => new MaterialItem(part, CanResume(part))).ToArray();
+            }
+            else if (showingOnline)
+            {
+                var entries = onlineEntries.Where(entry => entry.Language == language);
+                if (selectedCategory == null)
+                {
+                    var categories = entries.GroupBy(entry => entry.Category).ToArray();
+                    libraryTitle.Text = languageName + " 在线素材库";
+                    materialCount.Text = categories.Length + " 个分类";
+                    materials.ItemsSource = categories.Select(category => new MaterialItem(category.Key, category.Count())).ToArray();
+                }
+                else
+                {
+                    var category = entries.Where(entry => entry.Category == selectedCategory).ToArray();
+                    libraryTitle.Text = selectedCategory;
+                    materialCount.Text = languageName + " / 在线素材库  ·  " + category.Length + " 项内容";
+                    materials.ItemsSource = category.Select(entry => new MaterialItem(entry, onlineLibrary.HasDownload(entry))).ToArray();
+                }
             }
             else if (selectedCategory != null)
             {
@@ -939,7 +1017,165 @@ namespace QiaoZi
             return ReferenceEquals(article, selectedArticle) && session != null && session.Phase == PracticePhase.Paused;
         }
 
-        private void OnMaterialSelected(object sender, RoutedEventArgs args)
+        private void ShowOnlineStatus()
+        {
+            onlineLibraryButton.Content = showingOnline ? "本地素材库" : "在线素材库";
+            onlineRefreshButton.Visibility = showingOnline && segmentContent == null ? Visibility.Visible : Visibility.Collapsed;
+            onlineProxyButton.Visibility = onlineRefreshButton.Visibility;
+            onlineRefreshButton.IsEnabled = !onlineBusy;
+            onlineProxyButton.IsEnabled = !onlineBusy;
+            onlineStatus.Text = showingOnline ? onlineNotice : null;
+            onlineStatus.Visibility = String.IsNullOrEmpty(onlineStatus.Text) ? Visibility.Collapsed : Visibility.Visible;
+        }
+
+        private void ConfigureOnlineProxy()
+        {
+            var dialog = new Window
+            {
+                Owner = window, Title = "在线素材备用地址", Width = 490,
+                WindowStartupLocation = WindowStartupLocation.CenterOwner, ResizeMode = ResizeMode.NoResize,
+                SizeToContent = SizeToContent.Height, ShowInTaskbar = false, Background = window.Background,
+                Foreground = window.Foreground, FontFamily = window.FontFamily, FontSize = 14
+            };
+            var panel = new StackPanel { Margin = new Thickness(22) };
+            dialog.Content = panel;
+            var address = new TextBox
+            {
+                Text = onlineLibrary.ProxyPrefix, MaxLength = 1024, MinHeight = 34, Padding = new Thickness(8, 5, 8, 5),
+                Style = (Style)window.FindResource("ThemedTextEntry")
+            };
+            panel.Children.Add(new Label { Content = "备用前缀", Target = address, Padding = new Thickness(0, 0, 0, 6) });
+            panel.Children.Add(address);
+            System.Windows.Automation.AutomationProperties.SetName(address, "备用前缀");
+            panel.Children.Add(new TextBlock
+            {
+                Text = "GitHub 直连失败时使用。例如 " + OnlineMaterialLibrary.DefaultProxyPrefix + "。留空可关闭。",
+                Style = (Style)window.FindResource("FieldLabel"), TextWrapping = TextWrapping.Wrap,
+                Margin = new Thickness(0, 7, 0, 0)
+            });
+            var error = new TextBlock
+            {
+                Foreground = (Brush)window.FindResource("Danger"), TextWrapping = TextWrapping.Wrap,
+                Margin = new Thickness(0, 7, 0, 0), Visibility = Visibility.Collapsed
+            };
+            panel.Children.Add(error);
+            var footer = new DockPanel { Margin = new Thickness(0, 16, 0, 0) };
+            panel.Children.Add(footer);
+            var restore = new Button { Content = "恢复默认", Style = (Style)window.FindResource("ButtonBase") };
+            DockPanel.SetDock(restore, Dock.Left);
+            footer.Children.Add(restore);
+            var actions = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right };
+            footer.Children.Add(actions);
+            actions.Children.Add(new Button { Content = "取消", IsCancel = true, Style = (Style)window.FindResource("ButtonBase") });
+            var save = new Button { Content = "保存", IsDefault = true, Style = (Style)window.FindResource("PrimaryButton"),
+                Margin = new Thickness(8, 0, 0, 0) };
+            actions.Children.Add(save);
+            restore.Click += delegate { address.Text = OnlineMaterialLibrary.DefaultProxyPrefix; };
+            address.TextChanged += delegate { error.Visibility = Visibility.Collapsed; };
+            save.Click += delegate
+            {
+                try
+                {
+                    string prefix = OnlineMaterialLibrary.NormalizeProxyPrefix(address.Text);
+                    if (!WritePreference(OnlineProxyPreference, prefix))
+                    {
+                        error.Text = "无法保存设置，请检查本地设置目录的写入权限。";
+                        error.Visibility = Visibility.Visible;
+                        return;
+                    }
+                    onlineLibrary.ProxyPrefix = prefix;
+                    onlineNotice = prefix.Length == 0 ? "备用地址已关闭。" : "备用地址已保存。";
+                    dialog.DialogResult = true;
+                }
+                catch (ArgumentException ex)
+                {
+                    error.Text = ex.Message;
+                    error.Visibility = Visibility.Visible;
+                    address.Focus();
+                }
+            };
+            dialog.Loaded += delegate { address.Focus(); address.SelectAll(); };
+            if (dialog.ShowDialog() == true)
+                ShowOnlineStatus();
+        }
+
+        private async Task RefreshOnlineCatalog()
+        {
+            if (onlineBusy)
+                return;
+            onlineBusy = true;
+            onlineCatalogRequested = true;
+            onlineNotice = "正在读取 GitHub 素材目录…";
+            ShowOnlineStatus();
+            try
+            {
+                onlineEntries = await Task.Run(() => onlineLibrary.RefreshCatalog());
+                onlineNotice = onlineLibrary.LastFetchUsedProxy ? "目录已通过备用地址更新。" : null;
+                if (showingOnline && selectedCategory != null &&
+                    !onlineEntries.Any(entry => entry.Language == SelectedLanguage && entry.Category == selectedCategory))
+                    selectedCategory = null;
+            }
+            catch (WebException)
+            {
+                onlineNotice = onlineEntries.Length > 0 ? "在线目录连接失败，已下载的素材可以离线练习。"
+                    : "在线目录连接失败，请检查网络或备用地址。";
+            }
+            catch (InvalidDataException error) { onlineNotice = error.Message; }
+            catch (IOException) { onlineNotice = "无法保存在线目录，请重试。"; }
+            catch (UnauthorizedAccessException) { onlineNotice = "无法写入本地在线素材文件夹。"; }
+            finally
+            {
+                onlineBusy = false;
+                if (showingOnline && !IsPracticing)
+                    ShowLibrary(materialScroll.VerticalOffset);
+            }
+        }
+
+        private async Task OpenOnlineMaterial(OnlineMaterial entry)
+        {
+            if (onlineBusy)
+                return;
+            if (onlinePracticeEntry != null && entry.Key == onlinePracticeEntry.Key &&
+                entry.Digest == onlinePracticeEntry.Digest && practiceContent == onlinePracticeContent &&
+                session != null && session.Phase == PracticePhase.Paused)
+            {
+                ChooseContent(onlinePracticeContent, false);
+                return;
+            }
+
+            int viewVersion = libraryViewVersion;
+            onlineBusy = true;
+            onlineNotice = onlineLibrary.HasDownload(entry)
+                ? "正在打开「" + entry.Title + "」…" : "正在下载「" + entry.Title + "」…";
+            ShowOnlineStatus();
+            MaterialContent content = null;
+            try
+            {
+                content = await Task.Run(() => onlineLibrary.GetMaterial(entry));
+                onlineNotice = null;
+            }
+            catch (WebException) { onlineNotice = "这篇素材下载失败，请检查网络或备用地址。"; }
+            catch (InvalidDataException error) { onlineNotice = error.Message; }
+            catch (IOException) { onlineNotice = "无法读取或保存这篇素材，请重试。"; }
+            catch (UnauthorizedAccessException) { onlineNotice = "无法写入本地在线素材文件夹。"; }
+            finally
+            {
+                onlineBusy = false;
+                ShowOnlineStatus();
+            }
+            if (content == null || !showingOnline || IsPracticing)
+                return;
+            if (viewVersion != libraryViewVersion)
+            {
+                ShowLibrary(materialScroll.VerticalOffset);
+                return;
+            }
+            onlinePracticeEntry = entry;
+            onlinePracticeContent = content;
+            ChooseContent(content, false);
+        }
+
+        private async void OnMaterialSelected(object sender, RoutedEventArgs args)
         {
             var button = args.OriginalSource as Button;
             var item = button == null ? null : button.DataContext as MaterialItem;
@@ -956,6 +1192,11 @@ namespace QiaoZi
                 contentListOffset = materialScroll.VerticalOffset;
                 ChooseContent(item.Content, false);
             }
+            else if (item.Online != null)
+            {
+                contentListOffset = materialScroll.VerticalOffset;
+                await OpenOnlineMaterial(item.Online);
+            }
             else
             {
                 segmentListOffset = materialScroll.VerticalOffset;
@@ -965,7 +1206,8 @@ namespace QiaoZi
 
         private void ChooseContent(MaterialContent content, bool startFirstSegment)
         {
-            selectedCategory = content.Category;
+            if (!showingOnline)
+                selectedCategory = content.Category;
             segmentContent = splitPractice.IsChecked == true && content.Segments.Length > 1 ? content : null;
             segmentListOffset = 0;
             if (segmentContent == null)
@@ -1353,11 +1595,12 @@ namespace QiaoZi
 
         private void ImportArticle()
         {
+            libraryViewVersion++;
             bool resume = IsPracticing && session != null && session.Phase == PracticePhase.Running;
             if (resume)
                 TogglePause();
 
-            List<Article[]> imported = ImportWindow.Show(window, SelectedLanguage, contents, selectedCategory);
+            List<Article[]> imported = ImportWindow.Show(window, SelectedLanguage, contents, showingOnline ? null : selectedCategory);
             if (imported != null)
             {
                 try
@@ -1379,6 +1622,7 @@ namespace QiaoZi
         private void SaveImported(List<Article[]> imported)
         {
             var saved = ArticleLibrary.Save(imported);
+            showingOnline = false;
             MaterialContent firstContent = null;
             foreach (Article[] entry in saved)
             {

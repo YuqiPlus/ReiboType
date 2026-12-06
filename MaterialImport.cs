@@ -14,7 +14,11 @@ namespace QiaoZi
 
         public static List<Article[]> ReadPack(string path)
         {
-            string json = File.ReadAllText(path, new UTF8Encoding(false, true));
+            return ParsePack(File.ReadAllText(path, new UTF8Encoding(false, true)));
+        }
+
+        internal static List<Article[]> ParsePack(string json)
+        {
             object root;
             try
             {

@@ -14,7 +14,7 @@ $references = @(
 
 $launcherPath = Join-Path $PSScriptRoot 'ReiboType.exe'
 $iconPath = Join-Path $PSScriptRoot 'ReiboType.ico'
-$sources = 'Practice.cs', 'KeyboardGuide.cs', 'AnnotatedPassage.cs', 'LanguageReadings.cs', 'MaterialContent.cs', 'MaterialImport.cs' | ForEach-Object {
+$sources = 'Practice.cs', 'KeyboardGuide.cs', 'AnnotatedPassage.cs', 'LanguageReadings.cs', 'MaterialContent.cs', 'MaterialImport.cs', 'OnlineMaterialLibrary.cs' | ForEach-Object {
     Join-Path $PSScriptRoot $_
 }
 $resources = 'Practice.xaml', 'Reibo.png', 'Pinyin.txt', 'Pinyin.LICENSE.txt', 'JapaneseReadings.tsv.gz', 'JapaneseReadings.LICENSE.txt', 'material-template.json' | ForEach-Object {

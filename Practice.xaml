@@ -446,10 +446,20 @@
                                 <CheckBox x:Name="SplitPractice" DockPanel.Dock="Right" Content="分段练习" Style="{StaticResource KeyboardSwitch}"
                                           Margin="20,0,0,0" VerticalAlignment="Center" AutomationProperties.Name="分段练习"
                                           ToolTip="开启后可选择其中一段练习" />
+                                <Button x:Name="OnlineLibraryButton" DockPanel.Dock="Right" Content="在线素材库"
+                                        Style="{StaticResource ButtonBase}" MinHeight="32" Padding="10,5" Margin="8,0,0,0" VerticalAlignment="Center" />
+                                <Button x:Name="OnlineRefreshButton" DockPanel.Dock="Right" Content="刷新目录"
+                                        Style="{StaticResource ButtonBase}" MinHeight="32" Padding="10,5" Margin="8,0,0,0"
+                                        VerticalAlignment="Center" Visibility="Collapsed" />
+                                <Button x:Name="OnlineProxyButton" DockPanel.Dock="Right" Content="备用地址"
+                                        Style="{StaticResource ButtonBase}" MinHeight="32" Padding="10,5" Margin="8,0,0,0"
+                                        VerticalAlignment="Center" Visibility="Collapsed" />
                                 <TextBlock x:Name="LibraryTitle" FontSize="29" FontWeight="SemiBold" Foreground="{StaticResource Ink}"
                                            VerticalAlignment="Center" TextWrapping="Wrap" />
                             </DockPanel>
                             <TextBlock x:Name="MaterialCount" Style="{StaticResource FieldLabel}" Margin="1,9,0,0" />
+                            <TextBlock x:Name="OnlineStatus" Style="{StaticResource FieldLabel}" Margin="1,6,0,0"
+                                       Foreground="{StaticResource Accent}" TextWrapping="Wrap" Visibility="Collapsed" />
                         </StackPanel>
                         <Border Grid.Row="1" BorderBrush="{StaticResource BorderSoft}" BorderThickness="0,1,0,0" Margin="14,0">
                             <ScrollViewer x:Name="MaterialScroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"

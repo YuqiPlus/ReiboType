@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "park-in-the-morning",
+      "language": "zh",
+      "category": "短篇练习",
+      "title": "公园晨练",
+      "sha256": "771294056ecbbe56718a3c6be89fd13d2003bdedd91b4b82728422aa968d5b36"
+    },
+    {
+      "id": "morning-market",
+      "language": "en",
+      "category": "短篇练习",
+      "title": "Morning market",
+      "sha256": "54e5d3bbe94ca86f73370e21157e094bccc1aba20e1ff5fc7b534d9def6a41cc"
+    },
+    {
+      "id": "office-lunch",
+      "language": "ja",
+      "category": "短篇练习",
+      "title": "昼休みの散歩",
+      "sha256": "c13eaa3e037ad584f9421f1d3d056b436b82253cad81f754aa2713f15dc7d96d"
+    },
+    {
+      "id": "rainy-evening",
+      "language": "ko",
+      "category": "短篇练习",
+      "title": "비 오는 저녁",
+      "sha256": "034cfa4a661c7e1a820f0f5f2c516f332f4b51acfd6d2d4e410106840851a915"
+    }
+  ]
+}

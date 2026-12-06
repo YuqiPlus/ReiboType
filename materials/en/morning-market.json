@@ -1,0 +1,14 @@
+{
+  "language": "en",
+  "category": "短篇练习",
+  "items": [
+    {
+      "title": "Morning market",
+      "lines": [
+        { "text": "The morning market was just opening when we arrived.", "translation": "我们到的时候，早市刚刚开张。" },
+        { "text": "A baker set a tray of warm rolls beside the door, and we stopped to buy two.", "translation": "面包师把一盘还热着的小面包摆在门边，我们停下来买了两个。" },
+        { "text": "On the way home, the paper bag kept my hands warm.", "translation": "回家的路上，装着面包的纸袋把我的手捂得暖暖的。" }
+      ]
+    }
+  ]
+}

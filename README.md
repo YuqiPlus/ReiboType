@@ -6,9 +6,9 @@
 
 ReiboType 是一款面向简体中文、英语、日语和韩语的 Windows 打字练习工具。你可以用熟悉的输入法练习整句，也可以跟着原文下方的提示练键位。
 
-**[下载 Windows 便携版 v0.2.0](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-windows.zip)** · [发布说明](https://github.com/YuqiPlus/ReiboType/releases/tag/v0.2.0) · [素材导入模板](material-template.json)
+**[下载 Windows 安装版 v0.2.0](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-windows-setup.exe)** · [Windows 便携版](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-windows.zip) · [发布说明](https://github.com/YuqiPlus/ReiboType/releases/tag/v0.2.0) · [素材导入模板](material-template.json)
 
-下载 ZIP，解压后双击 `ReiboType.exe`。从左侧选择语言和素材，就能开始练习。
+双击下载的安装程序后按向导操作，安装完成后可从开始菜单启动。便携版解压 ZIP 后双击 `ReiboType.exe`。打开软件后，从左侧选择语言和素材即可开始练习。
 
 ## 练习方式
 
@@ -28,6 +28,8 @@ ReiboType 是一款面向简体中文、英语、日语和韩语的 Windows 打�
 
 在 Windows PowerShell 中运行 `.\Build.ps1`。脚本使用系统的 .NET Framework 编译器，在项目目录生成 `ReiboType.exe`。
 
+构建安装包时，在编译程序后用 [Inno Setup](https://jrsoftware.org/inno-setup/downloads) 的 `ISCC.exe` 编译 `Installer.iss`，产物在 `releases` 目录。若编译器的 `Languages` 目录没有 `ChineseSimplified.isl`，可从 [Inno Setup 6.7.4 的简体中文语言文件](https://raw.githubusercontent.com/jrsoftware/issrc/is-6_7_4/Files/Languages/Unofficial/ChineseSimplified.isl) 下载。
+
 ## 许可与商业授权
 
 ReiboType 的自有程序代码采用 [Sustainable Use License 1.0（SUL-1.0）](LICENSE)。
@@ -38,4 +40,4 @@ ReiboType 的自有程序代码采用 [Sustainable Use License 1.0（SUL-1.0）]
 
 中文拼音和日语假名词表沿用各自的第三方许可，详见 [拼音词表许可](Pinyin.LICENSE.txt) 和 [日语词表许可](JapaneseReadings.LICENSE.txt)。
 
-便携版附带日常练习和导入模板。分享自备练习文本时，请确认拥有相应的使用权限。
+安装版和便携版均附带日常练习和导入模板。分享自备练习文本时，请确认拥有相应的使用权限。

@@ -25,8 +25,14 @@ ReiboType 是一款面向简体中文、英语、日语和韩语的 Windows 打�
 
 在 Windows PowerShell 中运行 `.\Build.ps1`。脚本使用系统的 .NET Framework 编译器，在项目目录生成 `ReiboType.exe`。
 
-## 许可与素材
+## 许可与商业授权
 
-ReiboType 目前未声明项目级开源许可证。随包提供的拼音和日语读音数据适用各自的第三方许可，详见 [拼音数据许可](Pinyin.LICENSE.txt) 和 [日语读音数据许可](JapaneseReadings.LICENSE.txt)。
+ReiboType 的自有程序代码采用 [Sustainable Use License 1.0（SUL-1.0）](LICENSE)。
 
-便携版附带日常练习和导入模板。自行导入或分享的文章、字幕和译文，请确认拥有相应的使用权限。
+- **个人和公司内部使用免费**。个人可以免费练字，公司可以免费把 ReiboType 用于员工内部练习，也可以为自己的内部业务使用或修改程序。
+- **对外商业分发需另行授权**。把 ReiboType 或基于它修改的版本作为收费软件出售，或将其代码集成到对外销售的产品中，须事先联系 [YuqiPlus](https://github.com/YuqiPlus) 获取单独的付费商业授权。
+- **免费非商业分享**。可按协议免费分享原版或改版，须保留原版权和许可声明，分发改版时须注明修改。
+
+中文拼音和日语假名词表沿用各自的第三方许可，详见 [拼音词表许可](Pinyin.LICENSE.txt) 和 [日语词表许可](JapaneseReadings.LICENSE.txt)。
+
+便携版附带日常练习和导入模板。分享自备练习文本时，请确认拥有相应的使用权限。

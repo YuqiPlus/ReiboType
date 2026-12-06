@@ -1,0 +1,7827 @@
+{
+  "language": "ja",
+  "category": "漫威",
+  "items": [
+    {
+      "title": "复仇者联盟4：终局之战",
+      "lines": [
+        {
+          "text": "よし そこで止めて",
+          "translation": "好，先停在那儿。"
+        },
+        {
+          "text": "狙いはいい？",
+          "translation": "瞄准了吗？"
+        },
+        {
+          "text": "ちょっと直そうか",
+          "translation": "我们来调整一下。"
+        },
+        {
+          "text": "足はこう",
+          "translation": "脚要这样放。"
+        },
+        {
+          "text": "つま先を開いて",
+          "translation": "脚尖分开。"
+        },
+        {
+          "text": "姿勢はこう いいね？",
+          "translation": "姿势要这样，好吗？"
+        },
+        {
+          "text": "見える？",
+          "translation": "看得见吗？"
+        },
+        {
+          "text": "本当に？",
+          "translation": "真的？"
+        },
+        {
+          "text": "これでも？これは？",
+          "translation": "这样也能看见？那这样呢？"
+        },
+        {
+          "text": "指は３本",
+          "translation": "用三根手指。"
+        },
+        {
+          "text": "ナイス！",
+          "translation": "漂亮"
+        },
+        {
+          "text": "ナイスピッチ",
+          "translation": "投得真棒，孩子"
+        },
+        {
+          "text": "それ",
+          "translation": "接住"
+        },
+        {
+          "text": "マヨネーズ？マスタード？",
+          "translation": "你们要美乃滋还是芥末酱？"
+        },
+        {
+          "text": "両方？",
+          "translation": "还是都要？"
+        },
+        {
+          "text": "ホットドッグにマヨ？",
+          "translation": "哪有人热狗加美乃滋？"
+        },
+        {
+          "text": "あいつらは",
+          "translation": "妳弟弟吧"
+        },
+        {
+          "text": "マスタード２つ！ ママ",
+          "translation": "两份加芥末酱，谢了，妈妈"
+        },
+        {
+          "text": "了解",
+          "translation": "知道了"
+        },
+        {
+          "text": "ネイトはどっち？",
+          "translation": "奈特，美乃滋还是芥末酱？"
+        },
+        {
+          "text": "ケチャップは？",
+          "translation": "番茄酱呢？"
+        },
+        {
+          "text": "あるわよ",
+          "translation": "好，也有番茄酱"
+        },
+        {
+          "text": "ヒジを意識して",
+          "translation": "注意手肘"
+        },
+        {
+          "text": "よし 〝ホークアイ〟",
+          "translation": "好眼力"
+        },
+        {
+          "text": "矢を抜いて",
+          "translation": "去拔箭"
+        },
+        {
+          "text": "特訓は終わり 食べましょ",
+          "translation": "大家过来 练习够了，吃东西"
+        },
+        {
+          "text": "今行くよ 腹ぺこだ",
+          "translation": "好 马上来，我们饿了"
+        },
+        {
+          "text": "ライラ",
+          "translation": "莱拉，走吧"
+        },
+        {
+          "text": "ライラ？",
+          "translation": "莱拉？"
+        },
+        {
+          "text": "どこだ？",
+          "translation": "亲爱的？"
+        },
+        {
+          "text": "ローラ？",
+          "translation": "老婆？"
+        },
+        {
+          "text": "ローラ？",
+          "translation": "老婆？"
+        },
+        {
+          "text": "息子たち！",
+          "translation": "儿子！"
+        },
+        {
+          "text": "ローラ？",
+          "translation": "萝拉！"
+        },
+        {
+          "text": "ダメだ",
+          "translation": "妳不必这样"
+        },
+        {
+          "text": "受ける側はこのまま",
+          "translation": "只要保持不动就好"
+        },
+        {
+          "text": "どうぞ",
+          "translation": "对"
+        },
+        {
+          "text": "惜しい",
+          "translation": "差一点"
+        },
+        {
+          "text": "ゴール 引き分け",
+          "translation": "得分，现在一比一"
+        },
+        {
+          "text": "もう１回",
+          "translation": "我想再试试看"
+        },
+        {
+          "text": "同点 燃えてきた？",
+          "translation": "我们平手，紧张吗？"
+        },
+        {
+          "text": "楽しい",
+          "translation": "好玩"
+        },
+        {
+          "text": "外した チャンスだぞ",
+          "translation": "烂死了，现在妳有机会赢"
+        },
+        {
+          "text": "君の勝ち",
+          "translation": "妳赢了"
+        },
+        {
+          "text": "おめでとう",
+          "translation": "恭喜"
+        },
+        {
+          "text": "お見事",
+          "translation": "公平竞争"
+        },
+        {
+          "text": "すばらしい",
+          "translation": "可敬的对手"
+        },
+        {
+          "text": "楽しかった？",
+          "translation": "开心吗？"
+        },
+        {
+          "text": "楽しかった",
+          "translation": "很好玩"
+        },
+        {
+          "text": "オン状態？",
+          "translation": "启动了吗？"
+        },
+        {
+          "text": "ミス･ポッツ ペッパー",
+          "translation": "波兹小姐，小辣椒"
+        },
+        {
+          "text": "これを見つけても——",
+          "translation": "如果妳找到这段录影"
+        },
+        {
+          "text": "ＳＮＳに載せるなよ",
+          "translation": "别放到社群媒体上"
+        },
+        {
+          "text": "泣けるから",
+          "translation": "它会让人大飙泪"
+        },
+        {
+          "text": "見つけてくれるかな",
+          "translation": "不知道妳会不会看到这些影片"
+        },
+        {
+          "text": "君はもう…",
+          "translation": "不知道妳是否还…"
+        },
+        {
+          "text": "生きててくれ",
+          "translation": "天啊，希望如此"
+        },
+        {
+          "text": "今日で21日",
+          "translation": "今天是第21天"
+        },
+        {
+          "text": "いや 22日",
+          "translation": "不，第22天"
+        },
+        {
+          "text": "宇宙空間という恐怖さえなければ——体調はマシになった",
+          "translation": "要不是因为盯着无垠太空 产生存在恐惧，我今天会好过点"
+        },
+        {
+          "text": "感染症も治った〝青い彼女〟のおかげだ",
+          "translation": "感染快好了，多亏里面那个蓝脸魔王"
+        },
+        {
+          "text": "いい子だよ 実に有能だ",
+          "translation": "妳会很喜欢她的 非常务实"
+        },
+        {
+          "text": "少しＳっ気があるが",
+          "translation": "只有一点虐待狂"
+        },
+        {
+          "text": "燃料セルが損傷し——",
+          "translation": "燃料电池在战役中受损"
+        },
+        {
+          "text": "イオンチャージを逆流させ48時間稼いだが…",
+          "translation": "我们设法反转离子电荷 多争取了48小时飞行时间"
+        },
+        {
+          "text": "それも尽きた",
+          "translation": "但现在陷入绝境"
+        },
+        {
+          "text": "最寄りのコンビニでも千光年先",
+          "translation": "最近的7-11在一千光年以外"
+        },
+        {
+          "text": "酸素も朝には切れる",
+          "translation": "氧气明早会用完"
+        },
+        {
+          "text": "おしまいだ",
+          "translation": "就这样了"
+        },
+        {
+          "text": "サプライズはよすと言ったが——",
+          "translation": "小辣椒，我说过不再有惊人之举"
+        },
+        {
+          "text": "最後に もう一度したかった",
+          "translation": "但我真的希望再做最后一次"
+        },
+        {
+          "text": "だが それも…",
+          "translation": "可是看起来…"
+        },
+        {
+          "text": "難しそうだ",
+          "translation": "妳也知道现在的情况"
+        },
+        {
+          "text": "悔やまないでくれ",
+          "translation": "不要难过"
+        },
+        {
+          "text": "２週間ほど僕の死を悼んだら——",
+          "translation": "如果妳悲痛个几星期"
+        },
+        {
+          "text": "後ろめたさ全開で前に進んで",
+          "translation": "然后带着强烈罪恶感过日子…"
+        },
+        {
+          "text": "ちょっと横になって目を休めるよ",
+          "translation": "我应该躺一下，闭目养神"
+        },
+        {
+          "text": "なぜか…",
+          "translation": "请妳了解"
+        },
+        {
+          "text": "最近すぐに眠くなってね",
+          "translation": "等我慢慢睡著，就会像最近的每个夜晚"
+        },
+        {
+          "text": "でも大丈夫 心配ない",
+          "translation": "我很好，好得不得了"
+        },
+        {
+          "text": "君の夢を見るよ",
+          "translation": "我常梦见妳"
+        },
+        {
+          "text": "いつものように",
+          "translation": "自始至终都是妳"
+        },
+        {
+          "text": "止められなかった",
+          "translation": "我阻止不了他"
+        },
+        {
+          "text": "僕もだ",
+          "translation": "我也没办法"
+        },
+        {
+          "text": "待て",
+          "translation": "等一下"
+        },
+        {
+          "text": "坊やを失った",
+          "translation": "我失去了那小子"
+        },
+        {
+          "text": "こっちも…",
+          "translation": "东尼，我们输了"
+        },
+        {
+          "text": "それじゃ…",
+          "translation": "是不是…"
+        },
+        {
+          "text": "よかった！",
+          "translation": "我的天啊"
+        },
+        {
+          "text": "大丈夫",
+          "translation": "没事"
+        },
+        {
+          "text": "サノスが来て23日",
+          "translation": "灭霸来到地球已经23天 （史蒂芬史传奇，失踪）"
+        },
+        {
+          "text": "各国政府は崩壊",
+          "translation": "各国政府分崩离析 （汪达麦西莫夫，失踪）"
+        },
+        {
+          "text": "残った行政機関が——",
+          "translation": "还在运作的政府 （史考特朗恩，失踪）"
+        },
+        {
+          "text": "現在の人口を調べた結果…",
+          "translation": "正试图统计人数，看来他…"
+        },
+        {
+          "text": "サノスは宣言どおり実行した",
+          "translation": "他说到做到 灭霸歼灭了…"
+        },
+        {
+          "text": "半分の命を消滅させた",
+          "translation": "世上一半的生物"
+        },
+        {
+          "text": "今どこにいる？",
+          "translation": "他现在在哪里？"
+        },
+        {
+          "text": "分からない",
+          "translation": "不知道"
+        },
+        {
+          "text": "時空の扉を開けて消えた",
+          "translation": "他打开一个入口，走了进去"
+        },
+        {
+          "text": "あいつは？",
+          "translation": "他怎么了？"
+        },
+        {
+          "text": "ムカついてる",
+          "translation": "他很火大"
+        },
+        {
+          "text": "〝負けた〟って",
+          "translation": "觉得自己失败了"
+        },
+        {
+          "text": "負けたのは みんな同じだろ",
+          "translation": "当然是那样没错 但大家不都如此吗？"
+        },
+        {
+          "text": "ぬいぐるみかと思ってた",
+          "translation": "说真的，我刚刚还以为你是填充玩具"
+        },
+        {
+          "text": "かもよサノスを捜して３週間になるが——",
+          "translation": "也许我是 我们找了灭霸三星期 深度太空扫描"
+        },
+        {
+          "text": "見つからない",
+          "translation": "还有卫星，一无所获"
+        },
+        {
+          "text": "君は戦ったろ",
+          "translation": "东尼，你对抗过他"
+        },
+        {
+          "text": "私が？",
+          "translation": "谁告诉你的？"
+        },
+        {
+          "text": "戦ってない",
+          "translation": "我没有"
+        },
+        {
+          "text": "月を顔面に食らった",
+          "translation": "他彻底击垮我"
+        },
+        {
+          "text": "魔術師は石ストーンを渡す始末",
+          "translation": "那个纽约魔术师奉上宝石"
+        },
+        {
+          "text": "戦いにならなかった",
+          "translation": "没有对抗，他根本打不垮"
+        },
+        {
+          "text": "手がかりは？ 座標とか",
+          "translation": "他有给你线索或座标吗？"
+        },
+        {
+          "text": "数年前 この光景を見た気がする",
+          "translation": "几年前我就料到了 我看到一个景象，却不愿相信"
+        },
+        {
+          "text": "現実になった",
+          "translation": "以为自己在作梦"
+        },
+        {
+          "text": "集中してくれ",
+          "translation": "东尼，我需要你专注点"
+        },
+        {
+          "text": "君が必要だった",
+          "translation": "当时我需要你"
+        },
+        {
+          "text": "もう過去形だ",
+          "translation": "过去式"
+        },
+        {
+          "text": "なのに君は去った今さら遅い",
+          "translation": "那比你需要的更重要，太迟了"
+        },
+        {
+          "text": "悪いな",
+          "translation": "抱歉"
+        },
+        {
+          "text": "今必要なのは ひげ剃りだ",
+          "translation": "我需要什么呢？刮胡子"
+        },
+        {
+          "text": "君たちに話したよな",
+          "translation": "我记得告诉你们…"
+        },
+        {
+          "text": "アーマー･スーツを世界中に配備すべきだと",
+          "translation": "无论死活，我们需要一套全球防卫机制"
+        },
+        {
+          "text": "貴重な自由が脅かされてもやるべきだった",
+          "translation": "记得吗？无论它是否影响我们宝贵的自由 那才是我们需要的"
+        },
+        {
+          "text": "計画は消えた",
+          "translation": "结果无效，是吧？"
+        },
+        {
+          "text": "〝負ける時も一緒〟と君は言った",
+          "translation": "我说我们会输 你说要输也是一起输"
+        },
+        {
+          "text": "どうなった？",
+          "translation": "结果呢，队长？"
+        },
+        {
+          "text": "負けた 君はいなかった",
+          "translation": "我们输了 你却不在场"
+        },
+        {
+          "text": "当然の結果だ",
+          "translation": "我们就是这德行"
+        },
+        {
+          "text": "〝アベンジャーズ〟は報復しかできない",
+          "translation": "事后只会说我们是复仇者联盟 我们是复仇者联盟，不是预防者联盟"
+        },
+        {
+          "text": "分かったから座れよ",
+          "translation": "好啦 -对吧？ 你表达得很清楚了，坐下"
+        },
+        {
+          "text": "言わせろ",
+          "translation": "不，我要讲重点了"
+        },
+        {
+          "text": "君はすごい",
+          "translation": "她很厉害 -你病了，坐下"
+        },
+        {
+          "text": "新しい血が必要だ",
+          "translation": "我们需要妳，妳是新血"
+        },
+        {
+          "text": "サノスの情報は何もない",
+          "translation": "我们都是老屁股，我没东西给你，队长"
+        },
+        {
+          "text": "座標も",
+          "translation": "我没有座标"
+        },
+        {
+          "text": "手がかりも作戦も",
+          "translation": "没线索，没策略，没选择"
+        },
+        {
+          "text": "ゼロ 皆無",
+          "translation": "零，鸭蛋，屁都没有"
+        },
+        {
+          "text": "君への信頼もだ",
+          "translation": "没有信任，骗子"
+        },
+        {
+          "text": "やるよ 奴を見つけたらこれを着けて——",
+          "translation": "拿去 找到他，戴上去"
+        },
+        {
+          "text": "隠れろ",
+          "translation": "躲起来"
+        },
+        {
+          "text": "大丈夫だ",
+          "translation": "东尼 -我很好"
+        },
+        {
+          "text": "薬で眠った",
+          "translation": "布鲁斯帮他打了镇静剂"
+        },
+        {
+          "text": "朝まで大丈夫だろう",
+          "translation": "他应该今天都不会醒"
+        },
+        {
+          "text": "帰りがけにゾリアンの薬を",
+          "translation": "你们照顾他 我再带梭尔人的仙丹回来"
+        },
+        {
+          "text": "どこへ？",
+          "translation": "妳要去哪？"
+        },
+        {
+          "text": "サノスを殺しに",
+          "translation": "干掉灭霸"
+        },
+        {
+          "text": "チームで動いてる士気を乱さないで",
+          "translation": "我们通常集体行动 其实现在士气低落"
+        },
+        {
+          "text": "これは僕らの戦いでもあるんだ",
+          "translation": "太空固然是妳的战场，但这也是我们的战役"
+        },
+        {
+          "text": "奴の居所を？",
+          "translation": "妳知道他的下落吗？"
+        },
+        {
+          "text": "ツテをたどれば",
+          "translation": "我认识的人可能知道"
+        },
+        {
+          "text": "必要ない",
+          "translation": "不必麻烦了"
+        },
+        {
+          "text": "居所なら分かる",
+          "translation": "我能告诉你们灭霸在哪"
+        },
+        {
+          "text": "私の改造を重ねながら——",
+          "translation": "灭霸花了很长时间使我更趋完美"
+        },
+        {
+          "text": "大いなる計画のことをよく話してた",
+          "translation": "他常提到他的远大计划"
+        },
+        {
+          "text": "私はバラバラにされても喜ばせたくて尋ねた",
+          "translation": "我就算支离破碎，也想讨好他 我会问他"
+        },
+        {
+          "text": "〝達成したらどこへ？〟と",
+          "translation": "他计划完成后，我们会去哪里？"
+        },
+        {
+          "text": "いつも同じ答えだった",
+          "translation": "他的答案始终如一"
+        },
+        {
+          "text": "〝農園だ〟って",
+          "translation": "去花园"
+        },
+        {
+          "text": "サノスが老後の心配とは",
+          "translation": "真可爱，灭霸有养老计划"
+        },
+        {
+          "text": "どこだ？",
+          "translation": "所以他在哪里？"
+        },
+        {
+          "text": "奴が指を鳴らした時——",
+          "translation": "灭霸一弹指"
+        },
+        {
+          "text": "地球は全宇宙規模のパワー変動の——",
+          "translation": "地球成了一股超强电力突波的中心点"
+        },
+        {
+          "text": "中心になった",
+          "translation": "没人见过那样的奇景"
+        },
+        {
+          "text": "だが ２日前——",
+          "translation": "直到两天前"
+        },
+        {
+          "text": "この惑星でも起きた",
+          "translation": "在这个星球上"
+        },
+        {
+          "text": "サノスはそこ",
+          "translation": "灭霸在那里"
+        },
+        {
+          "text": "また石ストーンを使った",
+          "translation": "他又运用了无限宝石"
+        },
+        {
+          "text": "待ってくれ",
+          "translation": "喂…"
+        },
+        {
+          "text": "こっちは人手不足",
+          "translation": "我们人手不足"
+        },
+        {
+          "text": "奴はまだ石を",
+          "translation": "无限宝石还在他手上"
+        },
+        {
+          "text": "取り返そう",
+          "translation": "我们去拿"
+        },
+        {
+          "text": "みんなを戻す",
+          "translation": "用它们把所有人救回来"
+        },
+        {
+          "text": "簡単に？",
+          "translation": "就那样？"
+        },
+        {
+          "text": "簡単な話だ",
+          "translation": "对，就那样"
+        },
+        {
+          "text": "チャンスがある限り試すべき",
+          "translation": "即便逆转的机会微乎其微"
+        },
+        {
+          "text": "失った仲間のためにも",
+          "translation": "为了其他人，我们也该放手一搏"
+        },
+        {
+          "text": "また同じ結果になるんじゃないのか？",
+          "translation": "如果这么做，如何知道结果会有所不同？"
+        },
+        {
+          "text": "今回は私がいる",
+          "translation": "因为以前你们没有我"
+        },
+        {
+          "text": "新入りさん",
+          "translation": "嘿，新来的妹"
+        },
+        {
+          "text": "皆 ヒーローとして戦ってきた",
+          "translation": "这里每个人都是超级英雄"
+        },
+        {
+          "text": "君はどこで何してた？",
+          "translation": "我直接问，这段时间妳在哪里？"
+        },
+        {
+          "text": "他にも星はたくさんある",
+          "translation": "宇宙中还有其他许多星球"
+        },
+        {
+          "text": "ヒーローのいない星が",
+          "translation": "可惜它们没有你们"
+        },
+        {
+          "text": "気に入った",
+          "translation": "这个我喜欢"
+        },
+        {
+          "text": "奴の息の根を止めよう",
+          "translation": "我们去找那个王八蛋"
+        },
+        {
+          "text": "よし",
+          "translation": "好"
+        },
+        {
+          "text": "宇宙が初めての奴？",
+          "translation": "这里谁没上过太空？"
+        },
+        {
+          "text": "なんで？",
+          "translation": "干嘛？"
+        },
+        {
+          "text": "俺の船で吐くなよ",
+          "translation": "最好别吐在我船上"
+        },
+        {
+          "text": "ジャンプまで…",
+          "translation": "接近跳跃点，三…"
+        },
+        {
+          "text": "…２…１",
+          "translation": "二，一"
+        },
+        {
+          "text": "偵察してくる",
+          "translation": "我去前面侦察情况"
+        },
+        {
+          "text": "うまくいく",
+          "translation": "会成功的，史帝夫"
+        },
+        {
+          "text": "分かってる",
+          "translation": "我知道"
+        },
+        {
+          "text": "ダメだったら終わりだ",
+          "translation": "否则我也束手无策了"
+        },
+        {
+          "text": "衛星も船もない 軍隊も",
+          "translation": "没卫星，没船舰，没军队"
+        },
+        {
+          "text": "地上防衛も",
+          "translation": "没有任何地面防御机制"
+        },
+        {
+          "text": "彼１人",
+          "translation": "只有他"
+        },
+        {
+          "text": "１人で十分",
+          "translation": "那就够了"
+        },
+        {
+          "text": "そんな…",
+          "translation": "糟糕"
+        },
+        {
+          "text": "石はどこだ？",
+          "translation": "它们在哪里？"
+        },
+        {
+          "text": "質問に答えて",
+          "translation": "回答问题"
+        },
+        {
+          "text": "宇宙は修正を必要とした",
+          "translation": "宇宙需要修正"
+        },
+        {
+          "text": "実現した今石は もはや無意味",
+          "translation": "修正后，宝石就没有用途"
+        },
+        {
+          "text": "災いを招くだけ",
+          "translation": "只是诱惑"
+        },
+        {
+          "text": "無数の命を奪った！",
+          "translation": "你谋杀了数十亿人"
+        },
+        {
+          "text": "感謝するがいい",
+          "translation": "你们应该心怀感激"
+        },
+        {
+          "text": "石はどこ？",
+          "translation": "宝石在哪里？"
+        },
+        {
+          "text": "消えた",
+          "translation": "灰飞烟灭"
+        },
+        {
+          "text": "原子に戻った",
+          "translation": "缩小成原子"
+        },
+        {
+          "text": "２日前に使った",
+          "translation": "两天前你才用过它们"
+        },
+        {
+          "text": "石を破壊するためにな",
+          "translation": "我用宝石来摧毁宝石"
+        },
+        {
+          "text": "私も死にかけた",
+          "translation": "差点害我没命"
+        },
+        {
+          "text": "だが やり遂げた",
+          "translation": "但任务完成了"
+        },
+        {
+          "text": "言うまでもない",
+          "translation": "总是会完成的"
+        },
+        {
+          "text": "私は絶対なのだ",
+          "translation": "我是无可匹敌的"
+        },
+        {
+          "text": "壊したなんてウソだ",
+          "translation": "我们彻底搜索这里，他一定在说谎"
+        },
+        {
+          "text": "父は——",
+          "translation": "我父亲有很多面向"
+        },
+        {
+          "text": "ウソだけは つかない",
+          "translation": "却不会说谎"
+        },
+        {
+          "text": "ありがとう 娘よ",
+          "translation": "谢谢妳，女儿"
+        },
+        {
+          "text": "つらい思いをさせたな",
+          "translation": "或许我对妳太严厉了"
+        },
+        {
+          "text": "何やってんだ？",
+          "translation": "你做了什么？"
+        },
+        {
+          "text": "首を取った",
+          "translation": "这次我对准了头"
+        },
+        {
+          "text": "５年後",
+          "translation": "（五年后）"
+        },
+        {
+          "text": "この間…",
+          "translation": "所以…"
+        },
+        {
+          "text": "〝彼らが消えた今我々はどこへ？〟デートに行ったんだ",
+          "translation": "（他们不在了，我们何去何从？） 前几天我有约会"
+        },
+        {
+          "text": "この５年で初めて",
+          "translation": "五年来头一遭"
+        },
+        {
+          "text": "でも ディナーの間——",
+          "translation": "我坐在那里吃晚餐"
+        },
+        {
+          "text": "うまく話せなくて",
+          "translation": "根本不知道该聊什么"
+        },
+        {
+          "text": "何を話した？",
+          "translation": "结果你们聊什么？"
+        },
+        {
+          "text": "〝世の中 変わった〟とか…",
+          "translation": "老掉牙的话题…今非昔比"
+        },
+        {
+          "text": "互いの仕事のこと…",
+          "translation": "我的工作，他的工作"
+        },
+        {
+          "text": "野球の話とか",
+          "translation": "我们多怀念大都会队"
+        },
+        {
+          "text": "ぎこちなくてさ",
+          "translation": "接著两人静了下来"
+        },
+        {
+          "text": "サラダが来た時彼が泣き始めて",
+          "translation": "上沙拉时他哭了出来"
+        },
+        {
+          "text": "君はどうした？",
+          "translation": "你呢？"
+        },
+        {
+          "text": "泣いたよ デザートあたりで",
+          "translation": "我在上甜点前飙泪"
+        },
+        {
+          "text": "でも 明日も会うから…",
+          "translation": "我明天还会见他，所以…"
+        },
+        {
+          "text": "偉いよ",
+          "translation": "那很棒"
+        },
+        {
+          "text": "先が見えなくても１歩踏み出した",
+          "translation": "踏出第一步最难 你不知道结果如何"
+        },
+        {
+          "text": "勇気を持って少しずつ前に進みながら——",
+          "translation": "我们就是得踏出那些小小的步伐"
+        },
+        {
+          "text": "もう一度目標を見つけようとする",
+          "translation": "努力再认真生活，寻找目标"
+        },
+        {
+          "text": "僕は愛する人と出会ってすぐ氷漬けさ",
+          "translation": "1945年我遇见挚爱后，立刻被冷冻"
+        },
+        {
+          "text": "目覚めたら70年後",
+          "translation": "70年后才醒来"
+        },
+        {
+          "text": "進むしかないんだ",
+          "translation": "日子总得过下去"
+        },
+        {
+          "text": "進むしか",
+          "translation": "就是得过下去"
+        },
+        {
+          "text": "世界はこの手にある",
+          "translation": "世界掌握在我们手中"
+        },
+        {
+          "text": "僕ら次第だ",
+          "translation": "交到了我们手上，各位"
+        },
+        {
+          "text": "大切にしなければできないなら…",
+          "translation": "我们必须善加利用 否则…"
+        },
+        {
+          "text": "生き残った意味がない",
+          "translation": "灭霸该杀光我们才对"
+        },
+        {
+          "text": "サンフランシスコ",
+          "translation": "（旧金山）"
+        },
+        {
+          "text": "〝トランクルーム〟",
+          "translation": "（任你放自助仓库）"
+        },
+        {
+          "text": "何だ？",
+          "translation": "搞什么？"
+        },
+        {
+          "text": "ホープ？",
+          "translation": "荷普？"
+        },
+        {
+          "text": "〝助けて！〟",
+          "translation": "（救命！）"
+        },
+        {
+          "text": "〝行方不明者〟",
+          "translation": "（失踪）"
+        },
+        {
+          "text": "おい！",
+          "translation": "喂，小朋友"
+        },
+        {
+          "text": "ここで何があった？",
+          "translation": "这里发生什么事？"
+        },
+        {
+          "text": "〝消息不明者〟",
+          "translation": "（消逝者）"
+        },
+        {
+          "text": "ウソだろ",
+          "translation": "天啊"
+        },
+        {
+          "text": "頼むよ",
+          "translation": "拜托"
+        },
+        {
+          "text": "頼む！",
+          "translation": "拜托…"
+        },
+        {
+          "text": "あるはずない",
+          "translation": "不…"
+        },
+        {
+          "text": "すみません",
+          "translation": "抱歉"
+        },
+        {
+          "text": "キャシー",
+          "translation": "凯西，不"
+        },
+        {
+          "text": "どうか キャシーだけは",
+          "translation": "拜托…不要有凯西"
+        },
+        {
+          "text": "〝スコット･ラング〟",
+          "translation": "（史考特朗恩）"
+        },
+        {
+          "text": "何だって？",
+          "translation": "什么？"
+        },
+        {
+          "text": "キャシー？",
+          "translation": "凯西？"
+        },
+        {
+          "text": "パパ？",
+          "translation": "爸"
+        },
+        {
+          "text": "大きくなったな！",
+          "translation": "妳长这么大了"
+        },
+        {
+          "text": "〝立入禁止区域〟",
+          "translation": "（管制区，请勿进入）"
+        },
+        {
+          "text": "ダンヴァースが怪しい船を見つけてよ",
+          "translation": "我们登上丹佛斯发现的可疑战舰"
+        },
+        {
+          "text": "ゴミを運んでた",
+          "translation": "那是艘脏乱不堪的垃圾船"
+        },
+        {
+          "text": "カス情報だぜ",
+          "translation": "感谢提供珍贵情报"
+        },
+        {
+          "text": "どういたしまして",
+          "translation": "你们比较接近嘛"
+        },
+        {
+          "text": "今も くせぇ",
+          "translation": "现在我们浑身垃圾味"
+        },
+        {
+          "text": "地震のほうは？",
+          "translation": "有那些震动的读数吗？"
+        },
+        {
+          "text": "原因はアフリカプレート",
+          "translation": "那是非洲板块底下的轻微隐没作用"
+        },
+        {
+          "text": "対処法はある？",
+          "translation": "有影像吗？如何处理？"
+        },
+        {
+          "text": "ナターシャ地震は海底で起きた",
+          "translation": "小娜 那是海底的地震"
+        },
+        {
+          "text": "対処法は何もしないこと",
+          "translation": "不需要处理"
+        },
+        {
+          "text": "キャロル 来月もいる？",
+          "translation": "卡萝，下个月妳会来吗？"
+        },
+        {
+          "text": "難しいまた美容院か？",
+          "translation": "应该不会 -妳又要去剪头发吗？"
+        },
+        {
+          "text": "顔面ファー君",
+          "translation": "听好，毛毛脸"
+        },
+        {
+          "text": "私の担当は広大",
+          "translation": "我负责的区域非常大"
+        },
+        {
+          "text": "地球と同じことが起きてる",
+          "translation": "其他地方都跟地球发生同样的情形"
+        },
+        {
+          "text": "何千という星で",
+          "translation": "几千颗星球"
+        },
+        {
+          "text": "そりゃそうだ 確かに",
+          "translation": "好啦，有道理"
+        },
+        {
+          "text": "しばらく戻らない",
+          "translation": "你们应该很久都见不到我"
+        },
+        {
+          "text": "じゃあ みんな…",
+          "translation": "好吧"
+        },
+        {
+          "text": "チャンネルはあけとく",
+          "translation": "这个频道随时畅通"
+        },
+        {
+          "text": "もし 何か起きたりトラブルに遭ったら——",
+          "translation": "只要出了问题 有人无故制造麻烦"
+        },
+        {
+          "text": "すぐ知らせて",
+          "translation": "请通知我"
+        },
+        {
+          "text": "分かった",
+          "translation": "好"
+        },
+        {
+          "text": "それじゃ",
+          "translation": "好吧"
+        },
+        {
+          "text": "幸運を",
+          "translation": "祝你好运"
+        },
+        {
+          "text": "今どこ？",
+          "translation": "你在哪？"
+        },
+        {
+          "text": "メキシコだ",
+          "translation": "墨西哥"
+        },
+        {
+          "text": "警察が複数の遺体を発見",
+          "translation": "联邦人员发现一个满是尸体的房间"
+        },
+        {
+          "text": "麻薬組織の連中だ瞬殺らしい",
+          "translation": "看来是贩毒集团 连开枪的机会都没有"
+        },
+        {
+          "text": "組織間の抗争よ",
+          "translation": "应该是敌对帮派干的"
+        },
+        {
+          "text": "そうじゃない",
+          "translation": "并不是"
+        },
+        {
+          "text": "バートンの仕業だ",
+          "translation": "绝对是巴顿"
+        },
+        {
+          "text": "こんなことを——",
+          "translation": "他在这里的所作所为"
+        },
+        {
+          "text": "ここ数年 あちこちでしてる",
+          "translation": "过去几年来干的好事"
+        },
+        {
+          "text": "あんなのを見たら——",
+          "translation": "他造成的后果…"
+        },
+        {
+          "text": "バートンを見つけるのが怖い",
+          "translation": "其实我并不是那么想找到他"
+        },
+        {
+          "text": "次の標的を探って",
+          "translation": "你能发现他接下来的去处吗？"
+        },
+        {
+          "text": "ナターシャ",
+          "translation": "小娜？"
+        },
+        {
+          "text": "お願い",
+          "translation": "求求你"
+        },
+        {
+          "text": "分かった",
+          "translation": "好吧"
+        },
+        {
+          "text": "手料理でもと思ったがやめておくよ",
+          "translation": "我想帮妳煮晚餐 不过妳已经够惨了"
+        },
+        {
+          "text": "洗濯に来たの？",
+          "translation": "你来洗衣服吗？"
+        },
+        {
+          "text": "友達に会いに",
+          "translation": "还有看朋友"
+        },
+        {
+          "text": "友達は元気よ",
+          "translation": "你朋友明明好得很"
+        },
+        {
+          "text": "橋からクジラが見えた",
+          "translation": "我过桥时看到一群鲸鱼"
+        },
+        {
+          "text": "ハドソン川？船が減って水がきれいに",
+          "translation": "哈德逊河？ -船变少了… 水变干净了"
+        },
+        {
+          "text": "明るい面を見ろとか言うつもりなら…",
+          "translation": "如果你想叫我看开点"
+        },
+        {
+          "text": "サンドイッチで頭殴る",
+          "translation": "我就用花生酱三明治丢你的头"
+        },
+        {
+          "text": "すまない",
+          "translation": "抱歉"
+        },
+        {
+          "text": "つい癖で",
+          "translation": "老毛病"
+        },
+        {
+          "text": "皆には 前に進み成長しようと助言してる",
+          "translation": "我不断告诉别人应该放下过去 成长"
+        },
+        {
+          "text": "進む者もいる",
+          "translation": "有的人可以"
+        },
+        {
+          "text": "僕らは違う",
+          "translation": "我们办不到"
+        },
+        {
+          "text": "この仕事を投げ出す？",
+          "translation": "如果我放下过去，谁来扛？"
+        },
+        {
+          "text": "役目は終わったかも",
+          "translation": "也许不需要有人扛"
+        },
+        {
+          "text": "私には何もなかった",
+          "translation": "从前我一无所有"
+        },
+        {
+          "text": "でも やっと手に入れた",
+          "translation": "后来有了这个"
+        },
+        {
+          "text": "この仕事と…",
+          "translation": "这个任务"
+        },
+        {
+          "text": "この家族を",
+          "translation": "这个家庭"
+        },
+        {
+          "text": "おかげで——",
+          "translation": "多亏了……"
+        },
+        {
+          "text": "マシになれた",
+          "translation": "我因此变得更好"
+        },
+        {
+          "text": "たとえ 離ればなれになっても…",
+          "translation": "即使他们走了"
+        },
+        {
+          "text": "いい人間であり続けたい",
+          "translation": "我还是想变得更好"
+        },
+        {
+          "text": "自分の人生を歩む道も",
+          "translation": "我们都应该好好过日子"
+        },
+        {
+          "text": "お先にどうぞ",
+          "translation": "你先"
+        },
+        {
+          "text": "やあ 誰かいる？",
+          "translation": "嗨，有人在吗？"
+        },
+        {
+          "text": "スコット･ラングだ",
+          "translation": "我是史考特朗恩"
+        },
+        {
+          "text": "何年か前 空港で会ったろ",
+          "translation": "我们几年前在德国的机场"
+        },
+        {
+          "text": "ドイツで",
+          "translation": "见过面"
+        },
+        {
+          "text": "超巨大化した男だよ",
+          "translation": "我变成巨人，戴著头盔"
+        },
+        {
+          "text": "録画？",
+          "translation": "你们认不出我 -这是旧讯息吗？"
+        },
+        {
+          "text": "アントマン 分かるだろ？",
+          "translation": "蚁人，我知道你们晓得"
+        },
+        {
+          "text": "外にいる話があるんだ",
+          "translation": "他在前门 -我真的需要跟你们谈"
+        },
+        {
+          "text": "スコット",
+          "translation": "史考特"
+        },
+        {
+          "text": "大丈夫か？",
+          "translation": "你还好吗？"
+        },
+        {
+          "text": "量子物理学って分かる？",
+          "translation": "你们念过量子物理学吗？"
+        },
+        {
+          "text": "話くらいなら",
+          "translation": "只拿来聊天打屁"
+        },
+        {
+          "text": "説明すると…",
+          "translation": "好"
+        },
+        {
+          "text": "５年前 アレが起きる前",
+          "translation": "五年前，就在…"
+        },
+        {
+          "text": "サノスの…",
+          "translation": "灭霸之前"
+        },
+        {
+          "text": "俺は量子世界にいた",
+          "translation": "我到了量子领域里"
+        },
+        {
+          "text": "顕微鏡の世界みたいで——",
+          "translation": "量子领域自成一个微型宇宙"
+        },
+        {
+          "text": "極小しか入れない",
+          "translation": "你必须变得极小才能进去"
+        },
+        {
+          "text": "ホープは…",
+          "translation": "荷普，她是我的…"
+        },
+        {
+          "text": "彼女が俺を…",
+          "translation": "她是我的…"
+        },
+        {
+          "text": "戻すはずが——",
+          "translation": "她应该让我出去"
+        },
+        {
+          "text": "サノスのアレで俺は閉じ込められた",
+          "translation": "后来发生了灭霸事件 我因而困在里面"
+        },
+        {
+          "text": "５年もだなんて",
+          "translation": "很遗憾，那五年想必很漫长"
+        },
+        {
+          "text": "違うんだ",
+          "translation": "重点就在这里"
+        },
+        {
+          "text": "５時間くらいの感じだった",
+          "translation": "并不是 对我来说只是五小时"
+        },
+        {
+          "text": "ルールがまるで違う",
+          "translation": "量子领域毫无规则可言"
+        },
+        {
+          "text": "予測がつかない",
+          "translation": "一切都无法预测"
+        },
+        {
+          "text": "それ食べても？",
+          "translation": "那是谁的三明治？"
+        },
+        {
+          "text": "腹ぺこ",
+          "translation": "我饿扁了"
+        },
+        {
+          "text": "スコット",
+          "translation": "史考特"
+        },
+        {
+          "text": "何が言いたい？",
+          "translation": "你在说什么？"
+        },
+        {
+          "text": "つまり…",
+          "translation": "所以…"
+        },
+        {
+          "text": "量子世界では——",
+          "translation": "我想说的是…"
+        },
+        {
+          "text": "時間の流れが違う",
+          "translation": "量子领域里的时间不一样"
+        },
+        {
+          "text": "でも 今は移動手段がない",
+          "translation": "唯一的问题是我们在里面找不到方向"
+        },
+        {
+          "text": "あったら？",
+          "translation": "要是可以呢？"
+        },
+        {
+          "text": "混沌の世界を自由に行き来できたら？",
+          "translation": "我忍不住想，要是我们能控制混乱局面 在里面找到方向呢？"
+        },
+        {
+          "text": "量子世界のある時間に入り込んで——",
+          "translation": "要是有办法… 在某个时间点进入量子领域"
+        },
+        {
+          "text": "別の時間に出られたら？",
+          "translation": "又在另一个时间点离开量子领域呢？"
+        },
+        {
+          "text": "たとえば…",
+          "translation": "譬如…"
+        },
+        {
+          "text": "サノスのアレの前",
+          "translation": "譬如灭霸事件之前 -等等"
+        },
+        {
+          "text": "タイムマシンか？",
+          "translation": "你说的是时间机器吗？"
+        },
+        {
+          "text": "タイムマシンじゃないよ",
+          "translation": "当然不是，不是时间机器"
+        },
+        {
+          "text": "もっと…",
+          "translation": "这比较像…"
+        },
+        {
+          "text": "そう タイムマシン",
+          "translation": "对，像时间机器"
+        },
+        {
+          "text": "バカげてるけどでも 考えちゃうんだ方法が——",
+          "translation": "我知道很夸张，很夸张 但我忍不住一直想，应该…"
+        },
+        {
+          "text": "あるって",
+          "translation": "有办法"
+        },
+        {
+          "text": "イカれてる",
+          "translation": "太夸张了 -史考特"
+        },
+        {
+          "text": "アライグマがメールする時代よ",
+          "translation": "我会收到浣熊寄来的电邮 已经没什么叫太夸张了"
+        },
+        {
+          "text": "誰に相談すればいい？",
+          "translation": "那我们必须找谁谈？"
+        },
+        {
+          "text": "ランチだよ",
+          "translation": "吃饭了"
+        },
+        {
+          "text": "出ておいで",
+          "translation": "小摩"
+        },
+        {
+          "text": "モーガン･Ｈ･スターク？",
+          "translation": "摩根斯塔克，想吃午餐吗？"
+        },
+        {
+          "text": "ランチの中身を言え",
+          "translation": "解释午餐，不然死翘翘 -好啦"
+        },
+        {
+          "text": "そのマスクは記念日にママに贈るんだ",
+          "translation": "妳不应该戴这个 这是我做给妈妈的周年纪念礼物"
+        },
+        {
+          "text": "ランチ食べたい？",
+          "translation": "拿起来，想吃午餐吗？"
+        },
+        {
+          "text": "コオロギたっぷり",
+          "translation": "我弄蟋蟀配生菜给妳吃"
+        },
+        {
+          "text": "おいしいよ",
+          "translation": "不要 -那是妳想吃的啊"
+        },
+        {
+          "text": "これをどこで？",
+          "translation": "妳怎么发现这个的？"
+        },
+        {
+          "text": "ガレージ",
+          "translation": "车库 -真的吗？"
+        },
+        {
+          "text": "捜してた？",
+          "translation": "妳去找这个吗？ -没有"
+        },
+        {
+          "text": "見つけたの",
+          "translation": "不过是我发现的"
+        },
+        {
+          "text": "ガレージ好きはパパと同じだ",
+          "translation": "妳喜欢去车库喔？ 把拔也是"
+        },
+        {
+          "text": "ママはこれ 喜ばないけど",
+          "translation": "没关系，妈不戴我买给她的东西"
+        },
+        {
+          "text": "バカげた話だけど不可能なんてない",
+          "translation": "不，我们知道听起来很扯 东尼，以你的经验，真的有可能吗？"
+        },
+        {
+          "text": "プランク単位系を阻害し——",
+          "translation": "量子涨落破坏普朗克尺度"
+        },
+        {
+          "text": "〝ドイチュの定理〟を引き起こす",
+          "translation": "接著引发德意志命题，这我们同意吧？"
+        },
+        {
+          "text": "戻れなくなるってことだ",
+          "translation": "讲白话，这表示回不了家"
+        },
+        {
+          "text": "俺は戻った",
+          "translation": "我回来了 -不对"
+        },
+        {
+          "text": "マグレだ",
+          "translation": "你是意外活下来"
+        },
+        {
+          "text": "十億分の１の偶然",
+          "translation": "十亿分之一的侥幸"
+        },
+        {
+          "text": "それを得意げに…何て言った？",
+          "translation": "现在你想…那叫什么？"
+        },
+        {
+          "text": "タイム泥棒？",
+          "translation": "时间拦劫？"
+        },
+        {
+          "text": "タイム泥棒ねなぜ前例がない？",
+          "translation": "对，时间拦劫，以前怎么没想到？"
+        },
+        {
+          "text": "笑い話だからか？",
+          "translation": "因为很可笑，痴人说梦"
+        },
+        {
+          "text": "過去に戻れば石が手に入る",
+          "translation": "无限宝石在过去，我们能回去抢过来"
+        },
+        {
+          "text": "指を鳴らせば元に戻せる",
+          "translation": "我们一弹指就能救回所有人"
+        },
+        {
+          "text": "もっと悲惨かも",
+          "translation": "或者火上加油"
+        },
+        {
+          "text": "それはない",
+          "translation": "我认为不会"
+        },
+        {
+          "text": "楽観主義には敬服するが——",
+          "translation": "有时好怀念这种天真的乐观态度"
+        },
+        {
+          "text": "期待しすぎだ",
+          "translation": "寄予厚望并没有帮助"
+        },
+        {
+          "text": "〝タイム泥棒〟とやらは安全で理論的とは思えない",
+          "translation": "如果缺少安全执行时间拦劫的具体方法"
+        },
+        {
+          "text": "全滅するのがオチだ",
+          "translation": "我想最可能的结果是我们集体死亡"
+        },
+        {
+          "text": "ルールを守れば大丈夫",
+          "translation": "严格遵守时间旅行的规则就不会"
+        },
+        {
+          "text": "過去の自分と話さない賭けに使わないもういい スコット",
+          "translation": "也就是不跟过去的自己对话 不赌运动比赛 我要请你住嘴，史考特"
+        },
+        {
+          "text": "「バック･トゥ･ザ･フューチャー」を——",
+          "translation": "你意思是说你拯救宇宙的计划"
+        },
+        {
+          "text": "地で行く気か？",
+          "translation": "是根据《回到未来》？"
+        },
+        {
+          "text": "どうだ？いや",
+          "translation": "是吗？ -不是"
+        },
+        {
+          "text": "本気かと心配したぞ",
+          "translation": "你害我担心了一下，那根本狗屁不通"
+        },
+        {
+          "text": "量子物理学的にムリだ",
+          "translation": "量子物理学不是那样运作的"
+        },
+        {
+          "text": "トニー",
+          "translation": "东尼"
+        },
+        {
+          "text": "立ち向かわなきゃ",
+          "translation": "我们必须坚定立场"
+        },
+        {
+          "text": "その結果がこれだ",
+          "translation": "我们有，却落得如此下场"
+        },
+        {
+          "text": "不安は分かるよ",
+          "translation": "我知道你得冒很大的风险"
+        },
+        {
+          "text": "奥さんと娘さんがいる",
+          "translation": "你有老婆，女儿"
+        },
+        {
+          "text": "でも俺は大事な人を失った",
+          "translation": "但我失去了一个非常重要的人"
+        },
+        {
+          "text": "大勢の人が",
+          "translation": "很多人也一样"
+        },
+        {
+          "text": "でも みんなを取り戻すチャンスなんだそれでも…",
+          "translation": "现在我们有机会把她救回来 把所有人救回来，你却说你根本不…"
+        },
+        {
+          "text": "そうだ 断る",
+          "translation": "没错，我根本不愿意"
+        },
+        {
+          "text": "できない",
+          "translation": "我不能"
+        },
+        {
+          "text": "ママがパパを助けてって",
+          "translation": "妈咪叫我来救你"
+        },
+        {
+          "text": "いい子だ 助かったよ",
+          "translation": "很好，我得救了"
+        },
+        {
+          "text": "他の頼みならよかったのにな",
+          "translation": "真希望你们是来问别的事，什么都好"
+        },
+        {
+          "text": "その時は歓迎する",
+          "translation": "很高兴见到你们"
+        },
+        {
+          "text": "ランチしてくか？",
+          "translation": "午餐准备了六人份 -东尼"
+        },
+        {
+          "text": "分かるよ",
+          "translation": "我懂"
+        },
+        {
+          "text": "家族が無事でよかった",
+          "translation": "我替你高兴，真的"
+        },
+        {
+          "text": "だが やり直せるんだ",
+          "translation": "但这是第二次机会"
+        },
+        {
+          "text": "今ここでやり直してる危険は冒せない",
+          "translation": "我的第二次机会在这里，队长 不能冒险"
+        },
+        {
+          "text": "ランチするなら楽しく",
+          "translation": "不聊工作的话请留下来吃饭"
+        },
+        {
+          "text": "怖いのよ",
+          "translation": "他怕了"
+        },
+        {
+          "text": "無理もない",
+          "translation": "他也没错"
+        },
+        {
+          "text": "彼が必要だろ？",
+          "translation": "那我们怎么办？"
+        },
+        {
+          "text": "諦めんのか？",
+          "translation": "我们需要他，难道就此收手吗？"
+        },
+        {
+          "text": "絶対にやる",
+          "translation": "不，我想妥善规划"
+        },
+        {
+          "text": "大きな頭脳が要る",
+          "translation": "我们需要一个非常聪明的人"
+        },
+        {
+          "text": "彼よりデカい？",
+          "translation": "比他还聪明？"
+        },
+        {
+          "text": "ほら 君たちも食べろよ",
+          "translation": "好像只有我在吃，尝尝看嘛"
+        },
+        {
+          "text": "卵どうぞ",
+          "translation": "吃点蛋"
+        },
+        {
+          "text": "混乱してきた",
+          "translation": "我搞糊涂了"
+        },
+        {
+          "text": "混乱の時代だからね",
+          "translation": "这年头是很让人困惑"
+        },
+        {
+          "text": "そうじゃなくて",
+          "translation": "我不是那意思"
+        },
+        {
+          "text": "分かってる冗談だよ",
+          "translation": "我瞭，开玩笑的"
+        },
+        {
+          "text": "ハルクがシャツ着てる",
+          "translation": "我知道很扯 我竟然穿衣服"
+        },
+        {
+          "text": "ほんと でもなんで？",
+          "translation": "对啊，怎么会？为什么？"
+        },
+        {
+          "text": "５年前 僕らは負けた",
+          "translation": "五年前，我们吃了败仗"
+        },
+        {
+          "text": "僕は２度も",
+          "translation": "只是我更惨"
+        },
+        {
+          "text": "最初はハルクそして バナーでもチームも負けた",
+          "translation": "我输了两次 首先浩克输了，班纳又输 然后我们全都输了"
+        },
+        {
+          "text": "責めてない",
+          "translation": "没人怪你，布鲁斯"
+        },
+        {
+          "text": "僕は責めた",
+          "translation": "我怪我自己"
+        },
+        {
+          "text": "ずっとハルクを病気みたいに思ってきたが",
+          "translation": "多年来我把浩克当成一种病 想去之而后快"
+        },
+        {
+          "text": "彼が決め手だったんだ",
+          "translation": "后来我开始将他视为解药"
+        },
+        {
+          "text": "それで１年半かけて——",
+          "translation": "在伽玛实验室研究了18个月"
+        },
+        {
+          "text": "脳と筋肉を融合させた",
+          "translation": "将智慧与体力结合起来"
+        },
+        {
+          "text": "それがこれさ",
+          "translation": "现在看看我"
+        },
+        {
+          "text": "いいとこ取り",
+          "translation": "头脑和四肢同样发达"
+        },
+        {
+          "text": "ハルクさん？",
+          "translation": "对不起，浩克先生？ -是"
+        },
+        {
+          "text": "一緒に写真を",
+          "translation": "我们能跟你合照吗？"
+        },
+        {
+          "text": "もちろん お嬢さん",
+          "translation": "没问题，小朋友"
+        },
+        {
+          "text": "もっと寄って頼める？",
+          "translation": "过来…帮我们拍？"
+        },
+        {
+          "text": "もちろんはい〝グリーン〟グリーン",
+          "translation": "好啊 -谢谢 说七 七 -七"
+        },
+        {
+          "text": "撮れた？",
+          "translation": "拍到了吗？"
+        },
+        {
+          "text": "いい感じ",
+          "translation": "很好看"
+        },
+        {
+          "text": "アントマンとも？",
+          "translation": "想跟我合照吗？我是蚁人"
+        },
+        {
+          "text": "知りっこないか",
+          "translation": "他们是浩克粉丝，不认识蚁人"
+        },
+        {
+          "text": "俺なんか",
+          "translation": "没人认识我"
+        },
+        {
+          "text": "撮りたいって知らない人",
+          "translation": "他要你跟他合照 -我不想拍 小心怪叔叔"
+        },
+        {
+          "text": "嫌だと言ってる",
+          "translation": "他竟然拒绝"
+        },
+        {
+          "text": "せっかくだから撮らなくていいいじけてる撮ろう",
+          "translation": "我懂了，我也不想拍 -别这样 我不想跟他们合照 他会很难过 -抱歉"
+        },
+        {
+          "text": "いいですよスネるなよスマホ返す",
+          "translation": "他们很乐意合照 我不想拍 -我们可以 你不爽了 -手机拿去"
+        },
+        {
+          "text": "いや こちらこそ",
+          "translation": "谢谢你，浩克先生 -很棒，谢谢你们"
+        },
+        {
+          "text": "ハルク！",
+          "translation": "浩克万岁"
+        },
+        {
+          "text": "ダブ！",
+          "translation": "帅"
+        },
+        {
+          "text": "ママの言うこと聞くんだぞ",
+          "translation": "布鲁斯 -要听妈妈的话 她懂比较多"
+        },
+        {
+          "text": "話の続きを",
+          "translation": "关于我们说的事"
+        },
+        {
+          "text": "タイムトラベルでやり直し？",
+          "translation": "靠时间旅行来逆转？"
+        },
+        {
+          "text": "どうかな 僕の専門じゃない",
+          "translation": "那超出我的专业领域"
+        },
+        {
+          "text": "できるわ",
+          "translation": "你成功转型了啊"
+        },
+        {
+          "text": "その姿も昔は不可能だった",
+          "translation": "以前这也是不可能的任务"
+        },
+        {
+          "text": "軽くひらめいたので——",
+          "translation": "我有一点灵感，想看看是否正确"
+        },
+        {
+          "text": "今夜の締めにシミュレーションしたい",
+          "translation": "睡前我想做最后一次模拟"
+        },
+        {
+          "text": "今回はメビウスの輪裏返しにしろ",
+          "translation": "这次用反转的莫比乌斯带形状"
+        },
+        {
+          "text": "処理中です",
+          "translation": "处理中"
+        },
+        {
+          "text": "その粒子の固有値を…スペクトル解析も含めろ",
+          "translation": "给我那个粒子的特征值 并考虑频谱分解"
+        },
+        {
+          "text": "少しかかるなすぐです",
+          "translation": "这需要一段时间 -请稍候"
+        },
+        {
+          "text": "心配ない ダメ元だ",
+          "translation": "不顺利的话也别担心，我…"
+        },
+        {
+          "text": "モデル完成",
+          "translation": "模型成形"
+        },
+        {
+          "text": "〝成功〟",
+          "translation": "（模型成功）"
+        },
+        {
+          "text": "くそ！",
+          "translation": "靠！"
+        },
+        {
+          "text": "くそ！",
+          "translation": "靠！"
+        },
+        {
+          "text": "なんで起きてる？",
+          "translation": "妳怎么起来了，小姐？"
+        },
+        {
+          "text": "くそ言っていいのはママだけ",
+          "translation": "靠 -不能说这个字 只有妈咪才能说"
+        },
+        {
+          "text": "ママの言葉だ",
+          "translation": "她发明的，妈咪专用"
+        },
+        {
+          "text": "寝ないの？",
+          "translation": "你怎么起来了？"
+        },
+        {
+          "text": "くそ大事な仕事だからだよ",
+          "translation": "因为我有重要的事要做 妳觉得呢？"
+        },
+        {
+          "text": "いや ちょっと思いついてね",
+          "translation": "不，我在想事情…"
+        },
+        {
+          "text": "アイスキャンディ？",
+          "translation": "你在想果汁冰棒吗？"
+        },
+        {
+          "text": "そうだよ",
+          "translation": "当然"
+        },
+        {
+          "text": "それ 脅しだぞ",
+          "translation": "妳勒索我"
+        },
+        {
+          "text": "何味にする？",
+          "translation": "妳要哪一种？"
+        },
+        {
+          "text": "さすが天才同士パパも思ってた",
+          "translation": "英雄所见略同 果汁冰棒就是…"
+        },
+        {
+          "text": "食べたいって",
+          "translation": "我脑袋在想的"
+        },
+        {
+          "text": "もういい？",
+          "translation": "吃完了吗？"
+        },
+        {
+          "text": "おしまい",
+          "translation": "吃完了"
+        },
+        {
+          "text": "ほら お口",
+          "translation": "擦擦"
+        },
+        {
+          "text": "よし お顔はそっち",
+          "translation": "好，躺下去"
+        },
+        {
+          "text": "お話をして",
+          "translation": "说故事给我听"
+        },
+        {
+          "text": "お話？",
+          "translation": "故事"
+        },
+        {
+          "text": "〝昔々 おやすみ〟",
+          "translation": "很久以前，小摩上床睡觉，完"
+        },
+        {
+          "text": "ひどいお話",
+          "translation": "好烂的故事"
+        },
+        {
+          "text": "好きなお話だろ？",
+          "translation": "这是妳最喜欢的故事"
+        },
+        {
+          "text": "愛してるよ",
+          "translation": "爱妳喔"
+        },
+        {
+          "text": "3000回愛してる",
+          "translation": "我爱你三千次"
+        },
+        {
+          "text": "3000回 すごいな",
+          "translation": "三千次，超多的"
+        },
+        {
+          "text": "もう寝なさい",
+          "translation": "睡觉，不然卖掉妳的玩具"
+        },
+        {
+          "text": "おやすみ",
+          "translation": "晚安"
+        },
+        {
+          "text": "3000回愛してるって言われたよ",
+          "translation": "这不是比赛 不过她爱我三千次"
+        },
+        {
+          "text": "そう？君なら600～900ってとこだろ",
+          "translation": "是喔？ 妳只有六百到九百次"
+        },
+        {
+          "text": "何の本？",
+          "translation": "在看什么？"
+        },
+        {
+          "text": "肥料の作り方",
+          "translation": "制作堆肥的书"
+        },
+        {
+          "text": "なぜ 今さら肥料なんか",
+          "translation": "堆肥有什么新发展？"
+        },
+        {
+          "text": "面白いわ完成した",
+          "translation": "有趣的科学… -我想通了"
+        },
+        {
+          "text": "さっきね",
+          "translation": "顺便说一声"
+        },
+        {
+          "text": "私と同じこと考えてる？",
+          "translation": "我们讲的是同一件事…"
+        },
+        {
+          "text": "タイムトラベル",
+          "translation": "时间旅行"
+        },
+        {
+          "text": "まあ",
+          "translation": "哇"
+        },
+        {
+          "text": "それって…",
+          "translation": "那是说……"
+        },
+        {
+          "text": "すばらしいわ",
+          "translation": "好惊人"
+        },
+        {
+          "text": "でも怖い",
+          "translation": "也好可怕"
+        },
+        {
+          "text": "そうだ",
+          "translation": "没错"
+        },
+        {
+          "text": "私たちは幸運だった",
+          "translation": "我们真的很幸运"
+        },
+        {
+          "text": "分かってる",
+          "translation": "我知道"
+        },
+        {
+          "text": "大勢の人が",
+          "translation": "很多人没这么好运"
+        },
+        {
+          "text": "全員は救えない",
+          "translation": "对，我救不了所有人"
+        },
+        {
+          "text": "救えそうなのね",
+          "translation": "感觉好像你可以"
+        },
+        {
+          "text": "やめなければ",
+          "translation": "我停止的话就不能"
+        },
+        {
+          "text": "今 やめることもできる",
+          "translation": "我能马上煞车，停止"
+        },
+        {
+          "text": "トニー",
+          "translation": "东尼"
+        },
+        {
+          "text": "そう思わせたなら——",
+          "translation": "设法阻止你"
+        },
+        {
+          "text": "私の数少ない過ちの１つ",
+          "translation": "是我这辈子最大的败笔之一"
+        },
+        {
+          "text": "声がするんだ",
+          "translation": "我有种感觉"
+        },
+        {
+          "text": "そんな考えは捨てて——",
+          "translation": "我应该把它锁进箱子，丢到湖底"
+        },
+        {
+          "text": "寝てしまえと",
+          "translation": "上床睡觉"
+        },
+        {
+          "text": "ゆっくり眠れる？",
+          "translation": "但你睡得著吗？"
+        },
+        {
+          "text": "タイムトラベル テスト １",
+          "translation": "开始，时间旅行第一次测试"
+        },
+        {
+          "text": "スコット 始動させてくれ",
+          "translation": "史考特，发动…"
+        },
+        {
+          "text": "バンのやつを",
+          "translation": "厢型车"
+        },
+        {
+          "text": "ブレーカー",
+          "translation": "断路器准备"
+        },
+        {
+          "text": "非常電源 よし",
+          "translation": "紧急发电机就绪"
+        },
+        {
+          "text": "パワーが落ちたらミニ君を50年代に置き去り",
+          "translation": "要是断电，我可不想在50年代失去奈米哥"
+        },
+        {
+          "text": "何だって？",
+          "translation": "你说什么？"
+        },
+        {
+          "text": "ただの冗談",
+          "translation": "他开玩笑的"
+        },
+        {
+          "text": "ひどい悪い冗談だ",
+          "translation": "你不能说这种话 冷笑话"
+        },
+        {
+          "text": "そう？",
+          "translation": "你开玩笑的吧？"
+        },
+        {
+          "text": "タイムトラベル自体が——",
+          "translation": "我不知道，这可是时间旅行"
+        },
+        {
+          "text": "冗談みたいなもんだ",
+          "translation": "可能全是笑话，也可能都不是"
+        },
+        {
+          "text": "準備できた",
+          "translation": "搞定了"
+        },
+        {
+          "text": "ヘルメットを",
+          "translation": "戴上头盔"
+        },
+        {
+          "text": "１週間前に送るから——",
+          "translation": "史考特，我送你回到一周前"
+        },
+        {
+          "text": "１時間歩けこっちは10秒で戻す",
+          "translation": "让你待一小时，十秒后带你回来"
+        },
+        {
+          "text": "いいか？",
+          "translation": "有道理吗？"
+        },
+        {
+          "text": "完璧に理解",
+          "translation": "十分清楚"
+        },
+        {
+          "text": "幸運を 頼んだぞ",
+          "translation": "祝你好运，史考特，你没问题的"
+        },
+        {
+          "text": "任せて キャプテン･アメリカ",
+          "translation": "对，我没问题，美国队长…"
+        },
+        {
+          "text": "カウント３で…２…１",
+          "translation": "倒数三秒 三，二，一"
+        },
+        {
+          "text": "みんな",
+          "translation": "大伙"
+        },
+        {
+          "text": "ヘンなんだけど誰？",
+          "translation": "感觉不对劲 怎么搞的？ -他是谁？"
+        },
+        {
+          "text": "スコット？",
+          "translation": "等等 -那是史考特吗？"
+        },
+        {
+          "text": "そう",
+          "translation": "我是史考特"
+        },
+        {
+          "text": "腰をやっちまった！",
+          "translation": "怎么了，布鲁斯？ -我的背！"
+        },
+        {
+          "text": "どうした？",
+          "translation": "怎么搞的？ -等一下"
+        },
+        {
+          "text": "どいてくれ",
+          "translation": "给我一点空间 -好"
+        },
+        {
+          "text": "大丈夫か？今やってる",
+          "translation": "你能带他回来吗？ -正在想办法"
+        },
+        {
+          "text": "赤ん坊だ",
+          "translation": "一个婴儿"
+        },
+        {
+          "text": "スコットだ赤ん坊だ",
+          "translation": "是史考特 -变成婴儿"
+        },
+        {
+          "text": "育つよ元に戻せ",
+          "translation": "他会长大 -带史考特回来"
+        },
+        {
+          "text": "合図で切って",
+          "translation": "我说关掉就关掉"
+        },
+        {
+          "text": "切って！",
+          "translation": "关掉"
+        },
+        {
+          "text": "誰かが漏らした",
+          "translation": "有人尿在我裤子上"
+        },
+        {
+          "text": "よかった",
+          "translation": "谢天谢地"
+        },
+        {
+          "text": "赤ん坊の俺か爺さんの俺か…",
+          "translation": "不知是婴儿期的我还是老年的我"
+        },
+        {
+          "text": "今の俺かな",
+          "translation": "或者现在的我"
+        },
+        {
+          "text": "大成功！",
+          "translation": "时间旅行"
+        },
+        {
+          "text": "何だい？",
+          "translation": "怎样？"
+        },
+        {
+          "text": "完全勝利じゃないか",
+          "translation": "我觉得非常成功"
+        },
+        {
+          "text": "暗い顔だな",
+          "translation": "干嘛苦瓜脸？"
+        },
+        {
+          "text": "赤ん坊になったろ",
+          "translation": "我猜，他变成婴儿"
+        },
+        {
+          "text": "それもある 何しに？",
+          "translation": "是有那么一回事，你来干嘛？"
+        },
+        {
+          "text": "ＥＰＲパラドックス",
+          "translation": "这是EPR吊诡"
+        },
+        {
+          "text": "時を超えるはずが——",
+          "translation": "与其让朗恩穿越时间，不如…"
+        },
+        {
+          "text": "時が彼を超えた",
+          "translation": "让时间穿越朗恩"
+        },
+        {
+          "text": "誰か止めるべきだった",
+          "translation": "那样困难又危险，该有人警告你们的"
+        },
+        {
+          "text": "君は止めた",
+          "translation": "你警告过了"
+        },
+        {
+          "text": "そうだっけ？",
+          "translation": "是吗？"
+        },
+        {
+          "text": "来てよかった",
+          "translation": "幸好我来了"
+        },
+        {
+          "text": "できたぞ",
+          "translation": "反正，我修好了"
+        },
+        {
+          "text": "時空を超えるＧＰＳ",
+          "translation": "运作正常的时空GPS"
+        },
+        {
+          "text": "仲直りしたい",
+          "translation": "我只要和解"
+        },
+        {
+          "text": "怒りは心を腐らせる",
+          "translation": "怨恨有害身心，我不喜欢"
+        },
+        {
+          "text": "同感だ",
+          "translation": "我也是"
+        },
+        {
+          "text": "私の優先事項を言っておくぞ",
+          "translation": "有机会拿到宝石，但先说我的优先顺序"
+        },
+        {
+          "text": "失った命を戻すこと",
+          "translation": "我希望救回失去的"
+        },
+        {
+          "text": "私の今の生活を守る何が何でもそれから なるべく…",
+          "translation": "不计代价留下我发现的 但愿不必至死方休"
+        },
+        {
+          "text": "死ぬな",
+          "translation": "那样就好"
+        },
+        {
+          "text": "いいだろう",
+          "translation": "听起来可行"
+        },
+        {
+          "text": "受け取れない",
+          "translation": "东尼，我不知道"
+        },
+        {
+          "text": "なぜ？父が君に作った",
+          "translation": "为什么？ 他为你做的"
+        },
+        {
+          "text": "それに 娘がソリ遊びに使うと困る",
+          "translation": "我特地从垃圾堆挖出来，免得摩根当雪橇"
+        },
+        {
+          "text": "ありがとう",
+          "translation": "谢谢你，东尼"
+        },
+        {
+          "text": "皆には内緒だぞ",
+          "translation": "可以别声张吗？"
+        },
+        {
+          "text": "全員分はない",
+          "translation": "不是每个人都有"
+        },
+        {
+          "text": "チーム全員を集めるんだろ？",
+          "translation": "我们会集结整个团队吧？"
+        },
+        {
+          "text": "今 準備してる",
+          "translation": "正在努力"
+        },
+        {
+          "text": "おい 人間",
+          "translation": "人类哥"
+        },
+        {
+          "text": "〝ビッグ･グリーン〟は？",
+          "translation": "绿巨人呢？"
+        },
+        {
+          "text": "たぶん キッチンに",
+          "translation": "在厨房吧"
+        },
+        {
+          "text": "カッコいい",
+          "translation": "帅呆了"
+        },
+        {
+          "text": "ローディ 注意してバカが座ってる",
+          "translation": "罗德，重新进入时小心 降落区有个白痴"
+        },
+        {
+          "text": "今日は並盛り男か？",
+          "translation": "你好，正常尺寸蚁人"
+        },
+        {
+          "text": "〝新アスガルドへようこそ〟",
+          "translation": "欢迎来到新阿斯加德 乘着飞船超越光速 穿上外套裹紧衣服 请你决定去往何处"
+        },
+        {
+          "text": "宮殿と魔法のハンマーとは——大違いだぜ",
+          "translation": "这比黄金宫殿和魔力神锤掉漆多了"
+        },
+        {
+          "text": "無神経だぞ",
+          "translation": "有点同情心"
+        },
+        {
+          "text": "半数が死んだ家があるだけマシだ",
+          "translation": "他们先失去阿斯加德，又少了一半人口 有个家就偷笑了"
+        },
+        {
+          "text": "何しに来たの？",
+          "translation": "你们不该来的"
+        },
+        {
+          "text": "ヴァルキリー！",
+          "translation": "瓦尔基丽"
+        },
+        {
+          "text": "うれしいよ 〝怒る女〟",
+          "translation": "真高兴见到妳，愤怒姊"
+        },
+        {
+          "text": "前のほうがマシ",
+          "translation": "我比较喜欢你原来那两个版本"
+        },
+        {
+          "text": "ロケットだよう",
+          "translation": "这是火箭 -妳好吗？"
+        },
+        {
+          "text": "彼は会わない",
+          "translation": "他不会见你们的"
+        },
+        {
+          "text": "ひどいのか？",
+          "translation": "那么惨？"
+        },
+        {
+          "text": "外に出るのは月に一度ビールを取りに",
+          "translation": "我们一个月只见他一次…他来补货时 （阿斯加德麦芽啤酒，黑啤酒）"
+        },
+        {
+          "text": "重症だな",
+          "translation": "惨到爆"
+        },
+        {
+          "text": "何だ？",
+          "translation": "怎么…"
+        },
+        {
+          "text": "死体でも転がってんのか",
+          "translation": "有东西死在里面"
+        },
+        {
+          "text": "ソー いるか？",
+          "translation": "哈啰？索尔"
+        },
+        {
+          "text": "ケーブルＴＶの修理か？",
+          "translation": "你是来修第四台吗？"
+        },
+        {
+          "text": "映画は映らないし——",
+          "translation": "电影台两周前就不能看"
+        },
+        {
+          "text": "スポーツ番組もボヤけてる",
+          "translation": "体育台有杂讯"
+        },
+        {
+          "text": "ソー？",
+          "translation": "索尔？"
+        },
+        {
+          "text": "お前たちじゃないか！",
+          "translation": "兄弟们，欧买尬！"
+        },
+        {
+          "text": "驚いた よく来たな！",
+          "translation": "见到你们真好"
+        },
+        {
+          "text": "アライグマ！",
+          "translation": "过来抱抱，小痞子"
+        },
+        {
+          "text": "おい やめろ",
+          "translation": "我很好…"
+        },
+        {
+          "text": "くっつくな！",
+          "translation": "没必要这样"
+        },
+        {
+          "text": "ほら ミークとコーグだ",
+          "translation": "浩克，认识我朋友米克和寇格吧？"
+        },
+        {
+          "text": "どーも！",
+          "translation": "你们好 -嗨"
+        },
+        {
+          "text": "久しぶり",
+          "translation": "好久不见"
+        },
+        {
+          "text": "ビールもWi-Fiもあるよ",
+          "translation": "桶子里有啤酒，无线网路尽管用"
+        },
+        {
+          "text": "パスワード不要",
+          "translation": "不用密码"
+        },
+        {
+          "text": "またあのガキ",
+          "translation": "索尔，他回来了"
+        },
+        {
+          "text": "俺っちのこと マヌケって",
+          "translation": "电视上那小子又叫我猪头"
+        },
+        {
+          "text": "〝ヌーブマスター〟",
+          "translation": "菜鸟大师"
+        },
+        {
+          "text": "ヌーブマスター69",
+          "translation": "菜鸟大师69叫我猪头"
+        },
+        {
+          "text": "ナメやがって",
+          "translation": "你好逊"
+        },
+        {
+          "text": "おい 雷神ソーだ",
+          "translation": "菜鸟大师，又是我，雷神索尔"
+        },
+        {
+          "text": "今すぐ ログオフしろ",
+          "translation": "听好，你要是不马上登出这游戏"
+        },
+        {
+          "text": "でないと その地下室へ飛んでって——",
+          "translation": "我就飞去你家，闯进你躲的地下室"
+        },
+        {
+          "text": "腕ちぎってケツに入れるぞ",
+          "translation": "扯断你手臂，再塞进你屁眼"
+        },
+        {
+          "text": "親父に泣きつけ ヘタレ",
+          "translation": "没错，哭给你老北听，贱胚"
+        },
+        {
+          "text": "スッとしたいつでも呼べ",
+          "translation": "谢谢你，索尔 他再烦你就告诉我"
+        },
+        {
+          "text": "そうする",
+          "translation": "感恩，我会的"
+        },
+        {
+          "text": "何か飲むか？",
+          "translation": "你们想喝什么吗？"
+        },
+        {
+          "text": "ビール テキーラも",
+          "translation": "我有啤酒、龙舌兰，应有尽有"
+        },
+        {
+          "text": "おい",
+          "translation": "兄弟"
+        },
+        {
+          "text": "大丈夫か？",
+          "translation": "你还好吗？"
+        },
+        {
+          "text": "ああ そう見えないか？",
+          "translation": "我很好，怎样？ 我看起来不好吗？"
+        },
+        {
+          "text": "溶けたアイス",
+          "translation": "你活像弥勒佛"
+        },
+        {
+          "text": "遊びに来たのか？",
+          "translation": "怎样？过来聊天打屁吗？"
+        },
+        {
+          "text": "手を貸してくれ",
+          "translation": "我们需要你帮忙"
+        },
+        {
+          "text": "全てを元に戻すんだ",
+          "translation": "我们有机会逆转局势"
+        },
+        {
+          "text": "ケーブルＴＶも？",
+          "translation": "修第四台吗？"
+        },
+        {
+          "text": "壊れてイライラしてる",
+          "translation": "它害我抓狂好几星期了"
+        },
+        {
+          "text": "サノスだ",
+          "translation": "灭霸"
+        },
+        {
+          "text": "その名前を口にするな",
+          "translation": "别提起这名字"
+        },
+        {
+          "text": "ここでその名前はダメ",
+          "translation": "这里不准说到那个脏东西"
+        },
+        {
+          "text": "手を離してくれ",
+          "translation": "请把手拿开"
+        },
+        {
+          "text": "分かるよ あの男のことが…",
+          "translation": "我知道那个家伙…"
+        },
+        {
+          "text": "怖いんだな",
+          "translation": "可能吓到你"
+        },
+        {
+          "text": "なんで俺が？",
+          "translation": "怎么会？"
+        },
+        {
+          "text": "なんで あんな奴を怖がる？",
+          "translation": "我怎么会被那家伙吓到？"
+        },
+        {
+          "text": "殺したのは俺だぞ",
+          "translation": "那家伙是我杀的，记得吗？"
+        },
+        {
+          "text": "他の奴に殺せたか？",
+          "translation": "这里有别人杀了他吗？"
+        },
+        {
+          "text": "いや",
+          "translation": "没有"
+        },
+        {
+          "text": "俺だけだ",
+          "translation": "应该没有"
+        },
+        {
+          "text": "コーグ誰が首を狩ったか教えてやれストームブレイカー？誰が握ってた？",
+          "translation": "寇格，告诉大家谁砍掉灭霸的头？ 风暴破坏者？ 谁挥舞风暴破坏者？"
+        },
+        {
+          "text": "つらいのは分かる",
+          "translation": "我了解，你很不好受"
+        },
+        {
+          "text": "僕も経験ある",
+          "translation": "我感同身受"
+        },
+        {
+          "text": "でも 助けられた",
+          "translation": "想知道谁帮我走出来吗？"
+        },
+        {
+          "text": "ナターシャにか？",
+          "translation": "是娜塔莎吗？"
+        },
+        {
+          "text": "君だよ",
+          "translation": "是你"
+        },
+        {
+          "text": "君に助けられた",
+          "translation": "你帮助我"
+        },
+        {
+          "text": "なら 聞いてみろ",
+          "translation": "你怎么不问问…"
+        },
+        {
+          "text": "アスガルドの民たちに",
+          "translation": "下面那些阿斯加德人"
+        },
+        {
+          "text": "俺に何ができたか",
+          "translation": "我的帮助值多少？"
+        },
+        {
+          "text": "大勢を失った",
+          "translation": "剩下的那些人"
+        },
+        {
+          "text": "取り戻せたら？",
+          "translation": "我想我们能救他们回来"
+        },
+        {
+          "text": "言うな",
+          "translation": "别讲了"
+        },
+        {
+          "text": "気休めはよせ",
+          "translation": "别讲了好吗？"
+        },
+        {
+          "text": "俺が惨めに自分を哀れんで——",
+          "translation": "你以为我在这里自艾自怜"
+        },
+        {
+          "text": "救いを待ってたとでも？",
+          "translation": "等着被人拯救"
+        },
+        {
+          "text": "平気だ そうだな？",
+          "translation": "我很好，我们很好，对不对？"
+        },
+        {
+          "text": "平気ってこと",
+          "translation": "我们在这里好得很"
+        },
+        {
+          "text": "何もする気はない",
+          "translation": "不管你有什么提议，我们没兴趣"
+        },
+        {
+          "text": "ほっといてくれ",
+          "translation": "完全不在乎"
+        },
+        {
+          "text": "じゃあな",
+          "translation": "再见"
+        },
+        {
+          "text": "君が必要なんだ",
+          "translation": "我们需要你"
+        },
+        {
+          "text": "船にビールあるぜ",
+          "translation": "船上有啤酒"
+        },
+        {
+          "text": "うまいか？",
+          "translation": "哪一种？"
+        },
+        {
+          "text": "東京",
+          "translation": "（东京）"
+        },
+        {
+          "text": "お前が持っていないものだ",
+          "translation": "我要的，你没办法给"
+        },
+        {
+          "text": "なぜここに？",
+          "translation": "妳不该来这里"
+        },
+        {
+          "text": "あなたこそ",
+          "translation": "你也不应该"
+        },
+        {
+          "text": "俺は仕事だ",
+          "translation": "我有任务在身"
+        },
+        {
+          "text": "これが仕事？",
+          "translation": "这就是你的任务吗？"
+        },
+        {
+          "text": "家族は戻ってこない",
+          "translation": "杀死这些人也不能让你家人回来"
+        },
+        {
+          "text": "方法を見つけた",
+          "translation": "我们有所发现"
+        },
+        {
+          "text": "チャンスかもしれない",
+          "translation": "说不定是个机会"
+        },
+        {
+          "text": "よせ",
+          "translation": "不要"
+        },
+        {
+          "text": "何が？",
+          "translation": "不要什么？"
+        },
+        {
+          "text": "今さら希望なんて",
+          "translation": "不要给我希望"
+        },
+        {
+          "text": "私がもっと早く来てれば",
+          "translation": "抱歉我不能早点给你"
+        },
+        {
+          "text": "はみ出すな",
+          "translation": "你往左偏了"
+        },
+        {
+          "text": "右に寄れ リボウスキ",
+          "translation": "直走，酒鬼"
+        },
+        {
+          "text": "ラチェット",
+          "translation": "火焰，你好吗？"
+        },
+        {
+          "text": "ロケットだ",
+          "translation": "是火箭"
+        },
+        {
+          "text": "急かすな 地球の天才さんよ",
+          "translation": "放轻松，你只在地球上是天才"
+        },
+        {
+          "text": "悪くないね",
+          "translation": "时间旅行装，不错嘛"
+        },
+        {
+          "text": "雑にやるなよ！",
+          "translation": "喂…轻一点…"
+        },
+        {
+          "text": "気をつけてる",
+          "translation": "我非常小心"
+        },
+        {
+          "text": "ハルクっぽい",
+          "translation": "才怪，你非常浩克"
+        },
+        {
+          "text": "やってる！",
+          "translation": "我非常小心"
+        },
+        {
+          "text": "ピム粒子だ",
+          "translation": "这些是皮姆粒子"
+        },
+        {
+          "text": "ピム博士が消えてこれだけしかない",
+          "translation": "自从汉克皮姆消失后，只剩这个 我们只有这个，再也做不出来了"
+        },
+        {
+          "text": "落ち着け",
+          "translation": "史考特，冷静点 -抱歉"
+        },
+        {
+          "text": "１人１往復分しかないんだ",
+          "translation": "我们只够一趟来回"
+        },
+        {
+          "text": "やり直せないあと テストが２回だけ",
+          "translation": "不能重来 再加两次测试"
+        },
+        {
+          "text": "あと１回",
+          "translation": "一次测试"
+        },
+        {
+          "text": "ダメだ 怖い",
+          "translation": "好，我还没准备好"
+        },
+        {
+          "text": "任せろ",
+          "translation": "我可以试试"
+        },
+        {
+          "text": "俺がやる",
+          "translation": "让我来"
+        },
+        {
+          "text": "多少 めまいがしても問題ない",
+          "translation": "克林特，你会因时间转移而感到混乱"
+        },
+        {
+          "text": "ちょっと待った",
+          "translation": "别担心 -等等，我先问一件事"
+        },
+        {
+          "text": "どうせなら——",
+          "translation": "如果我们能回到过去"
+        },
+        {
+          "text": "赤ん坊のサノスを見つけて…",
+          "translation": "何不干脆去找灭霸宝宝？ 就是…"
+        },
+        {
+          "text": "残酷すぎるサノスだぞ",
+          "translation": "首先，那样很恐怖 -他是灭霸啊"
+        },
+        {
+          "text": "それに 過去を変えても未来は変わらない",
+          "translation": "第二，时间不是那样运作的 改变时间不会改变未来"
+        },
+        {
+          "text": "先に石をゲットすればサノスは何もできない問題解決",
+          "translation": "我们回去，比灭霸先拿到宝石 灭霸没有宝石，问题解决"
+        },
+        {
+          "text": "そうはならない",
+          "translation": "没错 -不是那样子"
+        },
+        {
+          "text": "なるよ誰が言った？",
+          "translation": "我听到的是 -谁，谁告诉你的？"
+        },
+        {
+          "text": "「スター･トレック」「ターミネーター」…「ある日どこかで」",
+          "translation": "\"星际争霸战\"、\"魔鬼终结者\"、\"时空特警\" \"两世奇人\" -\"时空怪客\" \"时间的皱折\"、\"似曾相识\" -\"扭转时光机\""
+        },
+        {
+          "text": "「ビルとテッドの大冒険」",
+          "translation": "\"扭转时光机\"、\"阿比阿弟的冒险\""
+        },
+        {
+          "text": "タイムトラベル系でやってた",
+          "translation": "就是任何讲时间旅行的电影"
+        },
+        {
+          "text": "「ダイ･ハード」 違うか",
+          "translation": "\"终极警探\"…那部不是"
+        },
+        {
+          "text": "常識だろ",
+          "translation": "这是常识"
+        },
+        {
+          "text": "全くのデタラメだよ",
+          "translation": "我不知道为何大家都信，那不正确"
+        },
+        {
+          "text": "過去に旅をしたら——",
+          "translation": "想想看，如果旅行到过去"
+        },
+        {
+          "text": "それが君の未来になる",
+          "translation": "那个过去就成了你的未来"
+        },
+        {
+          "text": "そして 現在は君の過去になる",
+          "translation": "你以前的现在就成为过去"
+        },
+        {
+          "text": "変わることはないんだ",
+          "translation": "无法被新的未来改变"
+        },
+        {
+          "text": "そのとおり",
+          "translation": "没错"
+        },
+        {
+          "text": "ＳＦの傑作がデタラメ？",
+          "translation": "所以\"回到未来\"都在鬼扯？"
+        },
+        {
+          "text": "よし クリント",
+          "translation": "好，克林特"
+        },
+        {
+          "text": "行くぞ ３…",
+          "translation": "倒数三，二…"
+        },
+        {
+          "text": "クーパー",
+          "translation": "库柏"
+        },
+        {
+          "text": "あたしのヘッドホンは？",
+          "translation": "我的耳机呢？ 莱拉？"
+        },
+        {
+          "text": "知らない",
+          "translation": "我没拿 -莱拉？"
+        },
+        {
+          "text": "ライラ！",
+          "translation": "莱拉…"
+        },
+        {
+          "text": "何 パパ？",
+          "translation": "爸？"
+        },
+        {
+          "text": "パパ？",
+          "translation": "爸？"
+        },
+        {
+          "text": "こっち見て",
+          "translation": "嘿…看着我"
+        },
+        {
+          "text": "大丈夫？",
+          "translation": "你还好吗？"
+        },
+        {
+          "text": "成功だ",
+          "translation": "成功了"
+        },
+        {
+          "text": "やったぞ",
+          "translation": "成功了"
+        },
+        {
+          "text": "〝タイム泥棒会議〟",
+          "translation": "（时间拦劫，脑力激荡时间）"
+        },
+        {
+          "text": "次は実践だ",
+          "translation": "所以方法可行"
+        },
+        {
+          "text": "行き先をいつ どこにするか",
+          "translation": "现在要找出时间和地点"
+        },
+        {
+          "text": "皆 少なくとも１つの石と遭遇してる",
+          "translation": "在场几乎每个人都曾经… 与至少一颗无限宝石交手过"
+        },
+        {
+          "text": "〝遭遇〟というより〝殺されかけた〟",
+          "translation": "也可以把交手二字 改成差点被无限宝石杀死"
+        },
+        {
+          "text": "俺はない",
+          "translation": "我没有"
+        },
+        {
+          "text": "何の話かさっぱり",
+          "translation": "我根本不知道你们在说什么"
+        },
+        {
+          "text": "とにかく ピム粒子は１人１往復分しかない",
+          "translation": "无论如何，皮姆粒子只够一趟来回使用"
+        },
+        {
+          "text": "６つの石は歴史上に点在してる",
+          "translation": "这些宝石在历史上许多地方出现过"
+        },
+        {
+          "text": "我々の歴史に",
+          "translation": "我们的历史"
+        },
+        {
+          "text": "どこへ行けば 一番有効か？",
+          "translation": "容易前往的时间点并不多"
+        },
+        {
+          "text": "的まとを絞るわけか",
+          "translation": "所以我们必须挑选目标"
+        },
+        {
+          "text": "正解",
+          "translation": "正确"
+        },
+        {
+          "text": "まずは…",
+          "translation": "那么…"
+        },
+        {
+          "text": "〝エーテル〟だ",
+          "translation": "那就从以太宝石开始"
+        },
+        {
+          "text": "ソー 情報は？",
+          "translation": "索尔，你知道什么？"
+        },
+        {
+          "text": "寝てる？",
+          "translation": "他在睡觉吗？"
+        },
+        {
+          "text": "死んじゃってる",
+          "translation": "不，我确定他死了"
+        },
+        {
+          "text": "〝リアリティ･ストーン〟",
+          "translation": "（目标：现实宝石）"
+        },
+        {
+          "text": "何から話す？",
+          "translation": "从哪里开始讲？"
+        },
+        {
+          "text": "エーテルは石じゃない",
+          "translation": "首先，以太宝石不是宝石"
+        },
+        {
+          "text": "誰かが勝手に呼んだ",
+          "translation": "以前有人叫它宝石"
+        },
+        {
+          "text": "荒れ狂うヘドロみたいなもんだ",
+          "translation": "它应该是一坨愤怒的烂泥"
+        },
+        {
+          "text": "だから 大げさな名前はよせ",
+          "translation": "有人必须更正，别再那样说"
+        },
+        {
+          "text": "面白い話があってな",
+          "translation": "不过以太有个有趣的故事…"
+        },
+        {
+          "text": "大昔に俺の祖父が——",
+          "translation": "多年前，我祖父…"
+        },
+        {
+          "text": "ダーク･エルフから隠したんだ",
+          "translation": "不得不藏起宝石，避开黑暗精灵"
+        },
+        {
+          "text": "恐ろしい生き物だ",
+          "translation": "他们很恐怖"
+        },
+        {
+          "text": "それで ジェーンが…",
+          "translation": "珍其实…"
+        },
+        {
+          "text": "彼女だ",
+          "translation": "她在这里"
+        },
+        {
+          "text": "ジェーンってのは俺の昔の恋人だ",
+          "translation": "珍是我的旧情人"
+        },
+        {
+          "text": "ある時 エーテルに触れてしまった",
+          "translation": "有一次她的手卡在石头里"
+        },
+        {
+          "text": "それが 体の中に入り込み——",
+          "translation": "后来以太宝石卡在她体内"
+        },
+        {
+          "text": "病気になった",
+          "translation": "她就病得非常严重"
+        },
+        {
+          "text": "俺は故郷のアスガルドへ——",
+          "translation": "我不得不带她去阿斯加德，我老家"
+        },
+        {
+          "text": "治療に連れていった",
+          "translation": "想办法治疗她"
+        },
+        {
+          "text": "恋人だったから——",
+          "translation": "当时我们在交往"
+        },
+        {
+          "text": "当然 彼女を母に紹介した",
+          "translation": "我介绍她给我母亲"
+        },
+        {
+          "text": "母は もういない…",
+          "translation": "我妈死了…"
+        },
+        {
+          "text": "ジェーンとも別れてしまった",
+          "translation": "珍和我已经分手了"
+        },
+        {
+          "text": "よくあることさ",
+          "translation": "男女分分合合"
+        },
+        {
+          "text": "終わりは来る",
+          "translation": "没什么永恒，唯一…"
+        },
+        {
+          "text": "座れよ変わらないのは〝永遠などない〟",
+          "translation": "过来坐下吧 -我还没讲完 人生唯一恒久的东西就是无常"
+        },
+        {
+          "text": "名言だ 卵食べるか？",
+          "translation": "棒呆了，想吃蛋吗？早餐？"
+        },
+        {
+          "text": "ブラッディ･マリーを",
+          "translation": "不，我要一杯血腥玛莉"
+        },
+        {
+          "text": "クイルがモラグから盗んだ〝パワー･ストーン〟",
+          "translation": "奎尔说他从莫拉格偷走力量宝石 （目标：力量宝石）"
+        },
+        {
+          "text": "人の名前か？モラグは惑星",
+          "translation": "那是一个人吗？ -不，莫拉格是星球"
+        },
+        {
+          "text": "クイルが人の名前",
+          "translation": "奎尔才是人"
+        },
+        {
+          "text": "惑星って宇宙の？",
+          "translation": "星球？在外太空？"
+        },
+        {
+          "text": "子犬は無邪気でかわいいねぇ",
+          "translation": "看，好像一只开心的小狗狗"
+        },
+        {
+          "text": "宇宙に行きたいでちゅか？",
+          "translation": "想上太空吗？想上太空吗，小狗狗？"
+        },
+        {
+          "text": "連れてくよ",
+          "translation": "我带你上太空"
+        },
+        {
+          "text": "〝ソウル･ストーン〟サノスがヴォーミアで見つけた",
+          "translation": "（目标：灵魂宝石） 灭霸在佛米尔发现灵魂宝石"
+        },
+        {
+          "text": "ヴォーミア？",
+          "translation": "佛米尔是什么？"
+        },
+        {
+          "text": "死の惑星",
+          "translation": "死亡之地"
+        },
+        {
+          "text": "宇宙の中心にある",
+          "translation": "位于宇宙的中心"
+        },
+        {
+          "text": "サノスはそこで姉を殺した",
+          "translation": "灭霸谋杀我姊的地方"
+        },
+        {
+          "text": "そんな石 ムリ",
+          "translation": "我不去"
+        },
+        {
+          "text": "持ち主は？〝タイム･ストーン〟",
+          "translation": "（目标：时间宝石） 时间宝石男 -奇异博士"
+        },
+        {
+          "text": "何のドクター？",
+          "translation": "他是哪种博士？"
+        },
+        {
+          "text": "医者で魔術師",
+          "translation": "耳鼻喉科医生兼魔术师"
+        },
+        {
+          "text": "家はグリニッジ",
+          "translation": "他在格林威治村的家挺漂亮的"
+        },
+        {
+          "text": "サリバン通り？ブリーカー通りＮＹにいた？",
+          "translation": "在苏利文街？ 布利克街 他住纽约？"
+        },
+        {
+          "text": "トロントだ何聞いてた？つまり ある時期ＮＹに３つの石があった",
+          "translation": "不，多伦多 -布利克和苏利文街口 妳有认真听吗？ -各位 如果挑对年份，纽约会有三颗宝石"
+        },
+        {
+          "text": "ＮＹもビックリ",
+          "translation": "真的假的"
+        },
+        {
+          "text": "計画はこうだ",
+          "translation": "好，计划成形"
+        },
+        {
+          "text": "６つの石を３チームで 一度に奪う",
+          "translation": "六颗宝石，三个团队，一次机会"
+        },
+        {
+          "text": "５年前 負けた",
+          "translation": "五年前我们输了"
+        },
+        {
+          "text": "我々 全員が",
+          "translation": "一败涂地"
+        },
+        {
+          "text": "友人を失い",
+          "translation": "我们失去朋友"
+        },
+        {
+          "text": "家族を失い",
+          "translation": "失去家人"
+        },
+        {
+          "text": "自分の一部を失った",
+          "translation": "失去部分的自我"
+        },
+        {
+          "text": "今日 それを取り戻す",
+          "translation": "如今我们有机会扭转乾坤"
+        },
+        {
+          "text": "自分の任務は承知だな",
+          "translation": "你们知道自己的团队和任务"
+        },
+        {
+          "text": "石を見つけ 取り戻せ",
+          "translation": "夺回宝石，救他们回来"
+        },
+        {
+          "text": "旅は１度 ミスはするな",
+          "translation": "来回一趟 不准出错"
+        },
+        {
+          "text": "やり直しはきかない",
+          "translation": "不能重来"
+        },
+        {
+          "text": "知った場所でも予測はつかない",
+          "translation": "我们大多会去我们熟悉的地方 那不表示我们能预测会遇到什么"
+        },
+        {
+          "text": "油断するな",
+          "translation": "万事小心"
+        },
+        {
+          "text": "互いを守れ",
+          "translation": "彼此照应"
+        },
+        {
+          "text": "命をかけた戦いだ",
+          "translation": "这是我们毕生最大的战役"
+        },
+        {
+          "text": "必ず勝つ",
+          "translation": "只许成功"
+        },
+        {
+          "text": "何を犠牲にしても",
+          "translation": "不计代价"
+        },
+        {
+          "text": "幸運を祈る",
+          "translation": "祝好运"
+        },
+        {
+          "text": "奮い立つぜ",
+          "translation": "他挺会讲的"
+        },
+        {
+          "text": "ほんと",
+          "translation": "对啊 -好"
+        },
+        {
+          "text": "入力しろグリーン･ジャイアント",
+          "translation": "你们听到了，开始输入，绿巨人"
+        },
+        {
+          "text": "追跡装置 作動",
+          "translation": "追踪器就绪"
+        },
+        {
+          "text": "壊さず持ち帰れよ",
+          "translation": "你保证把它完整带回来？"
+        },
+        {
+          "text": "はいはい",
+          "translation": "对啦…"
+        },
+        {
+          "text": "ベストを尽くすよ",
+          "translation": "好，我会尽力"
+        },
+        {
+          "text": "ウソくせえな",
+          "translation": "这种保证真没说服力"
+        },
+        {
+          "text": "じゃ １分後",
+          "translation": "待会见"
+        },
+        {
+          "text": "ニューヨーク 2012年",
+          "translation": "（纽约，2012年）"
+        },
+        {
+          "text": "石を回収するぞ",
+          "translation": "我们各有任务在身"
+        },
+        {
+          "text": "北に２つ 南に１つ",
+          "translation": "两颗宝石在上城，一颗在下城"
+        },
+        {
+          "text": "目立たず迅速に",
+          "translation": "保持低调，注意时间"
+        },
+        {
+          "text": "少し暴れておくか",
+          "translation": "也许过程中砸烂几样东西"
+        },
+        {
+          "text": "そこまで言うなら",
+          "translation": "我觉得太超过，不过随便啦"
+        },
+        {
+          "text": "ワックスかけたから滑りますよ",
+          "translation": "走那边要小心，地板刚打过蜡"
+        },
+        {
+          "text": "ドクター･ストレンジは？",
+          "translation": "我找奇异博士"
+        },
+        {
+          "text": "５年ほど早すぎましたね",
+          "translation": "你早来了五年"
+        },
+        {
+          "text": "スティーヴン･ストレンジはこの先で手術中です",
+          "translation": "史蒂芬史传奇正在20条街以外开刀"
+        },
+        {
+          "text": "何の用です？",
+          "translation": "找他有什么事？"
+        },
+        {
+          "text": "それです",
+          "translation": "要那个东西"
+        },
+        {
+          "text": "渡せません",
+          "translation": "恐怕不行"
+        },
+        {
+          "text": "力ずくでもおやめなさい",
+          "translation": "抱歉，我不是在问妳 最好别这么做"
+        },
+        {
+          "text": "どうしてもその石が要るんです",
+          "translation": "对，但我需要那宝石 没时间跟妳辩"
+        },
+        {
+          "text": "やり直しますか？",
+          "translation": "我们重新来过吧？"
+        },
+        {
+          "text": "アスガルド 2013年",
+          "translation": "（阿斯加德，2013年）"
+        },
+        {
+          "text": "お召し物を",
+          "translation": "给妳的，珍夫人"
+        },
+        {
+          "text": "パンツの服はない？",
+          "translation": "你们有搭长裤的吗？"
+        },
+        {
+          "text": "パンツ？",
+          "translation": "长裤？"
+        },
+        {
+          "text": "いいの ありがとう",
+          "translation": "算了，这件可以，谢谢"
+        },
+        {
+          "text": "ジェーンだ",
+          "translation": "是，夫人 -那是珍"
+        },
+        {
+          "text": "よっしゃ",
+          "translation": "好"
+        },
+        {
+          "text": "彼女の気を引け",
+          "translation": "这样吧，肥仔"
+        },
+        {
+          "text": "俺がこいつでぶっ刺して——",
+          "translation": "你去引诱她，我用这个捅她"
+        },
+        {
+          "text": "リアリティ･ストーンを取り出す",
+          "translation": "抢走现实宝石就闪人"
+        },
+        {
+          "text": "この下のワインセラーに——",
+          "translation": "我马上回来，酒窖就在下面"
+        },
+        {
+          "text": "アーコニアン･エールがある",
+          "translation": "家父以前有一大桶阿孔麦芽啤酒"
+        },
+        {
+          "text": "グラスを取ってくるまだ飲む気か？",
+          "translation": "我去厨房找外带杯 喂！你喝得不够茫吗？"
+        },
+        {
+          "text": "ロキにスープをね司書には——天文学の資料を用意させて",
+          "translation": "请妳送汤给洛基 -是，夫人 请图书馆员拿些天文学的书"
+        },
+        {
+          "text": "あの美女は？",
+          "translation": "那个美魔女是谁？"
+        },
+        {
+          "text": "母上だ",
+          "translation": "那是我母亲"
+        },
+        {
+          "text": "今日 亡くなる",
+          "translation": "她今天去世"
+        },
+        {
+          "text": "今日なのか？",
+          "translation": "那是今天？"
+        },
+        {
+          "text": "とても耐えられない",
+          "translation": "我做不到…"
+        },
+        {
+          "text": "来るんじゃなかった",
+          "translation": "我不该在这里，我不该来 这是个馊主意"
+        },
+        {
+          "text": "来いよ",
+          "translation": "过来 -不…"
+        },
+        {
+          "text": "パニック発作が",
+          "translation": "我恐慌发作了"
+        },
+        {
+          "text": "いいから来い",
+          "translation": "过来这里 -我不该来的，这样不对"
+        },
+        {
+          "text": "大切な人を亡くしたのはお前だけか？",
+          "translation": "难道只有你失去亲友吗？ 你以为我们在这里做什么？"
+        },
+        {
+          "text": "俺は家族を亡くした",
+          "translation": "我失去我仅有的家人"
+        },
+        {
+          "text": "クイル グルートドラックス",
+          "translation": "奎尔、格鲁特、德克斯、长触角的妞"
+        },
+        {
+          "text": "触角娘も",
+          "translation": "全都消失了"
+        },
+        {
+          "text": "お袋さんは——",
+          "translation": "我知道你想你妈"
+        },
+        {
+          "text": "死んだんだ",
+          "translation": "可是她走了"
+        },
+        {
+          "text": "本当にな",
+          "translation": "真的走了"
+        },
+        {
+          "text": "だが 生き返る連中がいる",
+          "translation": "有很多人只是消失"
+        },
+        {
+          "text": "俺らの力で",
+          "translation": "你能救他们"
+        },
+        {
+          "text": "だから 髭のゴミを取って——",
+          "translation": "所以请你刷掉胡须上的碎屑"
+        },
+        {
+          "text": "パンツちゃんに近づけ",
+          "translation": "去跟那个裤子姊喇低赛"
+        },
+        {
+          "text": "隙を見て石を奪い俺の家族を取り戻す",
+          "translation": "趁她不注意时拿走无限宝石 救我家人回来，行吗？"
+        },
+        {
+          "text": "分かった",
+          "translation": "好"
+        },
+        {
+          "text": "泣いてる？",
+          "translation": "你哭了？"
+        },
+        {
+          "text": "いや",
+          "translation": "哪有"
+        },
+        {
+          "text": "泣いてる",
+          "translation": "对啦"
+        },
+        {
+          "text": "ボロボロだ",
+          "translation": "我快泪崩了"
+        },
+        {
+          "text": "しっかりしろ！",
+          "translation": "振作一点"
+        },
+        {
+          "text": "きっとできる",
+          "translation": "你做得到"
+        },
+        {
+          "text": "お前ならできる",
+          "translation": "你做得到"
+        },
+        {
+          "text": "大丈夫か？",
+          "translation": "好不好？"
+        },
+        {
+          "text": "できる",
+          "translation": "对，我可以"
+        },
+        {
+          "text": "よし",
+          "translation": "很好"
+        },
+        {
+          "text": "俺ならできる できる",
+          "translation": "我做得到…"
+        },
+        {
+          "text": "できない",
+          "translation": "我做不到"
+        },
+        {
+          "text": "彼女１人になったチャンスだぞソー！",
+          "translation": "撩妹王，她落单，机会来了 索尔？"
+        },
+        {
+          "text": "モラグ 2014年",
+          "translation": "（莫拉格星，2014年）"
+        },
+        {
+          "text": "下ろせ",
+          "translation": "降落，蓝脸妹"
+        },
+        {
+          "text": "ラインの上にな",
+          "translation": "降在线上，下去"
+        },
+        {
+          "text": "急げないか？",
+          "translation": "可以快点吗？"
+        },
+        {
+          "text": "早く 時間がないの",
+          "translation": "动作快，我们赶时间"
+        },
+        {
+          "text": "勝手なこと言うな",
+          "translation": "这样呛声很有帮助喔"
+        },
+        {
+          "text": "気をつけて",
+          "translation": "保重 -好"
+        },
+        {
+          "text": "必ず石を持って帰る",
+          "translation": "把宝石拿回来，别玩疯了"
+        },
+        {
+          "text": "任せてくれ",
+          "translation": "嘿 -我们可以的"
+        },
+        {
+          "text": "片づけよう",
+          "translation": "完成任务 -是"
+        },
+        {
+          "text": "またあとで",
+          "translation": "回头见"
+        },
+        {
+          "text": "互いを守れ",
+          "translation": "记得互相照应"
+        },
+        {
+          "text": "座標は入れた",
+          "translation": "佛米尔星的座标已储存"
+        },
+        {
+          "text": "墜落だけが心配",
+          "translation": "他们只要别起冲突就好"
+        },
+        {
+          "text": "はるかブダペストから",
+          "translation": "布达佩斯是好久以前的事了"
+        },
+        {
+          "text": "こっちは…",
+          "translation": "好"
+        },
+        {
+          "text": "クイルが現れたら後をつけて——",
+          "translation": "我们等奎尔出现"
+        },
+        {
+          "text": "パワー･ストーンを",
+          "translation": "他就会带我们去找力量宝石，对吧？"
+        },
+        {
+          "text": "気をつけよう",
+          "translation": "我们找掩护"
+        },
+        {
+          "text": "2014年は他にも狙う奴らが",
+          "translation": "2014年不只有我们在找宝石"
+        },
+        {
+          "text": "他に誰が石を狙ってる？",
+          "translation": "等一下，妳在说什么？ 还有谁在找这些宝石？"
+        },
+        {
+          "text": "私の父…",
+          "translation": "我父亲"
+        },
+        {
+          "text": "私の姉…",
+          "translation": "我姊"
+        },
+        {
+          "text": "私",
+          "translation": "和我"
+        },
+        {
+          "text": "君も？",
+          "translation": "妳？"
+        },
+        {
+          "text": "今どこにいる？",
+          "translation": "妳现在在哪里？"
+        },
+        {
+          "text": "お礼はいい",
+          "translation": "别客气"
+        },
+        {
+          "text": "助けなんて頼んでない",
+          "translation": "我没请妳帮忙"
+        },
+        {
+          "text": "いつものくせに",
+          "translation": "但妳一向需要帮忙"
+        },
+        {
+          "text": "お父様が船で待ってる",
+          "translation": "起来，父亲要我们回船上"
+        },
+        {
+          "text": "なぜ？",
+          "translation": "为什么？"
+        },
+        {
+          "text": "〝無限の石インフィニティ･ストーン〟を見つけた",
+          "translation": "他发现了一颗无限宝石"
+        },
+        {
+          "text": "どこ？",
+          "translation": "在哪里？"
+        },
+        {
+          "text": "モラグという星",
+          "translation": "一个叫莫拉格的星球"
+        },
+        {
+          "text": "計画が動き出した",
+          "translation": "父亲的计划终于启动了"
+        },
+        {
+          "text": "まだ６つのうちの１つ",
+          "translation": "才一颗宝石而已，涅布拉"
+        },
+        {
+          "text": "でも始まる",
+          "translation": "总是个开始"
+        },
+        {
+          "text": "全部 そろったら…",
+          "translation": "如果他全部拿到手…"
+        },
+        {
+          "text": "ロナンに同行しパワー･ストーンを",
+          "translation": "罗南发现力量宝石位置，我派妳们去他船上"
+        },
+        {
+          "text": "嫌がります",
+          "translation": "他会不高兴"
+        },
+        {
+          "text": "断れば殺すだけだ",
+          "translation": "那他就别想活了"
+        },
+        {
+          "text": "執着のあまり——",
+          "translation": "罗南的执迷"
+        },
+        {
+          "text": "目が曇っている",
+          "translation": "影响了他的判断力"
+        },
+        {
+          "text": "ご期待に応えます",
+          "translation": "我们不会让你失望，父亲"
+        },
+        {
+          "text": "当然だ",
+          "translation": "妳们不会"
+        },
+        {
+          "text": "決して…",
+          "translation": "我发誓…"
+        },
+        {
+          "text": "後悔させません",
+          "translation": "我会让你感到骄傲"
+        },
+        {
+          "text": "クイルが現れたら後をつけて——",
+          "translation": "我们等奎尔出现"
+        },
+        {
+          "text": "パワー･ストーンを",
+          "translation": "他会带我们去找力量宝石，对吧？"
+        },
+        {
+          "text": "気をつけよう",
+          "translation": "我们找掩护"
+        },
+        {
+          "text": "2014年は他にも狙う奴らが",
+          "translation": "2014年不只有我们在找宝石"
+        },
+        {
+          "text": "今のは誰？",
+          "translation": "那是谁？"
+        },
+        {
+          "text": "分からない 頭が割れそう",
+          "translation": "我不知道 我头痛欲裂，不知道"
+        },
+        {
+          "text": "戦いで神経系に損傷が",
+          "translation": "她的突触硬碟大概在打斗时受损"
+        },
+        {
+          "text": "私の船へ",
+          "translation": "带她到我船上"
+        },
+        {
+          "text": "間に合わなくなるぞ",
+          "translation": "最好快点，队长 看来他们这里要结束了"
+        },
+        {
+          "text": "了解 今向かう",
+          "translation": "了解，我正接近电梯"
+        },
+        {
+          "text": "打つ手はないな",
+          "translation": "如果对你来说没差…"
+        },
+        {
+          "text": "酒が飲みたい",
+          "translation": "我现在就喝那杯酒"
+        },
+        {
+          "text": "よし 立たせろ",
+          "translation": "好，让他站起来"
+        },
+        {
+          "text": "恨みを晴らすのはあとだ",
+          "translation": "其他的晚一点再说"
+        },
+        {
+          "text": "掃除も頼む",
+          "translation": "尽量清理一下"
+        },
+        {
+          "text": "忘れてたよ 君のスーツ…",
+          "translation": "罗杰斯先生，我差点忘了这套服装…"
+        },
+        {
+          "text": "ケツがよくない",
+          "translation": "完全没让你屁股变翘"
+        },
+        {
+          "text": "見なくていい",
+          "translation": "没人叫你看，东尼"
+        },
+        {
+          "text": "ダサいカッコいいよ",
+          "translation": "太可笑了 -你很帅，队长"
+        },
+        {
+          "text": "〝アメリカのケツ〟って感じ",
+          "translation": "我认为那就是美国翘臀"
+        },
+        {
+          "text": "魔法の杖は？",
+          "translation": "谁拿魔杖？"
+        },
+        {
+          "text": "ストライク･チームが",
+          "translation": "神盾局团队来保护它了"
+        },
+        {
+          "text": "我々が預かろう",
+          "translation": "我们能帮妳保管"
+        },
+        {
+          "text": "どうぞ",
+          "translation": "请便"
+        },
+        {
+          "text": "気をつけて",
+          "translation": "小心那玩意"
+        },
+        {
+          "text": "心を操られるぞ",
+          "translation": "除非你想让心智被抹除 那可不好玩"
+        },
+        {
+          "text": "気をつける",
+          "translation": "我们保证会小心"
+        },
+        {
+          "text": "こいつら誰？",
+          "translation": "这些人是谁？"
+        },
+        {
+          "text": "シールドだ",
+          "translation": "他们是神盾局的"
+        },
+        {
+          "text": "実はヒドラ当時は知らなかった",
+          "translation": "其实是九头蛇，但当时我们不知道"
+        },
+        {
+          "text": "ウソだろ どう見ても——",
+          "translation": "真假？你们不知道？"
+        },
+        {
+          "text": "悪党ヅラだ",
+          "translation": "他们一副坏蛋脸"
+        },
+        {
+          "text": "声は大きいな",
+          "translation": "你个子小，嗓门却很大"
+        },
+        {
+          "text": "僕が指揮を執る",
+          "translation": "我下去协调搜救行动"
+        },
+        {
+          "text": "僕が指揮を執る",
+          "translation": "我下去协调搜救行动"
+        },
+        {
+          "text": "ヘドが出ないか？",
+          "translation": "说真的，你怎么没吐出来？"
+        },
+        {
+          "text": "黙れ",
+          "translation": "闭嘴"
+        },
+        {
+          "text": "準備しろ",
+          "translation": "该你上场了，小兄弟"
+        },
+        {
+          "text": "あれが石だ",
+          "translation": "我们的宝石在那里"
+        },
+        {
+          "text": "了解",
+          "translation": "好"
+        },
+        {
+          "text": "弾き飛ばして",
+          "translation": "弹我出去"
+        },
+        {
+          "text": "詰めろ",
+          "translation": "让开"
+        },
+        {
+          "text": "おい 待て！",
+          "translation": "兄弟"
+        },
+        {
+          "text": "定員オーバーだ",
+          "translation": "你觉得呢？已达人数上限"
+        },
+        {
+          "text": "階段使え乗るな",
+          "translation": "走楼梯 对啊，停…"
+        },
+        {
+          "text": "〝階段使え〟 階段嫌い",
+          "translation": "走楼梯，我讨厌楼梯"
+        },
+        {
+          "text": "杖はエレベーターの中",
+          "translation": "队长，我看到权杖在电梯里"
+        },
+        {
+          "text": "80階を通過中",
+          "translation": "刚经过80楼"
+        },
+        {
+          "text": "やるぞ",
+          "translation": "马上去"
+        },
+        {
+          "text": "ロビーへ下で会おう",
+          "translation": "前往大厅 -到那里见"
+        },
+        {
+          "text": "ドクター･リストの所へ運びます",
+          "translation": "证据安全无虞 我们正要去找李斯特博士"
+        },
+        {
+          "text": "問題ありません 理事",
+          "translation": "完全没耽误，局长"
+        },
+        {
+          "text": "キャプテン",
+          "translation": "队长"
+        },
+        {
+          "text": "救出活動では？",
+          "translation": "我以为你在协调搜救行动"
+        },
+        {
+          "text": "予定変更だ",
+          "translation": "计划有变"
+        },
+        {
+          "text": "キャップ",
+          "translation": "队长"
+        },
+        {
+          "text": "ラムロウ",
+          "translation": "朗姆洛"
+        },
+        {
+          "text": "理事から連絡が",
+          "translation": "我刚接到局长的电话"
+        },
+        {
+          "text": "杖は僕が管理する",
+          "translation": "由我主导保护权杖的行动"
+        },
+        {
+          "text": "どういうことです？",
+          "translation": "长官？我不懂"
+        },
+        {
+          "text": "盗難の危険が",
+          "translation": "据说有人想窃取它"
+        },
+        {
+          "text": "悪いな キャップ",
+          "translation": "抱歉，队长"
+        },
+        {
+          "text": "杖は渡せない",
+          "translation": "权杖不能交给你"
+        },
+        {
+          "text": "長官に確認します",
+          "translation": "我必须联络局长"
+        },
+        {
+          "text": "必要ない 信じろ",
+          "translation": "没关系，相信我"
+        },
+        {
+          "text": "ヒドラ万歳",
+          "translation": "九头蛇万岁"
+        },
+        {
+          "text": "何段あるんだ！",
+          "translation": "好多阶楼梯！"
+        },
+        {
+          "text": "親指姫へ 獲物を発見",
+          "translation": "拇指姑娘，收到了吗？我看到目标了"
+        },
+        {
+          "text": "行け",
+          "translation": "该行动了"
+        },
+        {
+          "text": "爆弾投下",
+          "translation": "马上去"
+        },
+        {
+          "text": "ボディ･スプレー？",
+          "translation": "那是体香剂吗？"
+        },
+        {
+          "text": "男のたしなみだろ",
+          "translation": "我桌子有一罐以备不时之需，放轻松"
+        },
+        {
+          "text": "仕事しろ",
+          "translation": "可以专心点吗？"
+        },
+        {
+          "text": "あんたの中へ…",
+          "translation": "我要进入你体内…"
+        },
+        {
+          "text": "入るぞ",
+          "translation": "现在"
+        },
+        {
+          "text": "どこへ行く？",
+          "translation": "请问你们要去哪里？"
+        },
+        {
+          "text": "ランチしてアスガルドへ",
+          "translation": "先吃午饭再去阿斯加德，你是？"
+        },
+        {
+          "text": "ピアースだ",
+          "translation": "亚历山大皮尔斯"
+        },
+        {
+          "text": "フューリーよりお偉い",
+          "translation": "他是尼克福瑞背后那批人的上级"
+        },
+        {
+          "text": "理事だよ",
+          "translation": "我朋友叫我局长先生"
+        },
+        {
+          "text": "囚人を渡してもらおう",
+          "translation": "我得要求你把那位囚犯交给我"
+        },
+        {
+          "text": "オーディンが裁く",
+          "translation": "洛基会向奥丁本人报到"
+        },
+        {
+          "text": "まず こちらで裁く",
+          "translation": "他向我们报到，其他人可交给奥丁"
+        },
+        {
+          "text": "ケースも預かる",
+          "translation": "我也需要那个手提箱"
+        },
+        {
+          "text": "シールドの所有だ",
+          "translation": "70多年来它都是神盾局财产"
+        },
+        {
+          "text": "渡すんだ",
+          "translation": "手提箱交出来，斯塔克"
+        },
+        {
+          "text": "急げ スチュアート･リトル",
+          "translation": "动作快，一家之鼠，情况变棘手，快"
+        },
+        {
+          "text": "待ってください",
+          "translation": "我不想争论谁层级较高…"
+        },
+        {
+          "text": "死なない？",
+          "translation": "你保证你不会死？"
+        },
+        {
+          "text": "軽い不整脈が起きるだけだ",
+          "translation": "我只会轻微心律不整"
+        },
+        {
+          "text": "軽くなさそう",
+          "translation": "听起来并不轻微"
+        },
+        {
+          "text": "ケースを",
+          "translation": "我需要那个箱子"
+        },
+        {
+          "text": "管轄外でしょう",
+          "translation": "我知道你很大咖，但是管辖权…"
+        },
+        {
+          "text": "渡したまえ管轄が渡せ",
+          "translation": "那就把箱子给我 管辖权… -交出来"
+        },
+        {
+          "text": "やれ！",
+          "translation": "快点！朗恩"
+        },
+        {
+          "text": "離せ！時間がない ピンを！",
+          "translation": "放开我 -没时间了，拉我的开关"
+        },
+        {
+          "text": "行くよ！",
+          "translation": "来啰"
+        },
+        {
+          "text": "離れて！医療班を",
+          "translation": "他在抽搐，让他透透气 医护员 -医护员"
+        },
+        {
+          "text": "急病人だ",
+          "translation": "过来帮忙"
+        },
+        {
+          "text": "話せるか",
+          "translation": "说话啊"
+        },
+        {
+          "text": "胸のマシンか？",
+          "translation": "斯塔克，是你胸部的机器吗？"
+        },
+        {
+          "text": "裏通りでピザ食おう",
+          "translation": "很好，小巷见，我去吃片披萨"
+        },
+        {
+          "text": "階段 もうヤダ！",
+          "translation": "不要走楼梯！"
+        },
+        {
+          "text": "しっかりしろいちか ばちかだ",
+          "translation": "斯塔克，撑下去 我要试一个办法，不知道有没有用"
+        },
+        {
+          "text": "やった！",
+          "translation": "太好了！"
+        },
+        {
+          "text": "効いた",
+          "translation": "一拍见效"
+        },
+        {
+          "text": "強烈だな",
+          "translation": "好夸张"
+        },
+        {
+          "text": "効いてよかった",
+          "translation": "我也不知道有没有用"
+        },
+        {
+          "text": "ケースは？ないぞロキは？",
+          "translation": "手提箱 -手提箱… 手提箱在哪？洛基呢？"
+        },
+        {
+          "text": "ロキ！",
+          "translation": "洛基！"
+        },
+        {
+          "text": "マズいよね？",
+          "translation": "那不该发生吧？"
+        },
+        {
+          "text": "失敗した",
+          "translation": "我们搞砸了"
+        },
+        {
+          "text": "ロキ？",
+          "translation": "洛基？"
+        },
+        {
+          "text": "トニー 何が？",
+          "translation": "东尼，怎么回事？"
+        },
+        {
+          "text": "キューブは？",
+          "translation": "跟我说你找到了那方块"
+        },
+        {
+          "text": "ウソだろ",
+          "translation": "开什么玩笑"
+        },
+        {
+          "text": "ロキを発見 14階だ",
+          "translation": "我看到洛基，14楼"
+        },
+        {
+          "text": "ロキじゃない",
+          "translation": "我不是洛基"
+        },
+        {
+          "text": "君を傷つけたくない",
+          "translation": "我不想伤害你"
+        },
+        {
+          "text": "まだやれる",
+          "translation": "我可以陪你慢慢玩"
+        },
+        {
+          "text": "だろうな",
+          "translation": "我知道"
+        },
+        {
+          "text": "知ってるよ",
+          "translation": "我知道"
+        },
+        {
+          "text": "どこで？",
+          "translation": "你怎么有这个？"
+        },
+        {
+          "text": "バッキーは生きている",
+          "translation": "巴奇还活着"
+        },
+        {
+          "text": "何だと？",
+          "translation": "什么？"
+        },
+        {
+          "text": "アメリカのケツか",
+          "translation": "明明就是美国翘臀"
+        },
+        {
+          "text": "頼みます",
+          "translation": "求求妳"
+        },
+        {
+          "text": "力にはなれません",
+          "translation": "抱歉我帮不上忙，布鲁斯"
+        },
+        {
+          "text": "タイム･ストーンを渡せばこの世界が滅ぶ",
+          "translation": "放弃时间宝石来帮助你的现实，会危及我自己"
+        },
+        {
+          "text": "お言葉ですが——",
+          "translation": "我有话直说"
+        },
+        {
+          "text": "科学的に そうはなりません",
+          "translation": "我觉得科学无法支持这一点"
+        },
+        {
+          "text": "〝無限の石インフィニティ･ストーン〟が生む現実は１つの時間の流れ",
+          "translation": "无限宝石创造了你体验到的时间流"
+        },
+        {
+          "text": "１つ取り除けば…",
+          "translation": "移除一颗宝石"
+        },
+        {
+          "text": "別の流れができる",
+          "translation": "时间流便会分裂"
+        },
+        {
+          "text": "あなたの世界は救えても——",
+          "translation": "它或许有利于你的现实"
+        },
+        {
+          "text": "私の新しい世界は別",
+          "translation": "却不利我的新现实"
+        },
+        {
+          "text": "そこでは我々は——",
+          "translation": "在这新的分支现实"
+        },
+        {
+          "text": "闇の力と戦う武器を持たない",
+          "translation": "少了对抗黑暗力量的主要武器"
+        },
+        {
+          "text": "私たちは制圧され——",
+          "translation": "我们的世界将惨遭蹂躏"
+        },
+        {
+          "text": "数百万人が苦しむ",
+          "translation": "千百万人将受苦受难"
+        },
+        {
+          "text": "博士",
+          "translation": "告诉我，博士"
+        },
+        {
+          "text": "あなたの科学で防げますか？",
+          "translation": "你的科学能预防这一切吗？"
+        },
+        {
+          "text": "いえ でも帳消しにできます",
+          "translation": "不能 但我们能抹除它"
+        },
+        {
+          "text": "石を使い終えたら——",
+          "translation": "一旦取回宝石"
+        },
+        {
+          "text": "それぞれ元あった時間に戻します",
+          "translation": "我们能将它们送回自己的时间轴 回到它们被夺走的时刻"
+        },
+        {
+          "text": "つまり 時間軸で言えば…",
+          "translation": "所以，在时间上"
+        },
+        {
+          "text": "元の世界では——",
+          "translation": "在那个现实里"
+        },
+        {
+          "text": "石は存在している",
+          "translation": "它从未离开"
+        },
+        {
+          "text": "最大の問題を忘れていますよ",
+          "translation": "但你遗漏了最重要的部分"
+        },
+        {
+          "text": "死ねば石は戻せない",
+          "translation": "想要送回宝石，你们必须存活"
+        },
+        {
+          "text": "生き残ると約束します",
+          "translation": "我们会的，我会，我保证"
+        },
+        {
+          "text": "口約束だけでは",
+          "translation": "我不能靠保证让这个现实冒险"
+        },
+        {
+          "text": "〝至高の魔術師〟として石を守る義務があります",
+          "translation": "保护时间宝石是至尊魔法师的责任"
+        },
+        {
+          "text": "ストレンジは手放した",
+          "translation": "那史传奇为何把它交出去？"
+        },
+        {
+          "text": "今何と？",
+          "translation": "你说什么？"
+        },
+        {
+          "text": "サノスに渡したんです",
+          "translation": "史传奇，他把它交给灭霸"
+        },
+        {
+          "text": "自ら？そうです",
+          "translation": "自愿的？ -对"
+        },
+        {
+          "text": "なぜ？彼の判断ミスかも",
+          "translation": "为什么？ -我不知道 或许他犯了错"
+        },
+        {
+          "text": "あるいは私の…",
+          "translation": "也许是我犯了错"
+        },
+        {
+          "text": "ストレンジは秀でた魔術師",
+          "translation": "史传奇应该是我们当中最优秀的"
+        },
+        {
+          "text": "では 彼なりの勝算が",
+          "translation": "那他那么做必定有原因"
+        },
+        {
+          "text": "かもしれません",
+          "translation": "恐怕没错"
+        },
+        {
+          "text": "感謝します",
+          "translation": "谢谢"
+        },
+        {
+          "text": "頼みましたよ",
+          "translation": "我就指望你了，布鲁斯"
+        },
+        {
+          "text": "皆の願いです",
+          "translation": "我们都是"
+        },
+        {
+          "text": "原因を調べろ",
+          "translation": "进行诊断"
+        },
+        {
+          "text": "記憶ファイルを再生",
+          "translation": "呈现她的记忆档案"
+        },
+        {
+          "text": "ファイルに問題があります",
+          "translation": "老大，档案显得非常乱"
+        },
+        {
+          "text": "別人の記憶が",
+          "translation": "是记忆，却不是她的"
+        },
+        {
+          "text": "別の意識が共有しています",
+          "translation": "有另一个意识… 在共用她的网络"
+        },
+        {
+          "text": "もう１人のネビュラが",
+          "translation": "另一个涅布拉"
+        },
+        {
+          "text": "あり得ない",
+          "translation": "不可能"
+        },
+        {
+          "text": "タイムスタンプによると——",
+          "translation": "这个分身有一个时间戳记"
+        },
+        {
+          "text": "９年後の未来です",
+          "translation": "来自九年后"
+        },
+        {
+          "text": "そのネビュラはどこに？",
+          "translation": "另一个涅布拉在哪里？"
+        },
+        {
+          "text": "この太陽系のモラグに",
+          "translation": "在我们太阳系，莫拉格星"
+        },
+        {
+          "text": "接続できるか？",
+          "translation": "你能进入她的记忆吗？"
+        },
+        {
+          "text": "はい リンクしています",
+          "translation": "可以，两者相连"
+        },
+        {
+          "text": "記憶ファイルを検索し——",
+          "translation": "搜寻分身的记忆…"
+        },
+        {
+          "text": "石を捜し出せ",
+          "translation": "找出无限宝石"
+        },
+        {
+          "text": "６つの石は歴史上に点在してる",
+          "translation": "这些宝石在历史上许多地方出现过"
+        },
+        {
+          "text": "我々の歴史にどこへ行けば 一番有効か？的を絞るわけか",
+          "translation": "我们的历史 容易前往的时间点… 并不多 所以我们必须挑选目标"
+        },
+        {
+          "text": "静止しろ",
+          "translation": "没错 -暂停影像"
+        },
+        {
+          "text": "地球人テラン",
+          "translation": "地球人"
+        },
+        {
+          "text": "アベンジャーズ",
+          "translation": "复仇者联盟"
+        },
+        {
+          "text": "不届き者どもだ",
+          "translation": "任性的下流胚子"
+        },
+        {
+          "text": "この影は？",
+          "translation": "那反射影像是什么？"
+        },
+        {
+          "text": "拡大しろ マウ",
+          "translation": "强化它，乌木喉"
+        },
+        {
+          "text": "どういうこと？",
+          "translation": "我不懂"
+        },
+        {
+          "text": "ネビュラが２人",
+          "translation": "两个涅布拉"
+        },
+        {
+          "text": "いや 同じネビュラだ",
+          "translation": "不，同一个涅布拉"
+        },
+        {
+          "text": "違う時代のな",
+          "translation": "来自两个不同时间"
+        },
+        {
+          "text": "モラグへ向かえ",
+          "translation": "航向莫拉格星"
+        },
+        {
+          "text": "残りの記憶も調べろ",
+          "translation": "扫描分身的记忆"
+        },
+        {
+          "text": "何もかも見せろ",
+          "translation": "我想看个一清二楚"
+        },
+        {
+          "text": "先に行ってなさい私もあとから",
+          "translation": "回头见，妳们走吧"
+        },
+        {
+          "text": "何してるの？",
+          "translation": "你在做什么？"
+        },
+        {
+          "text": "ロキみたいなマネして",
+          "translation": "不要学你弟偷溜"
+        },
+        {
+          "text": "いえ 散歩しようとなんて格好",
+          "translation": "我没有偷溜，我想去散步 你穿这是什么？"
+        },
+        {
+          "text": "お気に入りです",
+          "translation": "我常穿这个，我最喜欢的"
+        },
+        {
+          "text": "目をどうしたの？",
+          "translation": "你眼睛怎么了？"
+        },
+        {
+          "text": "目ですか",
+          "translation": "我的眼睛"
+        },
+        {
+          "text": "ハロキンの戦いで——",
+          "translation": "记得哈洛金战役"
+        },
+        {
+          "text": "大刀で受けた傷ですよ",
+          "translation": "我的脸被大刀砍伤吗？"
+        },
+        {
+          "text": "私の知るソーではない",
+          "translation": "你根本不是我认识的索尔吧？"
+        },
+        {
+          "text": "ソーですよ",
+          "translation": "我是"
+        },
+        {
+          "text": "未来は優しくなかった？",
+          "translation": "你在未来过得不好，对吧？"
+        },
+        {
+          "text": "未来なんて ひと言も",
+          "translation": "我没说我来自未来"
+        },
+        {
+          "text": "私は魔女に育てられた",
+          "translation": "我是女巫养大的，孩子"
+        },
+        {
+          "text": "見えないものも見える",
+          "translation": "你知道我不只用眼睛看"
+        },
+        {
+          "text": "ええ 未来から来ました",
+          "translation": "对，我就是来自未来"
+        },
+        {
+          "text": "分かってますよ",
+          "translation": "你是，亲爱的"
+        },
+        {
+          "text": "母上と話したくて",
+          "translation": "我真的很需要跟妳谈"
+        },
+        {
+          "text": "話しましょう",
+          "translation": "我们可以谈谈"
+        },
+        {
+          "text": "奴の首がそこに…",
+          "translation": "他的头在那里"
+        },
+        {
+          "text": "体はあっちにあって…",
+          "translation": "身体在那边"
+        },
+        {
+          "text": "今さら殺しても遅いのに",
+          "translation": "有什么意义呢？我太迟了"
+        },
+        {
+          "text": "私はバカみたいに…",
+          "translation": "我只是杵在那里"
+        },
+        {
+          "text": "斧を握ったまま",
+          "translation": "一个拿着斧头的白痴"
+        },
+        {
+          "text": "バカではない",
+          "translation": "你不是白痴"
+        },
+        {
+          "text": "助言を求めに来た",
+          "translation": "你不是来了吗？"
+        },
+        {
+          "text": "アスガルドいちの賢者に",
+          "translation": "向阿斯加德最睿智的人征询意见"
+        },
+        {
+          "text": "そうです",
+          "translation": "对"
+        },
+        {
+          "text": "バカではない",
+          "translation": "白痴，不是"
+        },
+        {
+          "text": "出来損ない？",
+          "translation": "失败者？"
+        },
+        {
+          "text": "そうね",
+          "translation": "当然"
+        },
+        {
+          "text": "手厳しい自分を分かってる？",
+          "translation": "有点伤人 这让你成了什么呢？"
+        },
+        {
+          "text": "他の者と変わらない",
+          "translation": "跟其他人没两样"
+        },
+        {
+          "text": "上に立たねばとばかり",
+          "translation": "我不该跟其他人没两样吧？"
+        },
+        {
+          "text": "誰もが理想との狭間に苦しむ",
+          "translation": "每个人都无法成为理想中的自己，索尔"
+        },
+        {
+          "text": "良き人 ヒーローとは——",
+          "translation": "衡量一个人，一个英雄"
+        },
+        {
+          "text": "ありのままの自分を受け入れること",
+          "translation": "要看他们是否成功做自己"
+        },
+        {
+          "text": "会いたかった",
+          "translation": "我真的好想妳，妈"
+        },
+        {
+          "text": "ソー 取ったぞ！",
+          "translation": "索尔！我拿到了"
+        },
+        {
+          "text": "ウサギめ！",
+          "translation": "抓住那只兔子"
+        },
+        {
+          "text": "伝えたいことが",
+          "translation": "妈，我得告诉妳一件事"
+        },
+        {
+          "text": "言わなくていいわ",
+          "translation": "儿子，你不必说"
+        },
+        {
+          "text": "自分の未来を心配なさい",
+          "translation": "你是来修补你的未来，不是我的"
+        },
+        {
+          "text": "母上の未来が",
+          "translation": "这关乎妳的未来"
+        },
+        {
+          "text": "いいの",
+          "translation": "与我无关"
+        },
+        {
+          "text": "どうも",
+          "translation": "妳好"
+        },
+        {
+          "text": "ソーのお袋さん？",
+          "translation": "妳一定是索尔的妈"
+        },
+        {
+          "text": "手に入れたぞ",
+          "translation": "我拿到了，我们快走"
+        },
+        {
+          "text": "行かなければ思わぬ贈り物よ",
+          "translation": "真希望能留久一点 不，这是上天的恩赐"
+        },
+        {
+          "text": "あなたが望む自分になりなさい",
+          "translation": "去承担你该当的角色吧"
+        },
+        {
+          "text": "愛してます",
+          "translation": "我爱妳，妈"
+        },
+        {
+          "text": "私もよ",
+          "translation": "我爱你"
+        },
+        {
+          "text": "野菜も食べなさいね",
+          "translation": "多吃沙拉"
+        },
+        {
+          "text": "ほら 行くぞ",
+          "translation": "我们该走了"
+        },
+        {
+          "text": "待て！",
+          "translation": "二… -不，等等！"
+        },
+        {
+          "text": "何やってる？",
+          "translation": "现在是怎样？"
+        },
+        {
+          "text": "待ってやって",
+          "translation": "有时需要一下子"
+        },
+        {
+          "text": "俺は まだやれる",
+          "translation": "我还有资格"
+        },
+        {
+          "text": "めんどくせえ",
+          "translation": "天啊"
+        },
+        {
+          "text": "では 母上",
+          "translation": "再见，妈 -再见"
+        },
+        {
+          "text": "アホ？",
+          "translation": "所以他是白痴？"
+        },
+        {
+          "text": "ええ",
+          "translation": "嗯"
+        },
+        {
+          "text": "何だ？",
+          "translation": "那是什么？"
+        },
+        {
+          "text": "泥棒の道具",
+          "translation": "小偷的家伙"
+        },
+        {
+          "text": "槍の刺さった骸骨が定番だろ",
+          "translation": "这时墙面会有尖刺伸出来 尾端还有骷髅"
+        },
+        {
+          "text": "何言ってる？〝パワー･ストーン〟の宮殿は罠だらけ",
+          "translation": "你在说什么？ 闯入力量宝石神殿时 一定会有不少陷阱"
+        },
+        {
+          "text": "行きたきゃどうぞ",
+          "translation": "天啊 -好吧，妳走吧"
+        },
+        {
+          "text": "昔は機械じゃなかった",
+          "translation": "我并非一直这副模样"
+        },
+        {
+          "text": "俺もだ",
+          "translation": "我也不是"
+        },
+        {
+          "text": "でも 受け入れるしか",
+          "translation": "我们只能物尽其用，对吧？"
+        },
+        {
+          "text": "シンクロするぞ",
+          "translation": "一起"
+        },
+        {
+          "text": "無数の命を奪った！",
+          "translation": "你谋杀了数十亿人"
+        },
+        {
+          "text": "感謝するがいい",
+          "translation": "你应该心存感激"
+        },
+        {
+          "text": "石はどこ？",
+          "translation": "宝石在哪里？"
+        },
+        {
+          "text": "消えた",
+          "translation": "灰飞烟灭"
+        },
+        {
+          "text": "原子に戻った２日前に使った",
+          "translation": "缩小成原子 两天前你才用过它们"
+        },
+        {
+          "text": "石を破壊するためにな",
+          "translation": "我用宝石来摧毁宝石"
+        },
+        {
+          "text": "私も死にかけた",
+          "translation": "差点害我没命"
+        },
+        {
+          "text": "だが やり遂げた",
+          "translation": "但任务结束了"
+        },
+        {
+          "text": "言うまでもない",
+          "translation": "总是会结束的"
+        },
+        {
+          "text": "私は絶対なのだ",
+          "translation": "我是无可匹敌的"
+        },
+        {
+          "text": "彼らに何を？",
+          "translation": "你对他们做了什么？"
+        },
+        {
+          "text": "何もしてない",
+          "translation": "没有"
+        },
+        {
+          "text": "まだな",
+          "translation": "还没"
+        },
+        {
+          "text": "今の私を止めたいのではない",
+          "translation": "他们不是想阻止我即将做的事"
+        },
+        {
+          "text": "私が未来でしたことを消したいのだ",
+          "translation": "他们想逆转我在他们那时候已经做的事"
+        },
+        {
+          "text": "６つのストーン",
+          "translation": "宝石"
+        },
+        {
+          "text": "私は全て見つけた",
+          "translation": "我全都找到了"
+        },
+        {
+          "text": "成し遂げた",
+          "translation": "我赢了"
+        },
+        {
+          "text": "宇宙の不均衡を正したのだ",
+          "translation": "让宇宙达到平衡"
+        },
+        {
+          "text": "これはあなた様の未来",
+          "translation": "这是您的未来"
+        },
+        {
+          "text": "私の運命だ",
+          "translation": "这是我的天命"
+        },
+        {
+          "text": "父はウソだけは——",
+          "translation": "我父亲有很多面向"
+        },
+        {
+          "text": "つかない",
+          "translation": "却不会说谎"
+        },
+        {
+          "text": "ありがとう 娘よ",
+          "translation": "谢谢妳，女儿"
+        },
+        {
+          "text": "つらい思いをさせたな",
+          "translation": "或许我对妳太严厉了"
+        },
+        {
+          "text": "運命は全うされた",
+          "translation": "天命就此实现"
+        },
+        {
+          "text": "あなた様の娘は…",
+          "translation": "老大 您女儿…"
+        },
+        {
+          "text": "やめて！",
+          "translation": "不！"
+        },
+        {
+          "text": "裏切り者です",
+          "translation": "是叛徒"
+        },
+        {
+          "text": "あれは私じゃない私は裏切りません",
+          "translation": "那不是我，我不可能… 我绝对不会背叛你"
+        },
+        {
+          "text": "絶対に",
+          "translation": "绝对不会"
+        },
+        {
+          "text": "分かっている",
+          "translation": "我知道"
+        },
+        {
+          "text": "証明するチャンスをやろう",
+          "translation": "妳会有机会证明的"
+        },
+        {
+          "text": "マズい",
+          "translation": "糟糕"
+        },
+        {
+          "text": "知られた",
+          "translation": "他知道了"
+        },
+        {
+          "text": "バートン 応答して",
+          "translation": "巴顿…请回答"
+        },
+        {
+          "text": "ロマノフ",
+          "translation": "罗曼诺夫"
+        },
+        {
+          "text": "問題が起きた",
+          "translation": "请回答，我们碰上麻烦了"
+        },
+        {
+          "text": "応答して",
+          "translation": "请回答，我们碰上…"
+        },
+        {
+          "text": "知られた",
+          "translation": "灭霸知道了"
+        },
+        {
+          "text": "サノスに…",
+          "translation": "灭霸…"
+        },
+        {
+          "text": "キャップ",
+          "translation": "队长"
+        },
+        {
+          "text": "悪いが問題が起きた",
+          "translation": "抱歉，我们碰上问题了"
+        },
+        {
+          "text": "ほんと",
+          "translation": "真的"
+        },
+        {
+          "text": "どうする？",
+          "translation": "现在怎么办？"
+        },
+        {
+          "text": "ハルクにぶつかるとは",
+          "translation": "饶了我吧，史帝夫 我的头刚挨了浩克一拳"
+        },
+        {
+          "text": "１度だけだろ",
+          "translation": "你说我们只有一次机会"
+        },
+        {
+          "text": "でも失敗した",
+          "translation": "这就是我们的机会"
+        },
+        {
+          "text": "石は６つ要る ６つ何度も言うな",
+          "translation": "我们试过了，不拿到六颗就没用 不拿到六颗就没用 -你在鬼打墙 你在鬼打墙"
+        },
+        {
+          "text": "あんたが あんたが",
+          "translation": "你才在鬼打墙…"
+        },
+        {
+          "text": "計画に反対してたもんな",
+          "translation": "拜托 -你根本不要时间拦劫 你不赞成时间拦劫"
+        },
+        {
+          "text": "台無しだ",
+          "translation": "我错了 -你毁了时间拦劫"
+        },
+        {
+          "text": "私のせいか？他に方法は？",
+          "translation": "我有吗？ -有 有别的办法能拿到宇宙魔方吗？"
+        },
+        {
+          "text": "ないね",
+          "translation": "没有别的办法"
+        },
+        {
+          "text": "やり直せない",
+          "translation": "不能重来"
+        },
+        {
+          "text": "粒子はあと１人１回分だけ",
+          "translation": "我们不能乱跑，只剩一管粒子 每人一管"
+        },
+        {
+          "text": "それを使ったら二度と戻れない",
+          "translation": "就这样，懂吗？只要用了… 掰掰，你们就别想回家"
+        },
+        {
+          "text": "何もしなければ——",
+          "translation": "如果我们不尝试"
+        },
+        {
+          "text": "誰も戻れない",
+          "translation": "谁都别想回家"
+        },
+        {
+          "text": "待てスペース･ストーンと粒子の両方が手に入る",
+          "translation": "我想到了 有办法能拿回宇宙魔方，取得新的粒子"
+        },
+        {
+          "text": "ニュージャージー州の軍事施設だ",
+          "translation": "回忆一下往事 军事设施，纽泽西州"
+        },
+        {
+          "text": "２人ともいた？",
+          "translation": "他们俩都在那边的时候？"
+        },
+        {
+          "text": "ある時期 同時に",
+          "translation": "他们曾经在那里，我有点模糊"
+        },
+        {
+          "text": "ある時期？",
+          "translation": "多模糊？ -你们说什么？"
+        },
+        {
+          "text": "何の話？",
+          "translation": "我们要去哪？"
+        },
+        {
+          "text": "確かにいた間違いない",
+          "translation": "我确定他们在那里 谁啊？这干嘛？ -我知道我怎么知道的"
+        },
+        {
+          "text": "何だよ？",
+          "translation": "到底是怎样？"
+        },
+        {
+          "text": "出たとこ勝負か",
+          "translation": "看来我们要随机应变"
+        },
+        {
+          "text": "出たとこ？",
+          "translation": "太好了 -随机应变什么？"
+        },
+        {
+          "text": "これを本部に",
+          "translation": "史考特，把这拿回总部"
+        },
+        {
+          "text": "行くぞ",
+          "translation": "整装"
+        },
+        {
+          "text": "ニュージャージー？",
+          "translation": "纽泽西有什么？ -04"
+        },
+        {
+          "text": "０-４",
+          "translation": "04"
+        },
+        {
+          "text": "０-７",
+          "translation": "07 -07"
+        },
+        {
+          "text": "１-９-７-０",
+          "translation": "请问一下 -1970"
+        },
+        {
+          "text": "確かか？",
+          "translation": "你确定吗？"
+        },
+        {
+          "text": "キャップ",
+          "translation": "队长？"
+        },
+        {
+          "text": "スティーブごめん",
+          "translation": "史帝夫？抱歉"
+        },
+        {
+          "text": "アメリカ ロジャース",
+          "translation": "美国…罗杰斯"
+        },
+        {
+          "text": "失敗したら——",
+          "translation": "如果这么做"
+        },
+        {
+          "text": "二度と戻れないんだぞ",
+          "translation": "却没用，你们就回不来了"
+        },
+        {
+          "text": "励まし ア•リ•がとう",
+          "translation": "谢谢你的鼓励，小蚁子"
+        },
+        {
+          "text": "私を信じるか？",
+          "translation": "你相信我吗？"
+        },
+        {
+          "text": "信じよう",
+          "translation": "相信"
+        },
+        {
+          "text": "いいんだな",
+          "translation": "你决定"
+        },
+        {
+          "text": "行こう",
+          "translation": "出发吧"
+        },
+        {
+          "text": "ニュージャージー州 1970年",
+          "translation": "（纽泽西，1970年）"
+        },
+        {
+          "text": "〝つべこべ言うな〟",
+          "translation": "（说够了）"
+        },
+        {
+          "text": "おい！ 戦争より愛し合おうぜ",
+          "translation": "老兄！做爱不打仗"
+        },
+        {
+          "text": "〝リーハイ基地〟",
+          "translation": "（美国陆军勒海营基地）"
+        },
+        {
+          "text": "〝キャプテン･アメリカ誕生の地〟",
+          "translation": "（第78步兵师，美国队长诞生地）"
+        },
+        {
+          "text": "誕生の地じゃないだろ？",
+          "translation": "显然你不是在这里出生吧？"
+        },
+        {
+          "text": "発案の地だ",
+          "translation": "我的概念是"
+        },
+        {
+          "text": "我々がシールドで——",
+          "translation": "假设你是神盾局"
+        },
+        {
+          "text": "その裏では悪の組織だったら…",
+          "translation": "运作一个类法西斯情报组织"
+        },
+        {
+          "text": "どこに隠す？",
+          "translation": "你会藏在哪里？"
+        },
+        {
+          "text": "見える所に",
+          "translation": "近在眼前"
+        },
+        {
+          "text": "任務の成功を",
+          "translation": "祝你任务顺利，队长"
+        },
+        {
+          "text": "研究のご成功を 博士",
+          "translation": "祝你计划顺利，博士"
+        },
+        {
+          "text": "ここは初めて？",
+          "translation": "新来的吗？"
+        },
+        {
+          "text": "でもない",
+          "translation": "不算"
+        },
+        {
+          "text": "あった",
+          "translation": "找到了"
+        },
+        {
+          "text": "ゲーム再開",
+          "translation": "重回战场"
+        },
+        {
+          "text": "アーニムか？",
+          "translation": "阿尼姆，你在里面吗？"
+        },
+        {
+          "text": "アーニム",
+          "translation": "阿尼姆？"
+        },
+        {
+          "text": "おい！",
+          "translation": "喂！"
+        },
+        {
+          "text": "ドアはこっちだぞ",
+          "translation": "门在这边，老兄"
+        },
+        {
+          "text": "ゾラ博士を見たか？",
+          "translation": "我在找左拉博士，有看到他吗？"
+        },
+        {
+          "text": "いえ ゾラ博士もどなたも",
+          "translation": "左拉博士…我没看到任何人"
+        },
+        {
+          "text": "失礼",
+          "translation": "不好意思"
+        },
+        {
+          "text": "君 どこかで？",
+          "translation": "我们认识吗？"
+        },
+        {
+          "text": "いいえ",
+          "translation": "不认识"
+        },
+        {
+          "text": "ＭＩＴから",
+          "translation": "我从麻省理工学院来访"
+        },
+        {
+          "text": "工科大か",
+          "translation": "麻省理工学院"
+        },
+        {
+          "text": "名前は？",
+          "translation": "大名？"
+        },
+        {
+          "text": "ハワードです",
+          "translation": "霍华"
+        },
+        {
+          "text": "覚えやすいハワード…",
+          "translation": "很好记 -霍华…"
+        },
+        {
+          "text": "ポッツです",
+          "translation": "波兹"
+        },
+        {
+          "text": "ハワード･スタークだ",
+          "translation": "我是霍华斯塔克"
+        },
+        {
+          "text": "どうも",
+          "translation": "你好"
+        },
+        {
+          "text": "指を引っ張るな",
+          "translation": "握手，别拉手指"
+        },
+        {
+          "text": "ええ",
+          "translation": "是"
+        },
+        {
+          "text": "顔色が悪いぞ ポッツ",
+          "translation": "你看来气色不太好，波兹"
+        },
+        {
+          "text": "ただの疲労です",
+          "translation": "我很好，只是上班累了"
+        },
+        {
+          "text": "風にあたるかね？",
+          "translation": "想出去透透气吗？"
+        },
+        {
+          "text": "ポッツ",
+          "translation": "喂，波兹 -是"
+        },
+        {
+          "text": "いいですね",
+          "translation": "好啊 -这边请"
+        },
+        {
+          "text": "カバンは？",
+          "translation": "需要拿公事包吗？"
+        },
+        {
+          "text": "ビート族じゃないよな？",
+          "translation": "你不是披头族吧，波兹？"
+        },
+        {
+          "text": "ピム博士？",
+          "translation": "喂？ -皮姆博士？"
+        },
+        {
+          "text": "この番号だが",
+          "translation": "你打的号码没错，是"
+        },
+        {
+          "text": "配達部のスティーブンス大尉です",
+          "translation": "我是快递公司的史帝芬斯队长 有你的包裹"
+        },
+        {
+          "text": "運んでくれ",
+          "translation": "拿上来"
+        },
+        {
+          "text": "できないんです",
+          "translation": "问题就在这，没办法"
+        },
+        {
+          "text": "配達が君の仕事だろう",
+          "translation": "我不懂，那不是你的工作吗？"
+        },
+        {
+          "text": "箱が…",
+          "translation": "因为…"
+        },
+        {
+          "text": "光っていて…",
+          "translation": "先生，这箱子在发光"
+        },
+        {
+          "text": "何人か体調不良に",
+          "translation": "我们有些快递员觉得不舒服"
+        },
+        {
+          "text": "開けてないな？",
+          "translation": "他们没打开箱子吧？"
+        },
+        {
+          "text": "開けてしまいました",
+          "translation": "有，你最好下来"
+        },
+        {
+          "text": "どいてくれ！",
+          "translation": "借过，让开"
+        },
+        {
+          "text": "〝ピム粒子 触るな〟",
+          "translation": "（皮姆粒子，请勿碰触）"
+        },
+        {
+          "text": "花束にザワークラウトデートですか？",
+          "translation": "鲜花和德国酸菜，晚上有重要约会吗？"
+        },
+        {
+          "text": "妻が妊娠中でね",
+          "translation": "我太太怀孕了"
+        },
+        {
+          "text": "なのに仕事にかまけて",
+          "translation": "我花太多时间在办公室"
+        },
+        {
+          "text": "楽しみですね",
+          "translation": "恭喜"
+        },
+        {
+          "text": "持っててくれ",
+          "translation": "谢谢，麻烦拿一下 -没问题"
+        },
+        {
+          "text": "何ヵ月？さてな…",
+          "translation": "她怀孕几个月？ -不知道"
+        },
+        {
+          "text": "横で食事しても嘔吐えずく頃だ",
+          "translation": "目前她受不了我嚼东西的声音"
+        },
+        {
+          "text": "私はまたキッチンで食事だな",
+          "translation": "我又得在厨房角落吃晚餐了"
+        },
+        {
+          "text": "うちは娘です",
+          "translation": "我有个女儿"
+        },
+        {
+          "text": "女の子はいい私のようにはならない",
+          "translation": "生女儿不错 比较不会变得跟我一个样"
+        },
+        {
+          "text": "何か問題でも？",
+          "translation": "那有什么不好？"
+        },
+        {
+          "text": "大義のために個人の幸せを諦める必要はない",
+          "translation": "我认为我通常是个自私的人"
+        },
+        {
+          "text": "初めて見た？",
+          "translation": "妳没见过这两个人？"
+        },
+        {
+          "text": "２人とも怪しかった",
+          "translation": "我直觉很准，他们俩怪怪的"
+        },
+        {
+          "text": "特徴は？１人はヒッピー髭",
+          "translation": "长什么样子？ -一个留嬉皮胡须"
+        },
+        {
+          "text": "ビー･ジーズ風？マンゴ･ジェリー風",
+          "translation": "嬉皮，像比吉斯还是蒙哥杰瑞？ 很像蒙哥杰瑞"
+        },
+        {
+          "text": "憲兵を地下６階へ",
+          "translation": "我是契斯勒，请所有宪兵到地下六楼"
+        },
+        {
+          "text": "侵入者の可能性",
+          "translation": "可能有外人闯入"
+        },
+        {
+          "text": "〝マーガレット･カーター長官〟",
+          "translation": "（玛格丽特卡特，局长）"
+        },
+        {
+          "text": "名前はもう？",
+          "translation": "你们想好名字了吗？"
+        },
+        {
+          "text": "妻は男の子なら〝エルモンゾ〟と",
+          "translation": "如果是男生，我太太喜欢艾蒙佐"
+        },
+        {
+          "text": "急いで決めなくても",
+          "translation": "再考虑一下，还有时间"
+        },
+        {
+          "text": "聞いていいか",
+          "translation": "问你一个问题"
+        },
+        {
+          "text": "子供が生まれた時緊張したか？",
+          "translation": "小孩出生时，你紧张吗？"
+        },
+        {
+          "text": "そりゃもう",
+          "translation": "快疯了"
+        },
+        {
+          "text": "父親の自覚は？",
+          "translation": "嗯 -你觉得自己够格吗？"
+        },
+        {
+          "text": "子育てに自信があったか？",
+          "translation": "你知道如何当个成功的父亲吗？"
+        },
+        {
+          "text": "何もかも手探りでした",
+          "translation": "我一路走来边做边学"
+        },
+        {
+          "text": "父のやり方を参考に",
+          "translation": "回想我爸的做法"
+        },
+        {
+          "text": "私の父はムチで解決した私の父も厳しい人でした",
+          "translation": "我老爸一律用皮带解决问题 我以为我爸对我很严格"
+        },
+        {
+          "text": "今思えば楽しい思い出も",
+          "translation": "如今回想起来，我只记得好的事情"
+        },
+        {
+          "text": "名言もあります",
+          "translation": "他说过一些至理名言"
+        },
+        {
+          "text": "どんな？",
+          "translation": "是吗？譬如说？"
+        },
+        {
+          "text": "〝金で時間は１秒も買えない〟",
+          "translation": "金钱买不到时间"
+        },
+        {
+          "text": "賢い人だ",
+          "translation": "有智慧"
+        },
+        {
+          "text": "妥協しなかった",
+          "translation": "他尽力了"
+        },
+        {
+          "text": "子供のためならどんなことでもしたい",
+          "translation": "孩子还没出生，我已愿为他付出一切"
+        },
+        {
+          "text": "会えてよかった",
+          "translation": "幸会，波兹"
+        },
+        {
+          "text": "ええ",
+          "translation": "嗯"
+        },
+        {
+          "text": "ハワード",
+          "translation": "霍华"
+        },
+        {
+          "text": "大丈夫ですよ",
+          "translation": "一切都会很顺利的"
+        },
+        {
+          "text": "感謝してます",
+          "translation": "谢谢你…"
+        },
+        {
+          "text": "この国のために尽くしてくれて",
+          "translation": "所做的一切… 为我们国家效力"
+        },
+        {
+          "text": "ジャーヴィス",
+          "translation": "老贾"
+        },
+        {
+          "text": "前に会ったかな",
+          "translation": "我们见过那个人吗？"
+        },
+        {
+          "text": "大勢 お会いです",
+          "translation": "您见过很多人，先生"
+        },
+        {
+          "text": "他人とは思えん",
+          "translation": "看来非常面熟"
+        },
+        {
+          "text": "ヒゲは変だが",
+          "translation": "奇怪的胡子"
+        },
+        {
+          "text": "弱いな",
+          "translation": "妳真弱"
+        },
+        {
+          "text": "私はあんたよ",
+          "translation": "我是妳"
+        },
+        {
+          "text": "止められる",
+          "translation": "妳可以阻止这件事"
+        },
+        {
+          "text": "止めたいはず",
+          "translation": "妳知道妳想阻止它"
+        },
+        {
+          "text": "何が起きるか見た？",
+          "translation": "妳看到未来发生的情况了吗？"
+        },
+        {
+          "text": "サノスがソウル･ストーンを",
+          "translation": "灭霸找到灵魂宝石"
+        },
+        {
+          "text": "何をすると思う？",
+          "translation": "想知道他怎么找到的吗？"
+        },
+        {
+          "text": "奴があんたに何をするか知りたい？",
+          "translation": "想知道他怎么对妳的吗？"
+        },
+        {
+          "text": "もういい",
+          "translation": "够了"
+        },
+        {
+          "text": "腹が立つ",
+          "translation": "妳令我觉得恶心"
+        },
+        {
+          "text": "でも 役に立たないってわけじゃない",
+          "translation": "但这不代表妳毫无用处"
+        },
+        {
+          "text": "どう見えますか？",
+          "translation": "我看起来如何？"
+        },
+        {
+          "text": "ヴォーミア 2014年",
+          "translation": "（佛米尔星，2014年）"
+        },
+        {
+          "text": "これが旅行なら——絶景なのにな",
+          "translation": "要是情况不同 这会让人十分惊艳"
+        },
+        {
+          "text": "アライグマはこんな山登ってない",
+          "translation": "我敢说那只浣熊不必爬山"
+        },
+        {
+          "text": "アライグマじゃない",
+          "translation": "严格说来他不是浣熊"
+        },
+        {
+          "text": "じゃ 雑食のクマ",
+          "translation": "随便，他都吃垃圾"
+        },
+        {
+          "text": "よく来た",
+          "translation": "欢迎"
+        },
+        {
+          "text": "ナターシャ アイヴァンの娘",
+          "translation": "娜塔莎 伊凡之女"
+        },
+        {
+          "text": "クリント イディスの息子よ",
+          "translation": "克林特 伊蒂丝之子"
+        },
+        {
+          "text": "あなた誰？",
+          "translation": "你是谁？"
+        },
+        {
+          "text": "案内人と思うがいい",
+          "translation": "就把我当成向导…"
+        },
+        {
+          "text": "ソウル･ストーンを求める者たちの",
+          "translation": "带领你们… 以及所有寻找灵魂宝石的人"
+        },
+        {
+          "text": "よかった",
+          "translation": "很好"
+        },
+        {
+          "text": "じゃ 場所だけ教えて",
+          "translation": "说出它的下落，我们就启程"
+        },
+        {
+          "text": "かわいい娘よ",
+          "translation": "亲爱的"
+        },
+        {
+          "text": "そう簡単にはいかない",
+          "translation": "有那么简单就好了"
+        },
+        {
+          "text": "探しものは目の前にある",
+          "translation": "你们寻找的就在你们眼前"
+        },
+        {
+          "text": "恐れるものもな",
+          "translation": "你们所恐惧的也是"
+        },
+        {
+          "text": "石はこの下",
+          "translation": "宝石在下面"
+        },
+        {
+          "text": "手にできるのは…",
+          "translation": "你们其中一人能带走"
+        },
+        {
+          "text": "どちらか１人",
+          "translation": "至于另一个…"
+        },
+        {
+          "text": "手にするには——",
+          "translation": "若想拿到宝石"
+        },
+        {
+          "text": "愛するものを失わねばならん",
+          "translation": "就必须失去所爱"
+        },
+        {
+          "text": "永遠の交換だ",
+          "translation": "一项永恒的交易"
+        },
+        {
+          "text": "魂には——魂を",
+          "translation": "以灵魂换取灵魂"
+        },
+        {
+          "text": "調子どう？",
+          "translation": "你好吗？"
+        },
+        {
+          "text": "まったく",
+          "translation": "天啊"
+        },
+        {
+          "text": "こけおどしだ",
+          "translation": "也许他是瞎掰的"
+        },
+        {
+          "text": "いいえ",
+          "translation": "不"
+        },
+        {
+          "text": "たぶん本当",
+          "translation": "我觉得不是"
+        },
+        {
+          "text": "父親を当てたから？",
+          "translation": "因为他知道妳爸的名字吗？"
+        },
+        {
+          "text": "そうじゃない",
+          "translation": "我不知道他的名字"
+        },
+        {
+          "text": "サノスは１人で帰った",
+          "translation": "灭霸带走宝石"
+        },
+        {
+          "text": "娘と来たのに",
+          "translation": "却没带女儿走"
+        },
+        {
+          "text": "偶然とは思えない",
+          "translation": "那不是巧合"
+        },
+        {
+          "text": "ああ",
+          "translation": "是啊"
+        },
+        {
+          "text": "何を犠牲にしても",
+          "translation": "不计代价"
+        },
+        {
+          "text": "何を犠牲にしても",
+          "translation": "不计代价"
+        },
+        {
+          "text": "石がないと何十億人も死んだまま",
+          "translation": "如果不拿到那颗宝石 数十亿人无法起死回生"
+        },
+        {
+          "text": "分かってる",
+          "translation": "是啊"
+        },
+        {
+          "text": "誰が残るか決まりだな",
+          "translation": "我想我们都知道应该是谁"
+        },
+        {
+          "text": "そうね",
+          "translation": "没错"
+        },
+        {
+          "text": "俺が思ってるのと違う気がしてきた",
+          "translation": "我开始觉得我们指的是不同人，娜塔莎"
+        },
+        {
+          "text": "この５年 私の目的は１つ",
+          "translation": "五年来，我一直想做一件事 来到这里"
+        },
+        {
+          "text": "人々を取り戻すこと",
+          "translation": "达成目标，将所有人救回来"
+        },
+        {
+          "text": "カッコつけるなよ",
+          "translation": "不准摆出正义女侠的样子"
+        },
+        {
+          "text": "分からない？",
+          "translation": "你以为我想做吗？"
+        },
+        {
+          "text": "あなたの命だけは",
+          "translation": "我是想救你，白痴"
+        },
+        {
+          "text": "こっちから願い下げだ",
+          "translation": "我不要妳去，如何？"
+        },
+        {
+          "text": "俺が何してきたか",
+          "translation": "娜塔莎，妳知道我做过什么"
+        },
+        {
+          "text": "どうなったのか",
+          "translation": "妳知道我背负的罪"
+        },
+        {
+          "text": "過ちを責める気はない",
+          "translation": "我不凭别人的大错来评断他们"
+        },
+        {
+          "text": "責めるべきだ",
+          "translation": "或许妳应该"
+        },
+        {
+          "text": "私を責めなかった",
+          "translation": "你就没有"
+        },
+        {
+          "text": "君は困ったやつだな",
+          "translation": "妳让我很伤脑筋，知道吗？"
+        },
+        {
+          "text": "分かった",
+          "translation": "好吧"
+        },
+        {
+          "text": "君の勝ちだ",
+          "translation": "妳赢了"
+        },
+        {
+          "text": "家族を頼む",
+          "translation": "告诉我家人我爱他们"
+        },
+        {
+          "text": "自分で会って",
+          "translation": "你自己告诉他们"
+        },
+        {
+          "text": "待て",
+          "translation": "等等"
+        },
+        {
+          "text": "行かせて",
+          "translation": "放开我"
+        },
+        {
+          "text": "ダメだ",
+          "translation": "不"
+        },
+        {
+          "text": "よすんだ",
+          "translation": "不，求求妳"
+        },
+        {
+          "text": "これでいい",
+          "translation": "没关系"
+        },
+        {
+          "text": "頼む",
+          "translation": "求求妳"
+        },
+        {
+          "text": "そろったか？",
+          "translation": "全都拿到了吗？"
+        },
+        {
+          "text": "成功したのか？",
+          "translation": "你是说真的成功了？"
+        },
+        {
+          "text": "ナターシャは？",
+          "translation": "克林特，小娜呢？"
+        },
+        {
+          "text": "彼女 家族は？",
+          "translation": "她有家人吗？"
+        },
+        {
+          "text": "いた",
+          "translation": "有"
+        },
+        {
+          "text": "僕らだ",
+          "translation": "我们"
+        },
+        {
+          "text": "何してる？",
+          "translation": "怎么了？"
+        },
+        {
+          "text": "質問してた",
+          "translation": "你在干嘛？ -问他问题"
+        },
+        {
+          "text": "なんで落ち込む？石は手に入った",
+          "translation": "你一副她死了的样子 何必如丧考妣？我们有宝石啊"
+        },
+        {
+          "text": "彼女を生き返らせりゃいい",
+          "translation": "只要我们有宝石… 就能救她回来，不是吗？"
+        },
+        {
+          "text": "情けない顔するな",
+          "translation": "别这样，我们是复仇者联盟，振作"
+        },
+        {
+          "text": "生き返らない",
+          "translation": "我们不能救她回来"
+        },
+        {
+          "text": "何言ってる？",
+          "translation": "什么？"
+        },
+        {
+          "text": "取り消せない",
+          "translation": "那无法逆转"
+        },
+        {
+          "text": "無理だ",
+          "translation": "没办法"
+        },
+        {
+          "text": "地球人には理解不能でも宇宙の魔法の話だ",
+          "translation": "抱歉，恕我直说，你是凡人 我们说的是太空魔法"
+        },
+        {
+          "text": "〝無理〟とは限らないぞ",
+          "translation": "讲\"无法\"好像太铁齿了"
+        },
+        {
+          "text": "俺の想像を超えた話だろう",
+          "translation": "我知道我层次不够高"
+        },
+        {
+          "text": "でも彼女はいない",
+          "translation": "但她还是不在这里"
+        },
+        {
+          "text": "今だけだ",
+          "translation": "这就是我要讲的"
+        },
+        {
+          "text": "元には戻せないんだ",
+          "translation": "它无法逆转"
+        },
+        {
+          "text": "宙に浮いた赤い野郎が言ってた",
+          "translation": "至少那个红色漂浮人是这么说的"
+        },
+        {
+          "text": "聞いてこいよ",
+          "translation": "你可以去找他谈"
+        },
+        {
+          "text": "ハンマー持って話をつけてこい",
+          "translation": "拿你的锤子飞去找他谈"
+        },
+        {
+          "text": "俺のはずだった",
+          "translation": "原本应该是我"
+        },
+        {
+          "text": "彼女はあの石のために命を捨てたんだ",
+          "translation": "她为那颗宝石牺牲生命 她赌上自己的命"
+        },
+        {
+          "text": "彼女は戻らない",
+          "translation": "她不会回来了"
+        },
+        {
+          "text": "彼女のためにも——",
+          "translation": "我们得让她牺牲得有价值"
+        },
+        {
+          "text": "やらなければ",
+          "translation": "重如泰山"
+        },
+        {
+          "text": "やってみせる",
+          "translation": "我们会的"
+        },
+        {
+          "text": "ドカーン！",
+          "translation": "砰！"
+        },
+        {
+          "text": "グローブはできた",
+          "translation": "手套准备好了"
+        },
+        {
+          "text": "あとは誰が指を弾くか",
+          "translation": "问题是谁来弹指？"
+        },
+        {
+          "text": "俺がやる",
+          "translation": "我来 -什么？"
+        },
+        {
+          "text": "大丈夫だ",
+          "translation": "没关系"
+        },
+        {
+          "text": "待った",
+          "translation": "别急"
+        },
+        {
+          "text": "ソー 待てまだ決めてない",
+          "translation": "索尔，等一下 我们还没决定谁戴手套"
+        },
+        {
+          "text": "何もせずに待ってるのか？",
+          "translation": "抱歉，我们还要坐等适当时机吗？"
+        },
+        {
+          "text": "話し合おう",
+          "translation": "至少应该讨论一下"
+        },
+        {
+          "text": "指をくわえて見てても誰も戻らないぞ",
+          "translation": "盯着那东西看不能救所有人回来"
+        },
+        {
+          "text": "この中で俺が一番強い",
+          "translation": "我是最强的复仇者，就该担起责任"
+        },
+        {
+          "text": "俺の役目だ",
+          "translation": "平常是那样没错 -我的责任"
+        },
+        {
+          "text": "待て俺がやる",
+          "translation": "重点不在那 -不是那样"
+        },
+        {
+          "text": "俺にやらせろ！",
+          "translation": "兄弟 -闭嘴！让我来"
+        },
+        {
+          "text": "やらせてくれ",
+          "translation": "让我来"
+        },
+        {
+          "text": "正しいことをさせてくれ",
+          "translation": "让我做件好事，对的事"
+        },
+        {
+          "text": "莫大なエネルギーが宿るんだぞ",
+          "translation": "这手套发出的能量 不仅足以供电给整座大陆"
+        },
+        {
+          "text": "今の君は万全じゃない",
+          "translation": "你的状况也不理想"
+        },
+        {
+          "text": "俺の血管の中を何が流れてる？",
+          "translation": "你想我血管里现在流著什么？"
+        },
+        {
+          "text": "チーズソース？",
+          "translation": "起司酱？"
+        },
+        {
+          "text": "稲妻だ",
+          "translation": "闪电"
+        },
+        {
+          "text": "稲妻だ",
+          "translation": "对 -闪电"
+        },
+        {
+          "text": "役に立たない",
+          "translation": "闪电帮不了你，兄弟"
+        },
+        {
+          "text": "僕がやろう",
+          "translation": "应该是我"
+        },
+        {
+          "text": "あの時 サノスでさえ——",
+          "translation": "你们看到哪些宝石对灭霸的影响"
+        },
+        {
+          "text": "死にかけた",
+          "translation": "它们差点杀死他"
+        },
+        {
+          "text": "君たちではムリだ",
+          "translation": "你们都无法存活"
+        },
+        {
+          "text": "君はできるのか？",
+          "translation": "我们怎么知道你可以？"
+        },
+        {
+          "text": "分からない",
+          "translation": "不知道"
+        },
+        {
+          "text": "だが 石のパワーはガンマ線",
+          "translation": "但那辐射主要是伽玛"
+        },
+        {
+          "text": "だから これは…",
+          "translation": "看来…"
+        },
+        {
+          "text": "僕の役目だ",
+          "translation": "我就是最佳人选"
+        },
+        {
+          "text": "用意はいいか？",
+          "translation": "可以了吗？"
+        },
+        {
+          "text": "始めよう",
+          "translation": "动手吧"
+        },
+        {
+          "text": "５年前サノスが消した人々を——",
+          "translation": "记住，灭霸五年前杀害的所有人"
+        },
+        {
+          "text": "生き返らせるだけだ",
+          "translation": "你只能将他们带回到今天"
+        },
+        {
+          "text": "この５年間は変えるな",
+          "translation": "别改变过去五年的任何事"
+        },
+        {
+          "text": "分かった",
+          "translation": "了解"
+        },
+        {
+          "text": "〝バーンドア･プロトコル〟を",
+          "translation": "星期五，帮我启动谷仓门协定"
+        },
+        {
+          "text": "はい ボス",
+          "translation": "是，老板"
+        },
+        {
+          "text": "みんな帰ってくる",
+          "translation": "大家回来吧"
+        },
+        {
+          "text": "外せ！ 外せ！",
+          "translation": "脱掉…"
+        },
+        {
+          "text": "大丈夫か？",
+          "translation": "等等，布鲁斯，你还好吗？"
+        },
+        {
+          "text": "答えろ",
+          "translation": "说话，班纳"
+        },
+        {
+          "text": "大丈夫だ",
+          "translation": "我没事"
+        },
+        {
+          "text": "大丈夫",
+          "translation": "我没事"
+        },
+        {
+          "text": "〝2014年から〟",
+          "translation": "（入口开启，原点2014年）"
+        },
+        {
+          "text": "ブルース！",
+          "translation": "布鲁斯"
+        },
+        {
+          "text": "動かすな",
+          "translation": "别动他"
+        },
+        {
+          "text": "成功か？分からない",
+          "translation": "成功了吗？ -不确定，没关系"
+        },
+        {
+          "text": "〝ローラ〟",
+          "translation": "劳拉"
+        },
+        {
+          "text": "君か",
+          "translation": "亲爱的"
+        },
+        {
+          "text": "クリント？",
+          "translation": "克林特？"
+        },
+        {
+          "text": "ローラ",
+          "translation": "亲爱的"
+        },
+        {
+          "text": "みんな…",
+          "translation": "大伙"
+        },
+        {
+          "text": "成功みたい",
+          "translation": "我想成功了"
+        },
+        {
+          "text": "息ができねえ！",
+          "translation": "我不能呼吸…"
+        },
+        {
+          "text": "キャノピーを開け",
+          "translation": "头罩…"
+        },
+        {
+          "text": "早く逃げろ！",
+          "translation": "罗德、火箭，快离开"
+        },
+        {
+          "text": "出してくれ！",
+          "translation": "让我上去…"
+        },
+        {
+          "text": "ローディ！",
+          "translation": "罗德"
+        },
+        {
+          "text": "地下に水が押し寄せてる！",
+          "translation": "求救…有人收到吗？我们在下层，淹水了"
+        },
+        {
+          "text": "何だって？",
+          "translation": "什么？"
+        },
+        {
+          "text": "溺れる！ 誰か！",
+          "translation": "我们溺水了，有人收到吗？求救"
+        },
+        {
+          "text": "おい！ 俺はここだ！",
+          "translation": "等等，我在"
+        },
+        {
+          "text": "聞こえるか？",
+          "translation": "我在，听到了吗？"
+        },
+        {
+          "text": "キャップ？",
+          "translation": "队长？"
+        },
+        {
+          "text": "娘よ",
+          "translation": "女儿"
+        },
+        {
+          "text": "はい 父上",
+          "translation": "是，父亲"
+        },
+        {
+          "text": "これが未来か",
+          "translation": "所以这就是未来"
+        },
+        {
+          "text": "よくやった",
+          "translation": "干得好"
+        },
+        {
+          "text": "奴らは何も疑ってません",
+          "translation": "谢谢父亲 他们完全没起疑"
+        },
+        {
+          "text": "傲慢ゆえのこと",
+          "translation": "傲慢者从不起疑"
+        },
+        {
+          "text": "行け",
+          "translation": "去吧"
+        },
+        {
+          "text": "石を見つけ持ってこい",
+          "translation": "去找宝石，拿来给我"
+        },
+        {
+          "text": "父上は何を？",
+          "translation": "你会怎么做？"
+        },
+        {
+          "text": "ここで待つ",
+          "translation": "等待"
+        },
+        {
+          "text": "教えて",
+          "translation": "告诉我一件事"
+        },
+        {
+          "text": "未来では…私たちはどうなる？",
+          "translation": "在未来… 妳和我会怎么样？"
+        },
+        {
+          "text": "あんたを殺そうとする",
+          "translation": "我企图杀妳"
+        },
+        {
+          "text": "何度も",
+          "translation": "好几次"
+        },
+        {
+          "text": "でも最後は…",
+          "translation": "但最后…"
+        },
+        {
+          "text": "友達になる",
+          "translation": "我们成为朋友"
+        },
+        {
+          "text": "姉と妹になる",
+          "translation": "成为姊妹"
+        },
+        {
+          "text": "さあ",
+          "translation": "走吧"
+        },
+        {
+          "text": "お父様を止めよう",
+          "translation": "我们能阻止他"
+        },
+        {
+          "text": "起きろ！",
+          "translation": "快醒醒"
+        },
+        {
+          "text": "いいぞ",
+          "translation": "这才对"
+        },
+        {
+          "text": "またなくしたら私がもらう",
+          "translation": "你又弄丢了这个，我留著"
+        },
+        {
+          "text": "何が起きた？",
+          "translation": "怎么回事？"
+        },
+        {
+          "text": "時間の しっぺ返しだ",
+          "translation": "改变时间往往会造成问题"
+        },
+        {
+          "text": "今に分かる",
+          "translation": "等会就知道"
+        },
+        {
+          "text": "何してる？",
+          "translation": "他在做什么？"
+        },
+        {
+          "text": "座ったままだ",
+          "translation": "什么都没做"
+        },
+        {
+          "text": "石はどこだ？",
+          "translation": "无限宝石呢？"
+        },
+        {
+          "text": "この下のどこかに",
+          "translation": "在这片瓦砾堆底下"
+        },
+        {
+          "text": "まだ渡ってない",
+          "translation": "我只知道不在他手中"
+        },
+        {
+          "text": "絶対に渡すな",
+          "translation": "那就保持下去"
+        },
+        {
+          "text": "これは罠だ",
+          "translation": "你们知道这是陷阱吧？"
+        },
+        {
+          "text": "ああ",
+          "translation": "是啊"
+        },
+        {
+          "text": "かまうものか",
+          "translation": "管不了那么多"
+        },
+        {
+          "text": "よし",
+          "translation": "很好"
+        },
+        {
+          "text": "思いは同じってことだな",
+          "translation": "只要我们有共识就好"
+        },
+        {
+          "text": "今度はきっちり殺す",
+          "translation": "这次让他死得痛快"
+        },
+        {
+          "text": "敗北に耐えきれなかったか",
+          "translation": "你们无法受失败"
+        },
+        {
+          "text": "だから戻った",
+          "translation": "结果是什么？"
+        },
+        {
+          "text": "私の所へ",
+          "translation": "再和我决一死战"
+        },
+        {
+          "text": "半分の命を消すことで——",
+          "translation": "我以为歼灭半数生命"
+        },
+        {
+          "text": "残り半分を救う",
+          "translation": "另一半会成长茁壮"
+        },
+        {
+          "text": "だが それは…",
+          "translation": "但你们让我看到…"
+        },
+        {
+          "text": "かなわなかった",
+          "translation": "那是不可能的"
+        },
+        {
+          "text": "過去を知る者が残る限り——",
+          "translation": "只要有人记得昔日的荣景"
+        },
+        {
+          "text": "新しい世界を拒絶する者が必ず現れる",
+          "translation": "就必定有人无法接受现实"
+        },
+        {
+          "text": "抵抗する",
+          "translation": "他们会反抗"
+        },
+        {
+          "text": "頑固なんでね",
+          "translation": "对，我们就是那么顽强"
+        },
+        {
+          "text": "感謝している",
+          "translation": "我很感恩"
+        },
+        {
+          "text": "今やっと…",
+          "translation": "因为现在…"
+        },
+        {
+          "text": "何をすべきか分かった",
+          "translation": "我知道自己该怎么做"
+        },
+        {
+          "text": "この宇宙を粉々にする",
+          "translation": "我将瓦解这宇宙"
+        },
+        {
+          "text": "原子レベルまで",
+          "translation": "消灭到最后一个原子不剩"
+        },
+        {
+          "text": "そのうえで…",
+          "translation": "然后"
+        },
+        {
+          "text": "お前たちが集めた石で——",
+          "translation": "靠你们帮我搜集来的宝石"
+        },
+        {
+          "text": "世界を作り直す",
+          "translation": "创造一个新宇宙"
+        },
+        {
+          "text": "そこに生きる命は——",
+          "translation": "充满生命"
+        },
+        {
+          "text": "過去とは無縁与えられたものを享受する",
+          "translation": "它知道的不是失去什么 而是获得什么"
+        },
+        {
+          "text": "幸福な世界だ",
+          "translation": "一个懂得感恩的宇宙"
+        },
+        {
+          "text": "流した血は？",
+          "translation": "从鲜血中诞生"
+        },
+        {
+          "text": "知ることはない",
+          "translation": "他们永远不会知道"
+        },
+        {
+          "text": "お前たちは死ぬからだ",
+          "translation": "因为你们不会活着告诉他们"
+        },
+        {
+          "text": "あの世で会おう",
+          "translation": "另一个世界见了"
+        },
+        {
+          "text": "待ってろ 今行く！",
+          "translation": "等等，我来了"
+        },
+        {
+          "text": "やあ",
+          "translation": "嗨"
+        },
+        {
+          "text": "あんたか",
+          "translation": "我认识妳"
+        },
+        {
+          "text": "父上",
+          "translation": "父亲"
+        },
+        {
+          "text": "手に入れました",
+          "translation": "宝石到手了"
+        },
+        {
+          "text": "何だって？",
+          "translation": "什么？"
+        },
+        {
+          "text": "そこまで",
+          "translation": "住手"
+        },
+        {
+          "text": "裏切る気？",
+          "translation": "妳背叛我们？"
+        },
+        {
+          "text": "もうやめて",
+          "translation": "妳不必这么做"
+        },
+        {
+          "text": "これが私",
+          "translation": "这是我的天命"
+        },
+        {
+          "text": "いいえ 違う",
+          "translation": "不，并不是"
+        },
+        {
+          "text": "私たちを見たはず",
+          "translation": "妳见过我们未来的下场"
+        },
+        {
+          "text": "彼女の話を聞いて",
+          "translation": "涅布拉，听她的话"
+        },
+        {
+          "text": "変われる",
+          "translation": "妳能改变"
+        },
+        {
+          "text": "父上が許さない",
+          "translation": "他不会让我改变的"
+        },
+        {
+          "text": "ダメ！",
+          "translation": "不！"
+        },
+        {
+          "text": "ソー 今だ！",
+          "translation": "索尔，打我"
+        },
+        {
+          "text": "ボス 起きて",
+          "translation": "老板，醒醒！"
+        },
+        {
+          "text": "やっぱりな",
+          "translation": "我就知道"
+        },
+        {
+          "text": "長年にわたる私の征服…",
+          "translation": "我多年来的征战"
+        },
+        {
+          "text": "暴力…",
+          "translation": "暴力"
+        },
+        {
+          "text": "虐殺も…",
+          "translation": "屠杀"
+        },
+        {
+          "text": "全ては大義のため",
+          "translation": "向来不为一己之私"
+        },
+        {
+          "text": "だが白状しよう",
+          "translation": "但我现在告诉你"
+        },
+        {
+          "text": "頑固で厄介なお前たちの星を始末することは——",
+          "translation": "当对付你那顽固恼人的小星球时"
+        },
+        {
+          "text": "楽しませてもらう",
+          "translation": "我会非常非常…"
+        },
+        {
+          "text": "たっぷりとな",
+          "translation": "乐在其中"
+        },
+        {
+          "text": "聞こえるか？",
+          "translation": "队长，听到了吗？"
+        },
+        {
+          "text": "サムだ 聞こえるか？",
+          "translation": "队长，我山姆，听到了吗？"
+        },
+        {
+          "text": "左を見ろ",
+          "translation": "在你左边"
+        },
+        {
+          "text": "これで全員か？",
+          "translation": "大家都到了吗？"
+        },
+        {
+          "text": "足りないって？",
+          "translation": "你还嫌不够吗？"
+        },
+        {
+          "text": "アベンジャーズ",
+          "translation": "复仇者联盟…"
+        },
+        {
+          "text": "アッセンブル",
+          "translation": "集结"
+        },
+        {
+          "text": "死ね！",
+          "translation": "去死吧！"
+        },
+        {
+          "text": "よこせ ちっこいのをやる",
+          "translation": "不，给我，你拿小的"
+        },
+        {
+          "text": "ねえ！",
+          "translation": "喂！"
+        },
+        {
+          "text": "ヤバいよ",
+          "translation": "哇靠"
+        },
+        {
+          "text": "宇宙に行ったの覚えてる？",
+          "translation": "你不会相信发生了什么事 记得我们在太空中吗？"
+        },
+        {
+          "text": "僕 気絶して気づいたら誰もいなくて",
+          "translation": "我变成灰烬？ 我一定昏倒了，醒来后你就不见了"
+        },
+        {
+          "text": "でも ドクター･ストレンジが〝５年たったぞ〟",
+          "translation": "奇异博士在那边，他说… \"五年了，快，他们需要我们\""
+        },
+        {
+          "text": "そして 黄色い輪っかを…",
+          "translation": "然后开始像平常那样画火圈 是吗？不"
+        },
+        {
+          "text": "どうしたの？",
+          "translation": "你干嘛？"
+        },
+        {
+          "text": "よかった",
+          "translation": "感觉好温馨"
+        },
+        {
+          "text": "ガモーラ？",
+          "translation": "葛摩菈？"
+        },
+        {
+          "text": "君を失ったかと",
+          "translation": "我以为我失去妳了"
+        },
+        {
+          "text": "私に…触るな！",
+          "translation": "不要…碰…我"
+        },
+        {
+          "text": "１発目はハズレ",
+          "translation": "妳第一次没踢中"
+        },
+        {
+          "text": "２発目は両方命中",
+          "translation": "第二次两颗都中"
+        },
+        {
+          "text": "こいつが？",
+          "translation": "就是这个？"
+        },
+        {
+          "text": "私と？",
+          "translation": "真假？"
+        },
+        {
+          "text": "こいつか木の二択だった",
+          "translation": "妳只能挑他或一棵树"
+        },
+        {
+          "text": "キャップ！",
+          "translation": "队长"
+        },
+        {
+          "text": "こいつをどうする？",
+          "translation": "你要我拿这玩意做什么？"
+        },
+        {
+          "text": "石をできるだけ遠くへ",
+          "translation": "把宝石拿得越远越好"
+        },
+        {
+          "text": "ダメだ！",
+          "translation": "不！"
+        },
+        {
+          "text": "元の所に戻さないと",
+          "translation": "我们得将它们送回原处"
+        },
+        {
+          "text": "量子トンネルは破壊された",
+          "translation": "没办法，灭霸摧毁了量子隧道"
+        },
+        {
+          "text": "待った",
+          "translation": "等一下"
+        },
+        {
+          "text": "タイムマシンはまだある",
+          "translation": "那不是我们唯一的时间机器"
+        },
+        {
+          "text": "誰か茶色の醜いバンを？",
+          "translation": "有人看到很丑的棕色厢型车吗？"
+        },
+        {
+          "text": "見えるけど ひどい所にある",
+          "translation": "有！你不会喜欢它停的地方"
+        },
+        {
+          "text": "スコット 起動できるか？",
+          "translation": "史考特，让那玩意发挥作用要多久？"
+        },
+        {
+          "text": "10分くらいで",
+          "translation": "大约十分钟"
+        },
+        {
+          "text": "急げ 石を持ってく",
+          "translation": "开始发动，我们拿宝石给你"
+        },
+        {
+          "text": "了解",
+          "translation": "马上办，队长"
+        },
+        {
+          "text": "おい",
+          "translation": "嘿"
+        },
+        {
+          "text": "勝算は1400万分の１だっけ？",
+          "translation": "你说我们胜率一千四百万分之一？"
+        },
+        {
+          "text": "この戦いか？",
+          "translation": "告诉我就是这次"
+        },
+        {
+          "text": "今明かしたら——",
+          "translation": "如果我告诉你会发生什么事"
+        },
+        {
+          "text": "実現しない",
+          "translation": "它就不会发生"
+        },
+        {
+          "text": "ヘマするなよ",
+          "translation": "你最好是对的"
+        },
+        {
+          "text": "後ろはひどい",
+          "translation": "这里好混乱"
+        },
+        {
+          "text": "死んでる",
+          "translation": "车子挂了"
+        },
+        {
+          "text": "動かない",
+          "translation": "什么？ -抛锚"
+        },
+        {
+          "text": "直結させる",
+          "translation": "我得接电热线发动"
+        },
+        {
+          "text": "ネビュラは？",
+          "translation": "涅布拉呢？"
+        },
+        {
+          "text": "応答しません",
+          "translation": "她没回应"
+        },
+        {
+          "text": "サノス様",
+          "translation": "老大"
+        },
+        {
+          "text": "クリント！",
+          "translation": "克林特"
+        },
+        {
+          "text": "私に任せろ",
+          "translation": "交给我"
+        },
+        {
+          "text": "お前は私から全て奪った",
+          "translation": "你夺走了我的一切"
+        },
+        {
+          "text": "お前が誰かも知らない",
+          "translation": "我根本不知道妳是哪根葱"
+        },
+        {
+          "text": "分からせてやる",
+          "translation": "你会知道的"
+        },
+        {
+          "text": "任せて！",
+          "translation": "交给我"
+        },
+        {
+          "text": "〝即死〟に設定",
+          "translation": "启动速杀模式"
+        },
+        {
+          "text": "爆撃の雨を！",
+          "translation": "空中扫射！"
+        },
+        {
+          "text": "我が軍まで",
+          "translation": "但老大，我们的部队"
+        },
+        {
+          "text": "いいからやれ！",
+          "translation": "快点！"
+        },
+        {
+          "text": "誰かこれ見てる？",
+          "translation": "有人看到这个吗？"
+        },
+        {
+          "text": "大丈夫",
+          "translation": "让我来"
+        },
+        {
+          "text": "大丈夫じゃない",
+          "translation": "我来…我不行"
+        },
+        {
+          "text": "助けて！",
+          "translation": "救命啊，快救命啊"
+        },
+        {
+          "text": "クイーンズ坊や 行くぞ",
+          "translation": "皇后区小子，注意"
+        },
+        {
+          "text": "頑張って",
+          "translation": "等一下，我来救你"
+        },
+        {
+          "text": "はじめまして",
+          "translation": "很高兴认识妳"
+        },
+        {
+          "text": "これは何だ？",
+          "translation": "这是甚么啊？"
+        },
+        {
+          "text": "何を撃ってる？",
+          "translation": "星期五，他们在射什么？"
+        },
+        {
+          "text": "何かが来ます",
+          "translation": "有东西进入高层大气"
+        },
+        {
+          "text": "たまんねぇぜ",
+          "translation": "帅啦！"
+        },
+        {
+          "text": "ダンヴァース 頼むぞ",
+          "translation": "丹佛斯，这里需要协助"
+        },
+        {
+          "text": "僕 ピーター･パーカー",
+          "translation": "妳好，我是彼得帕克"
+        },
+        {
+          "text": "よろしく 私が運ぼうか？",
+          "translation": "嗨，彼得帕克 有东西要给我吗？"
+        },
+        {
+          "text": "突破できるかな",
+          "translation": "我不知道妳要如何对付他们"
+        },
+        {
+          "text": "心配ない",
+          "translation": "别担心"
+        },
+        {
+          "text": "我々が助ける",
+          "translation": "她有帮手"
+        },
+        {
+          "text": "私は絶対なのだ",
+          "translation": "我是无可匹敌的"
+        },
+        {
+          "text": "それなら…",
+          "translation": "我…"
+        },
+        {
+          "text": "私は…",
+          "translation": "是…"
+        },
+        {
+          "text": "アイアンマンだ",
+          "translation": "钢铁侠"
+        },
+        {
+          "text": "スタークさん？",
+          "translation": "斯塔克先生"
+        },
+        {
+          "text": "ねえ",
+          "translation": "嘿"
+        },
+        {
+          "text": "スタークさん 聞こえる？",
+          "translation": "斯塔克先生，听得见吗？"
+        },
+        {
+          "text": "ピーターだよ",
+          "translation": "我是彼得"
+        },
+        {
+          "text": "ねえ",
+          "translation": "嗨"
+        },
+        {
+          "text": "勝ったよ スタークさん",
+          "translation": "我们赢了，斯塔克先生"
+        },
+        {
+          "text": "勝ったんだよ",
+          "translation": "我们赢了，斯塔克先生"
+        },
+        {
+          "text": "あなたが勝ったんです",
+          "translation": "我们赢了，你成功了…"
+        },
+        {
+          "text": "ごめん",
+          "translation": "对不起"
+        },
+        {
+          "text": "トニー",
+          "translation": "东尼"
+        },
+        {
+          "text": "やあ ペッパー",
+          "translation": "小辣椒"
+        },
+        {
+          "text": "フライデー？",
+          "translation": "星期五？"
+        },
+        {
+          "text": "生命危機状態",
+          "translation": "生命功能危急"
+        },
+        {
+          "text": "トニー？",
+          "translation": "东尼"
+        },
+        {
+          "text": "こっち見て",
+          "translation": "看着我"
+        },
+        {
+          "text": "大丈夫だから",
+          "translation": "我们会好好的"
+        },
+        {
+          "text": "ゆっくり眠って",
+          "translation": "你可以休息了"
+        },
+        {
+          "text": "皆 ハッピーエンドが好きだ",
+          "translation": "大家都要快乐结局，对吧？"
+        },
+        {
+          "text": "だが 違う結末もある",
+          "translation": "但不见得总能如愿"
+        },
+        {
+          "text": "たぶん今回も",
+          "translation": "或许这次可以"
+        },
+        {
+          "text": "君がこれを流す時は…",
+          "translation": "我希望如果妳播放这影片"
+        },
+        {
+          "text": "お祝いの時がいい",
+          "translation": "是为了庆祝"
+        },
+        {
+          "text": "家族が再会し全てを取り戻し——",
+          "translation": "我希望家人团聚，我们恢复生机"
+        },
+        {
+          "text": "この星に平穏が戻った時がいい",
+          "translation": "地球已经回复正常了"
+        },
+        {
+          "text": "平穏があればだが",
+          "translation": "如果真有所谓正常的地球"
+        },
+        {
+          "text": "まったく 今や宇宙が世界だ",
+          "translation": "天啊，我们的世界已是整个宇宙了"
+        },
+        {
+          "text": "10年前〝異星人がいる〟と言われても——驚かなかったが",
+          "translation": "如果十年前妳说人类并不孤单 更别说到这程度，我并不会惊讶"
+        },
+        {
+          "text": "これほどとは",
+          "translation": "但拜托，谁晓得是这样？"
+        },
+        {
+          "text": "光と闇の力が時にぶつかり合う世界",
+          "translation": "光明与黑暗的惊人力量已发挥作用"
+        },
+        {
+          "text": "よくも悪くも——",
+          "translation": "无论如何"
+        },
+        {
+          "text": "モーガンはそこで育っていく",
+          "translation": "那是摩根在成长时必须面对的现实"
+        },
+        {
+          "text": "だからメッセージを——",
+          "translation": "所以我想最好录一小段祝福"
+        },
+        {
+          "text": "残そうと思った予期せぬ死に備えて",
+          "translation": "以防万一我提早挂掉"
+        },
+        {
+          "text": "死は予期しないものだが",
+          "translation": "虽然任何时候挂掉都不是好时机"
+        },
+        {
+          "text": "明日やるタイムトラベルは——",
+          "translation": "我们明天想尝试的时间旅行"
+        },
+        {
+          "text": "生存性に問題があるそれも理由だ",
+          "translation": "能否存活下来仍在未定之天 就是这事"
+        },
+        {
+          "text": "でも ヒーローに危険はつきもの",
+          "translation": "话说回来，这是超级英雄的职责 终点是旅程的一部分"
+        },
+        {
+          "text": "何を怖がる？",
+          "translation": "我何必紧张？"
+        },
+        {
+          "text": "何もかもうまくいくさ計画どおりに",
+          "translation": "一切都会照计划进行"
+        },
+        {
+          "text": "3000回愛してる",
+          "translation": "我爱妳三千次"
+        },
+        {
+          "text": "〝トニー･スタークにも心ハートがある〟",
+          "translation": "托尼·斯塔克 有一颗温暖的心"
+        },
+        {
+          "text": "ナターシャにも知らせたかったな",
+          "translation": "真希望我有办法让她知道"
+        },
+        {
+          "text": "勝ったぞ",
+          "translation": "我们赢了"
+        },
+        {
+          "text": "やったぞって",
+          "translation": "我们成功了"
+        },
+        {
+          "text": "きっと知ってる",
+          "translation": "她知道"
+        },
+        {
+          "text": "２人とも知ってる",
+          "translation": "他们俩都知道"
+        },
+        {
+          "text": "どうかな？",
+          "translation": "妳还好吗，小可爱？"
+        },
+        {
+          "text": "大丈夫",
+          "translation": "很好"
+        },
+        {
+          "text": "大丈夫？うんお腹すいた？うん",
+          "translation": "很好？ -嗯 肚子饿吗？ -嗯"
+        },
+        {
+          "text": "何食べたい？",
+          "translation": "想吃什么？"
+        },
+        {
+          "text": "チーズバーガー",
+          "translation": "起司汉堡"
+        },
+        {
+          "text": "パパの好物だった",
+          "translation": "妳爸也爱吃起司汉堡"
+        },
+        {
+          "text": "そう",
+          "translation": "喔"
+        },
+        {
+          "text": "好きなだけ食べて",
+          "translation": "想吃多少起司汉堡我都买给妳"
+        },
+        {
+          "text": "分かった",
+          "translation": "好"
+        },
+        {
+          "text": "それで…",
+          "translation": "那么…"
+        },
+        {
+          "text": "いつ戻ってくるの？",
+          "translation": "你何时要回来？"
+        },
+        {
+          "text": "そのことなんだが…",
+          "translation": "关于这一点…"
+        },
+        {
+          "text": "王がいないと",
+          "translation": "索尔，你的人民需要国王"
+        },
+        {
+          "text": "もういるだろ",
+          "translation": "不，他们已经有一个了"
+        },
+        {
+          "text": "面白い",
+          "translation": "真好笑"
+        },
+        {
+          "text": "本気？",
+          "translation": "你是认真的吗？"
+        },
+        {
+          "text": "あるべき自分より…",
+          "translation": "我该做真正的自己了"
+        },
+        {
+          "text": "ありのままの自分に",
+          "translation": "而非做我该做的那个人"
+        },
+        {
+          "text": "だが 君はリーダーだ",
+          "translation": "但妳是领袖"
+        },
+        {
+          "text": "根っからの",
+          "translation": "优秀而称职"
+        },
+        {
+          "text": "引っかき回すよ",
+          "translation": "我会让这里改头换面"
+        },
+        {
+          "text": "期待してる",
+          "translation": "我满心期待"
+        },
+        {
+          "text": "国王陛下",
+          "translation": "陛下"
+        },
+        {
+          "text": "あなたは何を？",
+          "translation": "你有什么打算？"
+        },
+        {
+          "text": "さあな",
+          "translation": "还不确定"
+        },
+        {
+          "text": "1000年で初めて道筋のない旅だ",
+          "translation": "千年来我第一次没有方向"
+        },
+        {
+          "text": "だが船はある",
+          "translation": "不过我能搭便车"
+        },
+        {
+          "text": "置いてくぞ ボサ毛",
+          "translation": "动作快，乞帮帮主"
+        },
+        {
+          "text": "よし 行くぞ",
+          "translation": "到了"
+        },
+        {
+          "text": "木 久しぶり",
+          "translation": "树仔，真高兴见到你"
+        },
+        {
+          "text": "アスガーディアンズが再結集",
+          "translation": "阿斯加德星际异攻队再度合体"
+        },
+        {
+          "text": "まずどこへ？",
+          "translation": "先去哪里？"
+        },
+        {
+          "text": "おい",
+          "translation": "嘿"
+        },
+        {
+          "text": "俺の船だからな 船長は俺",
+          "translation": "别忘了，这还是我的船 我是老大"
+        },
+        {
+          "text": "もちろん分かってる",
+          "translation": "我知道，当然"
+        },
+        {
+          "text": "当然だ",
+          "translation": "当然"
+        },
+        {
+          "text": "けど 地図に触ってる",
+          "translation": "你说当然，却又触摸地图"
+        },
+        {
+          "text": "俺をバカにしてんのか",
+          "translation": "让我觉得你不明白我是老大"
+        },
+        {
+          "text": "クエル 不安なら…",
+          "translation": "鬼尔，是你没有安全感"
+        },
+        {
+          "text": "〝クエル〟？",
+          "translation": "鬼尔？"
+        },
+        {
+          "text": "手伝おうとしただけだ",
+          "translation": "我只是想出一分力帮忙"
+        },
+        {
+          "text": "クイルだ",
+          "translation": "是奎尔"
+        },
+        {
+          "text": "そう言ったろ",
+          "translation": "我是这么说啊"
+        },
+        {
+          "text": "船長の座をかけて戦え",
+          "translation": "你们该干一架，看谁是老大"
+        },
+        {
+          "text": "それがいい",
+          "translation": "听起来很公平"
+        },
+        {
+          "text": "必要ないない",
+          "translation": "没必要啦 -不必"
+        },
+        {
+          "text": "ブラスターかナイフか？",
+          "translation": "我有爆能枪，除非你们想用刀子"
+        },
+        {
+          "text": "ナイフでやっちゃって",
+          "translation": "对！拜托用刀子"
+        },
+        {
+          "text": "ナイフがいい",
+          "translation": "对，刀子"
+        },
+        {
+          "text": "俺はグルート",
+          "translation": "我是格鲁特"
+        },
+        {
+          "text": "やらないよ",
+          "translation": "没必要"
+        },
+        {
+          "text": "ナイフなんか",
+          "translation": "我们不会拿刀捅来捅去"
+        },
+        {
+          "text": "誰がボスか分かってるだろ",
+          "translation": "大家都知道谁是老大"
+        },
+        {
+          "text": "俺だ",
+          "translation": "我"
+        },
+        {
+          "text": "だろ？",
+          "translation": "对吧？"
+        },
+        {
+          "text": "もちろん君だ",
+          "translation": "对，是你"
+        },
+        {
+          "text": "もちろん もちろん",
+          "translation": "当然…"
+        },
+        {
+          "text": "当然だ",
+          "translation": "当然"
+        },
+        {
+          "text": "忘れるな",
+          "translation": "记住…"
+        },
+        {
+          "text": "正確に戻さないと——",
+          "translation": "必须将宝石放回取得的时间"
+        },
+        {
+          "text": "別の現実が生まれてしまう",
+          "translation": "否则会引发许多麻烦的替代现实"
+        },
+        {
+          "text": "心配するな",
+          "translation": "放心，布鲁斯"
+        },
+        {
+          "text": "悪い芽は摘み取る",
+          "translation": "我不会节外生枝"
+        },
+        {
+          "text": "彼女を…",
+          "translation": "我试过"
+        },
+        {
+          "text": "ガントレットで呼び戻そうとしたんだが",
+          "translation": "我拿到手套和宝石时，试过救她回来"
+        },
+        {
+          "text": "残念だよ",
+          "translation": "我好想她"
+        },
+        {
+          "text": "僕もだ",
+          "translation": "我也是"
+        },
+        {
+          "text": "俺も一緒に行こうか？",
+          "translation": "你要的话，我能陪你去"
+        },
+        {
+          "text": "ありがとう サム",
+          "translation": "你是好人，山姆"
+        },
+        {
+          "text": "でも僕の仕事だ",
+          "translation": "但这是我的责任"
+        },
+        {
+          "text": "留守中 バカはするな",
+          "translation": "我回来之前别干蠢事"
+        },
+        {
+          "text": "バカがいないと できないだろ",
+          "translation": "我怎么能？ 愚蠢都被你带走了"
+        },
+        {
+          "text": "気をつけろよ",
+          "translation": "我会想你的，兄弟"
+        },
+        {
+          "text": "大丈夫だ バッキー",
+          "translation": "不会有事的，巴奇"
+        },
+        {
+          "text": "どのくらいかかる？",
+          "translation": "这需要多久？"
+        },
+        {
+          "text": "何年いても こっちじゃ５秒だ",
+          "translation": "他需要多久都行，对我们只有五秒钟"
+        },
+        {
+          "text": "準備はいいか？",
+          "translation": "准备好了吗，队长？"
+        },
+        {
+          "text": "またここで会おう",
+          "translation": "回到这里见，好吗？"
+        },
+        {
+          "text": "必ず",
+          "translation": "没问题"
+        },
+        {
+          "text": "量子世界へ ３…",
+          "translation": "进入量子领域，三…"
+        },
+        {
+          "text": "よし 戻すぞ ５…",
+          "translation": "返回现场，五…"
+        },
+        {
+          "text": "どこ行った？",
+          "translation": "他在哪？"
+        },
+        {
+          "text": "とっくに戻ってるはずだ",
+          "translation": "不知道，他迅速经过时间戳记 应该回来这里的"
+        },
+        {
+          "text": "連れ戻せ",
+          "translation": "让他回来"
+        },
+        {
+          "text": "早く",
+          "translation": "我在试 -快让他回来"
+        },
+        {
+          "text": "やってる",
+          "translation": "我说我在试 -山姆"
+        },
+        {
+          "text": "行けよ",
+          "translation": "去吧"
+        },
+        {
+          "text": "キャップ？",
+          "translation": "队长？"
+        },
+        {
+          "text": "やあ サム",
+          "translation": "嗨，山姆"
+        },
+        {
+          "text": "失敗か成功 どっちの顔だ？",
+          "translation": "是出了状况还是进行顺利？"
+        },
+        {
+          "text": "石を元に戻してふと思ったんだ",
+          "translation": "把宝石放回去之后，我想…"
+        },
+        {
+          "text": "ひょっとして…",
+          "translation": "或许…"
+        },
+        {
+          "text": "自分の人生を生きてみるのもいいかと",
+          "translation": "我听东尼的话，好好过日子"
+        },
+        {
+          "text": "どうだった？",
+          "translation": "结果如何？"
+        },
+        {
+          "text": "すばらしかったよ",
+          "translation": "很棒"
+        },
+        {
+          "text": "そりゃよかった",
+          "translation": "我为你高兴"
+        },
+        {
+          "text": "本当に",
+          "translation": "真心的"
+        },
+        {
+          "text": "ありがとう",
+          "translation": "谢谢"
+        },
+        {
+          "text": "キャプテン･アメリカのいない世界は寂しいが",
+          "translation": "唯一让我难过的是 我得活在一个没有美国队长的世界"
+        },
+        {
+          "text": "それで思い出した",
+          "translation": "这让我想到"
+        },
+        {
+          "text": "持ってみろ",
+          "translation": "拿拿看"
+        },
+        {
+          "text": "感想は？",
+          "translation": "感觉如何？"
+        },
+        {
+          "text": "借り物みたいだ",
+          "translation": "好像是别人的"
+        },
+        {
+          "text": "君のだ",
+          "translation": "并不是"
+        },
+        {
+          "text": "ありがとう",
+          "translation": "谢谢"
+        },
+        {
+          "text": "ベストを尽くすよ",
+          "translation": "我会尽力"
+        },
+        {
+          "text": "だから君に託す",
+          "translation": "因此它是你的"
+        },
+        {
+          "text": "ペギーとは？",
+          "translation": "想跟我聊聊她吗？"
+        },
+        {
+          "text": "それは…",
+          "translation": "不"
+        },
+        {
+          "text": "胸にしまっておこう",
+          "translation": "我想不了"
+        }
+      ]
+    }
+  ]
+}

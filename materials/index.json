@@ -28,6 +28,1070 @@
       "category": "短篇练习",
       "title": "비 오는 저녁",
       "sha256": "034cfa4a661c7e1a820f0f5f2c516f332f4b51acfd6d2d4e410106840851a915"
+    },
+    {
+      "id": "marvel-iron-man",
+      "language": "zh",
+      "category": "漫威",
+      "title": "钢铁侠",
+      "sha256": "7f4d25618553a53305be404766920d873406d02a864947b6cf055c1e59ca5eb4"
+    },
+    {
+      "id": "marvel-the-incredible-hulk",
+      "language": "zh",
+      "category": "漫威",
+      "title": "无敌浩克",
+      "sha256": "365efc5282cd12d8e6e25913a91e6263e1eb597635db0257bfba0ef6da470673"
+    },
+    {
+      "id": "marvel-iron-man-2",
+      "language": "zh",
+      "category": "漫威",
+      "title": "钢铁侠2",
+      "sha256": "1cb91d9f89d68529f9b2bc55da0a7f38457a951d584a224edb8a2ec81bd1f499"
+    },
+    {
+      "id": "marvel-thor",
+      "language": "zh",
+      "category": "漫威",
+      "title": "雷神",
+      "sha256": "15c045ea88ccd3b881873b0393ea1af787f6949e752a6c1d93d33a87f0acc612"
+    },
+    {
+      "id": "marvel-captain-america-the-first-avenger",
+      "language": "zh",
+      "category": "漫威",
+      "title": "美国队长",
+      "sha256": "46865f64416eb7784841e96bb1b08766f1d844fdb0b6a9edd2f3893683b34cd9"
+    },
+    {
+      "id": "marvel-the-avengers",
+      "language": "zh",
+      "category": "漫威",
+      "title": "复仇者联盟",
+      "sha256": "14db60e102b6ff5c904823e1c9222366b20ac036ee3da21dca2df2f1fdfd3756"
+    },
+    {
+      "id": "marvel-iron-man-3",
+      "language": "zh",
+      "category": "漫威",
+      "title": "钢铁侠3",
+      "sha256": "bd96922ef1ddd7a77e6d094b885f71919627b7058a16c8a6026ba4e048ff1ea7"
+    },
+    {
+      "id": "marvel-thor-the-dark-world",
+      "language": "zh",
+      "category": "漫威",
+      "title": "雷神2：黑暗世界",
+      "sha256": "be837fdc259c54aa2ef55eb247dcd909290019c73eb9b3ab795de69d552caba3"
+    },
+    {
+      "id": "marvel-captain-america-the-winter-soldier",
+      "language": "zh",
+      "category": "漫威",
+      "title": "美国队长2：冬日战士",
+      "sha256": "6e06e91b34ae466f69dd97a881926e61fc07305e585118e9e21382ce1febaf9f"
+    },
+    {
+      "id": "marvel-guardians-of-the-galaxy",
+      "language": "zh",
+      "category": "漫威",
+      "title": "银河护卫队",
+      "sha256": "e23090ba8be31905c77742a27ac20e1c09c69ff02e8c3de9916ac8cdede99ead"
+    },
+    {
+      "id": "marvel-avengers-age-of-ultron",
+      "language": "zh",
+      "category": "漫威",
+      "title": "复仇者联盟2：奥创纪元",
+      "sha256": "166aad3a67e6463faff382b491dc387306e01a91c0f4d3be8bd4ee18589e677a"
+    },
+    {
+      "id": "marvel-ant-man",
+      "language": "zh",
+      "category": "漫威",
+      "title": "蚁人",
+      "sha256": "24406be944120a485f35a913c9318a5cf4342828f89579ac46aa7c13fcc1307e"
+    },
+    {
+      "id": "marvel-captain-america-civil-war",
+      "language": "zh",
+      "category": "漫威",
+      "title": "美国队长3：内战",
+      "sha256": "b0bd6c002c71f154cb52ed15be3c483f96403a4c2294ea3bc77c1027b3e0d8e7"
+    },
+    {
+      "id": "marvel-doctor-strange",
+      "language": "zh",
+      "category": "漫威",
+      "title": "奇异博士",
+      "sha256": "7da1b17a60073d5b771d2757294ad23095ee27bd338c9d0368798340325154ea"
+    },
+    {
+      "id": "marvel-guardians-of-the-galaxy-vol-2",
+      "language": "zh",
+      "category": "漫威",
+      "title": "银河护卫队2",
+      "sha256": "b939e1e5a3eb6f2e725ddf859ea265c138000a72c04da58fcb6a915f77e41160"
+    },
+    {
+      "id": "marvel-spider-man-homecoming",
+      "language": "zh",
+      "category": "漫威",
+      "title": "蜘蛛侠：英雄归来",
+      "sha256": "bd07a826b927114bfbe8e339753ad362c88891b4f4a95fcc23926ed8a7e2a6cd"
+    },
+    {
+      "id": "marvel-thor-ragnarok",
+      "language": "zh",
+      "category": "漫威",
+      "title": "雷神3：诸神黄昏",
+      "sha256": "f1ffc1be5e0ebf9d3b28e5fe851dc75dc2a78cec5a89816daead95ba0ea98c87"
+    },
+    {
+      "id": "marvel-black-panther",
+      "language": "zh",
+      "category": "漫威",
+      "title": "黑豹",
+      "sha256": "85f2137f96fe718a69edf95e223e7347b3088246398595b2ec4d685fe16e776f"
+    },
+    {
+      "id": "marvel-avengers-infinity-war",
+      "language": "zh",
+      "category": "漫威",
+      "title": "复仇者联盟3：无限战争",
+      "sha256": "ae20a9df8d555ff37d4a1dabee39046442b15b89ac89c4cc4a6e6e17ac31bd47"
+    },
+    {
+      "id": "marvel-ant-man-and-the-wasp",
+      "language": "zh",
+      "category": "漫威",
+      "title": "蚁人2：黄蜂女现身",
+      "sha256": "dfe887e201cc8480d542de21522294cd5c1e4d90891edbc7e3062b507a52f453"
+    },
+    {
+      "id": "marvel-captain-marvel",
+      "language": "zh",
+      "category": "漫威",
+      "title": "惊奇队长",
+      "sha256": "71b474da6f5b4851615949b99a5e8d70d521f1899d8e51d8af044f004d9e9ccb"
+    },
+    {
+      "id": "marvel-avengers-endgame",
+      "language": "zh",
+      "category": "漫威",
+      "title": "复仇者联盟4：终局之战",
+      "sha256": "d45df294e2ee2a2a2c368306e76b9d3a19e4c9022a97556b9bc638c646b8b0ac"
+    },
+    {
+      "id": "marvel-spider-man-far-from-home",
+      "language": "zh",
+      "category": "漫威",
+      "title": "蜘蛛侠：英雄远征",
+      "sha256": "0abc123da1817e5b4c0f67b264fa6c1c364208ab780bc7c5e7b87474c2b4971a"
+    },
+    {
+      "id": "marvel-black-widow",
+      "language": "zh",
+      "category": "漫威",
+      "title": "黑寡妇",
+      "sha256": "e790dd2e87df2b6945252fb03315f4d97095e3ca248e52ff49792facd2763183"
+    },
+    {
+      "id": "marvel-shang-chi-and-the-legend-of-the-ten-rings",
+      "language": "zh",
+      "category": "漫威",
+      "title": "尚气与十环传奇",
+      "sha256": "32fbe79c00e0be1d3b8a48d7311cfdf35b5c8cb2abb182547bd6abf06929b3a5"
+    },
+    {
+      "id": "marvel-eternals",
+      "language": "zh",
+      "category": "漫威",
+      "title": "永恒族",
+      "sha256": "c94f58ed3c62224b565ea5f65e44032adf8d95e0e82b087768383573ba7ecbc0"
+    },
+    {
+      "id": "marvel-spider-man-no-way-home",
+      "language": "zh",
+      "category": "漫威",
+      "title": "蜘蛛侠：英雄无归",
+      "sha256": "d1b645b836993566780cd02f70fa633b1533ebee5636bc3949ca366f0a37600e"
+    },
+    {
+      "id": "marvel-doctor-strange-in-the-multiverse-of-madness",
+      "language": "zh",
+      "category": "漫威",
+      "title": "奇异博士2：疯狂多元宇宙",
+      "sha256": "4a3c1d2b488c8b218c755dd21e55dc28bc9788f19f7e422db12e4cb1edb11907"
+    },
+    {
+      "id": "marvel-thor-love-and-thunder",
+      "language": "zh",
+      "category": "漫威",
+      "title": "雷神4：爱与雷霆",
+      "sha256": "c3a7d76d896f6a1616f408d43621a60b4d310ad5f44ef670f7e6478318f5f2b4"
+    },
+    {
+      "id": "marvel-black-panther-wakanda-forever",
+      "language": "zh",
+      "category": "漫威",
+      "title": "黑豹2：瓦坎达万岁",
+      "sha256": "16fe33cb56b32453c7472d33013278329b8462ed149689826f4d5c0a71c43eab"
+    },
+    {
+      "id": "marvel-ant-man-and-the-wasp-quantumania",
+      "language": "zh",
+      "category": "漫威",
+      "title": "蚁人3：量子狂潮",
+      "sha256": "449d84be3356dc9111c734a5b3f89d1e9b49021fa736075ca70e1e4290289816"
+    },
+    {
+      "id": "marvel-guardians-of-the-galaxy-vol-3",
+      "language": "zh",
+      "category": "漫威",
+      "title": "银河护卫队3",
+      "sha256": "88118aad99d51e1230f4e5f4f68a836d003d4b0cd174b2f8806f9901c2ee3679"
+    },
+    {
+      "id": "marvel-the-marvels",
+      "language": "zh",
+      "category": "漫威",
+      "title": "惊奇队长2",
+      "sha256": "0775d267321bf090ef9a74e0e500e9802b84b2dda8695b8919e7671cf9cf8514"
+    },
+    {
+      "id": "marvel-deadpool-and-wolverine",
+      "language": "zh",
+      "category": "漫威",
+      "title": "死侍与金刚狼",
+      "sha256": "dcf66080fd888a14a0986e219bef1ff4488ca7cad983eb195ad6ca6a92d96a57"
+    },
+    {
+      "id": "marvel-captain-america-brave-new-world",
+      "language": "zh",
+      "category": "漫威",
+      "title": "美国队长4：勇敢新世界",
+      "sha256": "901c0cec10df978468e801a26291bed2e74bb04085df211276b2a380889a1162"
+    },
+    {
+      "id": "marvel-thunderbolts",
+      "language": "zh",
+      "category": "漫威",
+      "title": "雷霆特攻队*",
+      "sha256": "6b656344e1369f5dbb43ad23ab98ca67fd9a1d0a1e481311a03f2cd88fdef393"
+    },
+    {
+      "id": "marvel-the-fantastic-four-first-steps",
+      "language": "zh",
+      "category": "漫威",
+      "title": "神奇4侠：初露锋芒",
+      "sha256": "4fb51ee63e777fc5503b1c7a7abb08f78e3c4c9a7fd89bd416531b8d561ed81b"
+    },
+    {
+      "id": "marvel-spider-man-brand-new-day",
+      "language": "zh",
+      "category": "漫威",
+      "title": "蜘蛛侠：崭新之日",
+      "sha256": "7421cad78ad9d9a5c62212e3d9c97607ee488c4d815365b8d72df2144f7f5f13"
+    },
+    {
+      "id": "marvel-iron-man",
+      "language": "en",
+      "category": "漫威",
+      "title": "钢铁侠",
+      "sha256": "d72d8018bd0e1d714decd74003be88af8d3fa662864aac97647ca14fa0b5b339"
+    },
+    {
+      "id": "marvel-the-incredible-hulk",
+      "language": "en",
+      "category": "漫威",
+      "title": "无敌浩克",
+      "sha256": "35e8c49c4b2d24adc45c4c8464a7ae4ff9ecd4a33668f87df0f6a65698df611f"
+    },
+    {
+      "id": "marvel-iron-man-2",
+      "language": "en",
+      "category": "漫威",
+      "title": "钢铁侠2",
+      "sha256": "cdd8a9e810efa4911fbc8f9b918c58592267fea5307084bf0e39a53b1295f863"
+    },
+    {
+      "id": "marvel-thor",
+      "language": "en",
+      "category": "漫威",
+      "title": "雷神",
+      "sha256": "8374df584cb3c5b46df164013c4cdfd86c0768cd7262b910610e80f558d129d9"
+    },
+    {
+      "id": "marvel-captain-america-the-first-avenger",
+      "language": "en",
+      "category": "漫威",
+      "title": "美国队长",
+      "sha256": "f0aa945d1c8d082e2e5ac49a0d4d4eaf2ff19a18b9ac028dd439c917845cfb2b"
+    },
+    {
+      "id": "marvel-the-avengers",
+      "language": "en",
+      "category": "漫威",
+      "title": "复仇者联盟",
+      "sha256": "7b9434c13892c93a083fb212b9c67b896adaa7bc48e2a8e28cc71499225e6b72"
+    },
+    {
+      "id": "marvel-iron-man-3",
+      "language": "en",
+      "category": "漫威",
+      "title": "钢铁侠3",
+      "sha256": "64f3a8acd01b800f46ac5008e784ed5d140555064da272fb1517669bec51dda0"
+    },
+    {
+      "id": "marvel-thor-the-dark-world",
+      "language": "en",
+      "category": "漫威",
+      "title": "雷神2：黑暗世界",
+      "sha256": "8305010cfe04175bef14f2ab220f1929130624bf1990999d5e982883c6e05247"
+    },
+    {
+      "id": "marvel-captain-america-the-winter-soldier",
+      "language": "en",
+      "category": "漫威",
+      "title": "美国队长2：冬日战士",
+      "sha256": "5bc31c703124df811aa50707636d1660a1e42140503678beb6d92a68c8ee8c41"
+    },
+    {
+      "id": "marvel-guardians-of-the-galaxy",
+      "language": "en",
+      "category": "漫威",
+      "title": "银河护卫队",
+      "sha256": "4e570c5000883ae746fa9dc0e7343028cf4d80f09b97aa70d98ae1da57ba3624"
+    },
+    {
+      "id": "marvel-avengers-age-of-ultron",
+      "language": "en",
+      "category": "漫威",
+      "title": "复仇者联盟2：奥创纪元",
+      "sha256": "29dcfc3ad1ea5871af0125bdbdb333088bff74e95aa2653d979358654b93234e"
+    },
+    {
+      "id": "marvel-ant-man",
+      "language": "en",
+      "category": "漫威",
+      "title": "蚁人",
+      "sha256": "da7a19cda67f4b2e0c5de9f7a13a4e1d2dba02f3a9a81a0ae77fead1b7370602"
+    },
+    {
+      "id": "marvel-captain-america-civil-war",
+      "language": "en",
+      "category": "漫威",
+      "title": "美国队长3：内战",
+      "sha256": "3f0e0c9498efe458e95b7e56604dfc5db82fd0ce08e99c0c31b1d9d3a876429f"
+    },
+    {
+      "id": "marvel-doctor-strange",
+      "language": "en",
+      "category": "漫威",
+      "title": "奇异博士",
+      "sha256": "5a7734a0497ee9a4217c50bbbae37cebaf8f6a3861c15d416e33987b1a4116ff"
+    },
+    {
+      "id": "marvel-guardians-of-the-galaxy-vol-2",
+      "language": "en",
+      "category": "漫威",
+      "title": "银河护卫队2",
+      "sha256": "4cec9ec07f0bd385a25df7abdea20225f32fa6c91551b04f817ab8572ee956cd"
+    },
+    {
+      "id": "marvel-spider-man-homecoming",
+      "language": "en",
+      "category": "漫威",
+      "title": "蜘蛛侠：英雄归来",
+      "sha256": "0e1fbee049cedb6a402426654b32bf12746065ab52d6d6f606a557b8e60d2ab5"
+    },
+    {
+      "id": "marvel-thor-ragnarok",
+      "language": "en",
+      "category": "漫威",
+      "title": "雷神3：诸神黄昏",
+      "sha256": "8f2a1e53e2a80f7a0a7a6eedc5a0a1d76103ca6d9e7464b128a5eb7bd4bd6c09"
+    },
+    {
+      "id": "marvel-black-panther",
+      "language": "en",
+      "category": "漫威",
+      "title": "黑豹",
+      "sha256": "4ab00267703eede7d98b7b84cca4526457a0e3f3a4c2162d1046303fc10e4e58"
+    },
+    {
+      "id": "marvel-avengers-infinity-war",
+      "language": "en",
+      "category": "漫威",
+      "title": "复仇者联盟3：无限战争",
+      "sha256": "d54b84bd5917714276f73bad696324ad20d88b8eea3e1cb9b5b8dab44391d4ca"
+    },
+    {
+      "id": "marvel-ant-man-and-the-wasp",
+      "language": "en",
+      "category": "漫威",
+      "title": "蚁人2：黄蜂女现身",
+      "sha256": "9177881e8f77c733326515b4709cae4216c6b1cbf9c7aecb9bf593f962668e48"
+    },
+    {
+      "id": "marvel-captain-marvel",
+      "language": "en",
+      "category": "漫威",
+      "title": "惊奇队长",
+      "sha256": "7c644aa4a214b9567c93e48211da78902d537b3af76b22fa7be62065bf7e786f"
+    },
+    {
+      "id": "marvel-avengers-endgame",
+      "language": "en",
+      "category": "漫威",
+      "title": "复仇者联盟4：终局之战",
+      "sha256": "0b80233d6a6c4427443c40cee1c240fb408a6e4fd5b8ccb6f971178a2ca2779b"
+    },
+    {
+      "id": "marvel-spider-man-far-from-home",
+      "language": "en",
+      "category": "漫威",
+      "title": "蜘蛛侠：英雄远征",
+      "sha256": "d9f7e640664e559efea92844eee06fa3a53619cfc73307715f29e3c01318f453"
+    },
+    {
+      "id": "marvel-black-widow",
+      "language": "en",
+      "category": "漫威",
+      "title": "黑寡妇",
+      "sha256": "417e398bdca8cd70bfd445720df1f2911009c3de8dcb77b4572aedba0de76019"
+    },
+    {
+      "id": "marvel-shang-chi-and-the-legend-of-the-ten-rings",
+      "language": "en",
+      "category": "漫威",
+      "title": "尚气与十环传奇",
+      "sha256": "faf0760b12d640ffd36205dbba457fdadcc0f7e3e1962df3e5a26ddd66eab3c4"
+    },
+    {
+      "id": "marvel-eternals",
+      "language": "en",
+      "category": "漫威",
+      "title": "永恒族",
+      "sha256": "eb7dc06b1115454293092a0363576467e05b28dbc6550e0ab54051435ea8d62c"
+    },
+    {
+      "id": "marvel-spider-man-no-way-home",
+      "language": "en",
+      "category": "漫威",
+      "title": "蜘蛛侠：英雄无归",
+      "sha256": "bd2334118bcce4834b815636e3376e2f1b90836f1b4bc571be4fdd2a2a2a7d4c"
+    },
+    {
+      "id": "marvel-doctor-strange-in-the-multiverse-of-madness",
+      "language": "en",
+      "category": "漫威",
+      "title": "奇异博士2：疯狂多元宇宙",
+      "sha256": "00fbcbf3ea9e45163c72fda47bde0814e6dbaabce28678c9655438d2257be843"
+    },
+    {
+      "id": "marvel-thor-love-and-thunder",
+      "language": "en",
+      "category": "漫威",
+      "title": "雷神4：爱与雷霆",
+      "sha256": "308e4e19d9f461bf3ca6a0810cd2e75398f72bc2b1a45e51bfba662615f66019"
+    },
+    {
+      "id": "marvel-black-panther-wakanda-forever",
+      "language": "en",
+      "category": "漫威",
+      "title": "黑豹2：瓦坎达万岁",
+      "sha256": "814f79b8defc71b711c2d2bf068aac7f2e0c0cdd83e0d01486aa4a1448171022"
+    },
+    {
+      "id": "marvel-ant-man-and-the-wasp-quantumania",
+      "language": "en",
+      "category": "漫威",
+      "title": "蚁人3：量子狂潮",
+      "sha256": "3772daaf65d452f7a9448968aad422a12d79f7004fe2a9f804c9756b9006ba02"
+    },
+    {
+      "id": "marvel-guardians-of-the-galaxy-vol-3",
+      "language": "en",
+      "category": "漫威",
+      "title": "银河护卫队3",
+      "sha256": "6b4cf0304009d616de881bdfd80758c4ec11f14a84d67d654cc067d4b177aefa"
+    },
+    {
+      "id": "marvel-the-marvels",
+      "language": "en",
+      "category": "漫威",
+      "title": "惊奇队长2",
+      "sha256": "af69909203092cb7023cad253ff4e5e81e360dacd97b519bb922d51ce8a19134"
+    },
+    {
+      "id": "marvel-deadpool-and-wolverine",
+      "language": "en",
+      "category": "漫威",
+      "title": "死侍与金刚狼",
+      "sha256": "c8ad367aea0ce88e03f49fb968ebb3c17d485153e7ad28bc93fef1ac9c1edd06"
+    },
+    {
+      "id": "marvel-captain-america-brave-new-world",
+      "language": "en",
+      "category": "漫威",
+      "title": "美国队长4：勇敢新世界",
+      "sha256": "92a029aef29c6f49804871d0b5a30ce5bc8b3ce8955f9e545e00409a3cb0f0e0"
+    },
+    {
+      "id": "marvel-thunderbolts",
+      "language": "en",
+      "category": "漫威",
+      "title": "雷霆特攻队*",
+      "sha256": "22a7d2fb3f0df7907934694f9f38fa4271eb9a7fcd056c4eab7cf4e75f7a5533"
+    },
+    {
+      "id": "marvel-the-fantastic-four-first-steps",
+      "language": "en",
+      "category": "漫威",
+      "title": "神奇4侠：初露锋芒",
+      "sha256": "3034a446cf26d004b4021cda443ad85edb70a693824cadb7198180f0b4b05a98"
+    },
+    {
+      "id": "marvel-spider-man-brand-new-day",
+      "language": "en",
+      "category": "漫威",
+      "title": "蜘蛛侠：崭新之日",
+      "sha256": "3b87e15a859a4535ded26cde01ffb4f59f0d8b2915ea4ff2918842cb381c7768"
+    },
+    {
+      "id": "marvel-iron-man",
+      "language": "ja",
+      "category": "漫威",
+      "title": "钢铁侠",
+      "sha256": "280792cfc1930dc17a25b7e08c71935fd79888c62b3ad82fe041af9a29e3c1b7"
+    },
+    {
+      "id": "marvel-the-incredible-hulk",
+      "language": "ja",
+      "category": "漫威",
+      "title": "无敌浩克",
+      "sha256": "be8064bbf60985bf14052b161f159d9242c8191177a06b4960b95894842cb11c"
+    },
+    {
+      "id": "marvel-iron-man-2",
+      "language": "ja",
+      "category": "漫威",
+      "title": "钢铁侠2",
+      "sha256": "d624c75a38cc98825e0aadc2954c20ecb7d8091ea68feff1705187ebd242cd9c"
+    },
+    {
+      "id": "marvel-thor",
+      "language": "ja",
+      "category": "漫威",
+      "title": "雷神",
+      "sha256": "c38b80bfff412cbd3d34a160a48abb934a6415c97ff996575e5d3bc261131ab0"
+    },
+    {
+      "id": "marvel-captain-america-the-first-avenger",
+      "language": "ja",
+      "category": "漫威",
+      "title": "美国队长",
+      "sha256": "fb28b0450fd6e99b11a407a0aecd95c1ffbd1ed72f3806a17be9c947354d441e"
+    },
+    {
+      "id": "marvel-the-avengers",
+      "language": "ja",
+      "category": "漫威",
+      "title": "复仇者联盟",
+      "sha256": "5fc78d2d3960cd88343c4bf381d5922acb16078e00b6ef2dd5501ae3abd9cab2"
+    },
+    {
+      "id": "marvel-iron-man-3",
+      "language": "ja",
+      "category": "漫威",
+      "title": "钢铁侠3",
+      "sha256": "30ba69c75cae91b679f59be908271d68e023a808475f8e8ef451f86fb5a217d9"
+    },
+    {
+      "id": "marvel-thor-the-dark-world",
+      "language": "ja",
+      "category": "漫威",
+      "title": "雷神2：黑暗世界",
+      "sha256": "5045d0dae3b91f20a5d6ac6e2755b6e86c0b2d5ede4c9fd99205d21285aaf0cd"
+    },
+    {
+      "id": "marvel-captain-america-the-winter-soldier",
+      "language": "ja",
+      "category": "漫威",
+      "title": "美国队长2：冬日战士",
+      "sha256": "3e554b63391f58736c999b2ff2e9727192a9db4cb05b36da9bbd63ea9d09ce13"
+    },
+    {
+      "id": "marvel-guardians-of-the-galaxy",
+      "language": "ja",
+      "category": "漫威",
+      "title": "银河护卫队",
+      "sha256": "c644164e3ae668b34d3e72df9bb980ed2070464a8642f1248d0873ec93b2fa86"
+    },
+    {
+      "id": "marvel-avengers-age-of-ultron",
+      "language": "ja",
+      "category": "漫威",
+      "title": "复仇者联盟2：奥创纪元",
+      "sha256": "804189342bcd8e06ffba7463577bb4db3ba3a25118f2a0f9b4ed1747c669930d"
+    },
+    {
+      "id": "marvel-ant-man",
+      "language": "ja",
+      "category": "漫威",
+      "title": "蚁人",
+      "sha256": "7e6cae9bf87cecb31855fc4d89bf7618c4a5efa2783bbba297b1324bdb26b43f"
+    },
+    {
+      "id": "marvel-captain-america-civil-war",
+      "language": "ja",
+      "category": "漫威",
+      "title": "美国队长3：内战",
+      "sha256": "29280ecf3a9834a4315d8244806abd28721efeac9b0d81857a102ebc55049eb5"
+    },
+    {
+      "id": "marvel-doctor-strange",
+      "language": "ja",
+      "category": "漫威",
+      "title": "奇异博士",
+      "sha256": "729d6c5b2ac87f3ce241f0f211aa95bb5dd885a2a2f2b60590ccb57cbb24add9"
+    },
+    {
+      "id": "marvel-guardians-of-the-galaxy-vol-2",
+      "language": "ja",
+      "category": "漫威",
+      "title": "银河护卫队2",
+      "sha256": "004b3faf80f851bfd9df6e17d06a6f02a96e6c541dc9606514242992092b8249"
+    },
+    {
+      "id": "marvel-spider-man-homecoming",
+      "language": "ja",
+      "category": "漫威",
+      "title": "蜘蛛侠：英雄归来",
+      "sha256": "fcc7cdbd2b6352d3609835d43560adb5d25c28a8041c01e7f0a40fc8dc63f6d6"
+    },
+    {
+      "id": "marvel-thor-ragnarok",
+      "language": "ja",
+      "category": "漫威",
+      "title": "雷神3：诸神黄昏",
+      "sha256": "b0c05c9bf5059c2963ba9c75572043272a430ebdc516ed5f31b0d5253f6a893d"
+    },
+    {
+      "id": "marvel-black-panther",
+      "language": "ja",
+      "category": "漫威",
+      "title": "黑豹",
+      "sha256": "6191e3be0d698ba7d16984ae5d8cb4c55e4749bf62ca996cd1a9210ff2d4d4c2"
+    },
+    {
+      "id": "marvel-avengers-infinity-war",
+      "language": "ja",
+      "category": "漫威",
+      "title": "复仇者联盟3：无限战争",
+      "sha256": "b64ad265f4f257b8c514a20e5bfa7c8fd7888915301b311bcd12a39d0a2cf447"
+    },
+    {
+      "id": "marvel-ant-man-and-the-wasp",
+      "language": "ja",
+      "category": "漫威",
+      "title": "蚁人2：黄蜂女现身",
+      "sha256": "6a5144a49b5b54aa14de5488e88f16daf8b2eefe6378a17b72484d6b230ae74d"
+    },
+    {
+      "id": "marvel-captain-marvel",
+      "language": "ja",
+      "category": "漫威",
+      "title": "惊奇队长",
+      "sha256": "e3b29c32469707ade4388eec907d736d724b20204229d9335e88f2167cffdc2b"
+    },
+    {
+      "id": "marvel-avengers-endgame",
+      "language": "ja",
+      "category": "漫威",
+      "title": "复仇者联盟4：终局之战",
+      "sha256": "20cceff658289235a27cb96bfa3b6a55343212dbd289ef9698c6c1b31916df02"
+    },
+    {
+      "id": "marvel-spider-man-far-from-home",
+      "language": "ja",
+      "category": "漫威",
+      "title": "蜘蛛侠：英雄远征",
+      "sha256": "6ab618d89ee36fc9ca5094905ad78f7adc2619d9a68b8941bde0ba6a6467bc98"
+    },
+    {
+      "id": "marvel-black-widow",
+      "language": "ja",
+      "category": "漫威",
+      "title": "黑寡妇",
+      "sha256": "d2dfc24acb384854d049aef3cd7518098a0c3264877e43a71ed85cf960e1e9b4"
+    },
+    {
+      "id": "marvel-shang-chi-and-the-legend-of-the-ten-rings",
+      "language": "ja",
+      "category": "漫威",
+      "title": "尚气与十环传奇",
+      "sha256": "c2e4d7a188d74ba23a4365d90cb72a00d15a3dc8eaccafe23bf7de73823e19e9"
+    },
+    {
+      "id": "marvel-eternals",
+      "language": "ja",
+      "category": "漫威",
+      "title": "永恒族",
+      "sha256": "76bfd930efd2e1d572079396067a1bac1cbee87229adc280c9b92031b2a3bc42"
+    },
+    {
+      "id": "marvel-spider-man-no-way-home",
+      "language": "ja",
+      "category": "漫威",
+      "title": "蜘蛛侠：英雄无归",
+      "sha256": "c7e7d480585dff0fb6d839956ebc5a096c41338ac6dd0f50b1dea7077843510c"
+    },
+    {
+      "id": "marvel-doctor-strange-in-the-multiverse-of-madness",
+      "language": "ja",
+      "category": "漫威",
+      "title": "奇异博士2：疯狂多元宇宙",
+      "sha256": "c6555a0a5c51bdf8652f9d6588f05877b74b69cabe8b3390f85b6508b1c726ef"
+    },
+    {
+      "id": "marvel-thor-love-and-thunder",
+      "language": "ja",
+      "category": "漫威",
+      "title": "雷神4：爱与雷霆",
+      "sha256": "20c16ad055a2546ca3b33e8b538245dc82451d72e59e721f3f419c9bf3d53a10"
+    },
+    {
+      "id": "marvel-black-panther-wakanda-forever",
+      "language": "ja",
+      "category": "漫威",
+      "title": "黑豹2：瓦坎达万岁",
+      "sha256": "006d39acd142ad91487330a57f910aba414918998cad8660051729ca609d35fc"
+    },
+    {
+      "id": "marvel-ant-man-and-the-wasp-quantumania",
+      "language": "ja",
+      "category": "漫威",
+      "title": "蚁人3：量子狂潮",
+      "sha256": "cb5896fb934910cf39177a9d069017fd13016f6b52431de37d090ae55590c068"
+    },
+    {
+      "id": "marvel-guardians-of-the-galaxy-vol-3",
+      "language": "ja",
+      "category": "漫威",
+      "title": "银河护卫队3",
+      "sha256": "b92cb8e3331d6a7980626ccf9dd8a154c64e9785368193141129f1078fc72174"
+    },
+    {
+      "id": "marvel-the-marvels",
+      "language": "ja",
+      "category": "漫威",
+      "title": "惊奇队长2",
+      "sha256": "1d9c9dffd2754a7ba61f4dbd217394c826d0b1c4930bb70e8582e17d780db1fc"
+    },
+    {
+      "id": "marvel-deadpool-and-wolverine",
+      "language": "ja",
+      "category": "漫威",
+      "title": "死侍与金刚狼",
+      "sha256": "2a6dda955f866756c84b6f703476b01c3560aac5133a5e18300e9dc1db638990"
+    },
+    {
+      "id": "marvel-captain-america-brave-new-world",
+      "language": "ja",
+      "category": "漫威",
+      "title": "美国队长4：勇敢新世界",
+      "sha256": "afdc757c266cdf0f481c0c521c1faa3f488d4f637191511fe3fd9e4209015571"
+    },
+    {
+      "id": "marvel-thunderbolts",
+      "language": "ja",
+      "category": "漫威",
+      "title": "雷霆特攻队*",
+      "sha256": "559f18304410b6b9f7b552a368c54f26216ce0c363c9a858985938828c302361"
+    },
+    {
+      "id": "marvel-the-fantastic-four-first-steps",
+      "language": "ja",
+      "category": "漫威",
+      "title": "神奇4侠：初露锋芒",
+      "sha256": "9dce8d41af5a552f5a93e95de5bc48166c95287843464d174b668b9acdc1bb3f"
+    },
+    {
+      "id": "marvel-spider-man-brand-new-day",
+      "language": "ja",
+      "category": "漫威",
+      "title": "蜘蛛侠：崭新之日",
+      "sha256": "2c44679955cb9cad39d984d2b9995316ab2bcbf9e64df952001731ee32e902d5"
+    },
+    {
+      "id": "marvel-iron-man",
+      "language": "ko",
+      "category": "漫威",
+      "title": "钢铁侠",
+      "sha256": "55867d72e0ffdbb8a185afb2c6e48e6b42582541bc04f24bcb516f3ebfde6605"
+    },
+    {
+      "id": "marvel-the-incredible-hulk",
+      "language": "ko",
+      "category": "漫威",
+      "title": "无敌浩克",
+      "sha256": "e8d534238acf6582cf17d00f7ebd0bd5ae7682905eb6e1e8bd5c38721a946508"
+    },
+    {
+      "id": "marvel-iron-man-2",
+      "language": "ko",
+      "category": "漫威",
+      "title": "钢铁侠2",
+      "sha256": "ffe0289f16f4d04377faae1c086554bdc9a8fa045b6c141e22065bcfde6b6198"
+    },
+    {
+      "id": "marvel-thor",
+      "language": "ko",
+      "category": "漫威",
+      "title": "雷神",
+      "sha256": "b03256b15c012291948f5c9c38368d5c361b325e2fca47e4585283cf1a0030a5"
+    },
+    {
+      "id": "marvel-captain-america-the-first-avenger",
+      "language": "ko",
+      "category": "漫威",
+      "title": "美国队长",
+      "sha256": "aaf32a25e67e790f3909179ce404ea2f698e9a9c25edab562d00cb7b1b7e9283"
+    },
+    {
+      "id": "marvel-the-avengers",
+      "language": "ko",
+      "category": "漫威",
+      "title": "复仇者联盟",
+      "sha256": "d4b36833d9490ba5dd97dc1b5f58136369667aab6c53517d4cab31a3b5be3568"
+    },
+    {
+      "id": "marvel-iron-man-3",
+      "language": "ko",
+      "category": "漫威",
+      "title": "钢铁侠3",
+      "sha256": "c4dcef61b0d91a2638dd1ddf2cb9af3709590163d777d291679882b15d396ebf"
+    },
+    {
+      "id": "marvel-thor-the-dark-world",
+      "language": "ko",
+      "category": "漫威",
+      "title": "雷神2：黑暗世界",
+      "sha256": "f60a0178c9a9578d08b99b5fcfcd2957ff087cedf689a77a93261fac667e7c42"
+    },
+    {
+      "id": "marvel-captain-america-the-winter-soldier",
+      "language": "ko",
+      "category": "漫威",
+      "title": "美国队长2：冬日战士",
+      "sha256": "ac94ea6385d0d311b9381fb9fe102f9a6eaaa38689275fa0b4eef53127413f2a"
+    },
+    {
+      "id": "marvel-guardians-of-the-galaxy",
+      "language": "ko",
+      "category": "漫威",
+      "title": "银河护卫队",
+      "sha256": "94fcfcce88fa77c5015e6c7040b6a7568fa2e548dfa8f742a213c734dd46385c"
+    },
+    {
+      "id": "marvel-avengers-age-of-ultron",
+      "language": "ko",
+      "category": "漫威",
+      "title": "复仇者联盟2：奥创纪元",
+      "sha256": "0d8c6bf7f77432a130c6aad7cdbb3e71b71788992511d87c4db732b1723ae77a"
+    },
+    {
+      "id": "marvel-ant-man",
+      "language": "ko",
+      "category": "漫威",
+      "title": "蚁人",
+      "sha256": "69924aedfce25b6061798992244b6ee17550b0158c5a6d319c2f6310e15eca67"
+    },
+    {
+      "id": "marvel-captain-america-civil-war",
+      "language": "ko",
+      "category": "漫威",
+      "title": "美国队长3：内战",
+      "sha256": "c689a577e1e0f3e0ad23391a6f37a5a1225897934ed908350850a23cf8c95495"
+    },
+    {
+      "id": "marvel-doctor-strange",
+      "language": "ko",
+      "category": "漫威",
+      "title": "奇异博士",
+      "sha256": "c1b4a82b35b2f87e0a63fd206091db6c8b5198a6119ea8f31fae8f5c93acee6a"
+    },
+    {
+      "id": "marvel-guardians-of-the-galaxy-vol-2",
+      "language": "ko",
+      "category": "漫威",
+      "title": "银河护卫队2",
+      "sha256": "1d9e0778fdc3d27ebb9f4f142272e5c072355c803f19c6e9517b6d5c8354e352"
+    },
+    {
+      "id": "marvel-spider-man-homecoming",
+      "language": "ko",
+      "category": "漫威",
+      "title": "蜘蛛侠：英雄归来",
+      "sha256": "f44abc6946a0049b605f2693c948a985c305631a8d43bb68912b3db2f8c1ebb4"
+    },
+    {
+      "id": "marvel-thor-ragnarok",
+      "language": "ko",
+      "category": "漫威",
+      "title": "雷神3：诸神黄昏",
+      "sha256": "fcb2e5aad8914a587311ee242faa290987772751dc0c1dd9c5febcd29945e77a"
+    },
+    {
+      "id": "marvel-black-panther",
+      "language": "ko",
+      "category": "漫威",
+      "title": "黑豹",
+      "sha256": "8d2403448b42b1ae6e68d2add0e89e1bd151e5bd61c301e4cb79368818c34718"
+    },
+    {
+      "id": "marvel-avengers-infinity-war",
+      "language": "ko",
+      "category": "漫威",
+      "title": "复仇者联盟3：无限战争",
+      "sha256": "b9607b801c1544214d4177aa13ca246ba2b8343b590c3946ad16bb412d9291d9"
+    },
+    {
+      "id": "marvel-ant-man-and-the-wasp",
+      "language": "ko",
+      "category": "漫威",
+      "title": "蚁人2：黄蜂女现身",
+      "sha256": "c5ffb5fcf45103edd7cc0913e01e895c9825797711e1eb140145d815ec8202ae"
+    },
+    {
+      "id": "marvel-captain-marvel",
+      "language": "ko",
+      "category": "漫威",
+      "title": "惊奇队长",
+      "sha256": "f84f16a19fe520ab0cedd84303f1378bab5106dac19f1a5685e92f86536c0c0f"
+    },
+    {
+      "id": "marvel-avengers-endgame",
+      "language": "ko",
+      "category": "漫威",
+      "title": "复仇者联盟4：终局之战",
+      "sha256": "8f19263328beb13e82ac6e1b5ed21faa8b612fb56ff9f065501600eea64b49b0"
+    },
+    {
+      "id": "marvel-spider-man-far-from-home",
+      "language": "ko",
+      "category": "漫威",
+      "title": "蜘蛛侠：英雄远征",
+      "sha256": "e1bc81d63203193aaced293a0f36519badb3bb18f3480bf3ae0fc51706a05cbe"
+    },
+    {
+      "id": "marvel-black-widow",
+      "language": "ko",
+      "category": "漫威",
+      "title": "黑寡妇",
+      "sha256": "0d2f8ab1ce9abc2d727cc0d25c99346fbe865967be02101f5f9facfdf31ce5c4"
+    },
+    {
+      "id": "marvel-shang-chi-and-the-legend-of-the-ten-rings",
+      "language": "ko",
+      "category": "漫威",
+      "title": "尚气与十环传奇",
+      "sha256": "7a933548a6c21df27b29a4ab81051b34a8a6451d1dfb3d6c5ca8c6ea1bb4b299"
+    },
+    {
+      "id": "marvel-eternals",
+      "language": "ko",
+      "category": "漫威",
+      "title": "永恒族",
+      "sha256": "2596371d72c5f048ac5c91c6f40a54d545f3ee0fc6969a321962527405ace3cc"
+    },
+    {
+      "id": "marvel-spider-man-no-way-home",
+      "language": "ko",
+      "category": "漫威",
+      "title": "蜘蛛侠：英雄无归",
+      "sha256": "6bbe8b7fbd0156255723223f532abed3a0973dfde961b6049f471ad264f0961a"
+    },
+    {
+      "id": "marvel-doctor-strange-in-the-multiverse-of-madness",
+      "language": "ko",
+      "category": "漫威",
+      "title": "奇异博士2：疯狂多元宇宙",
+      "sha256": "a50739fc0a676a7f691fb17d5eaef21a1100e4d7f597119991ec7c4953aba5be"
+    },
+    {
+      "id": "marvel-thor-love-and-thunder",
+      "language": "ko",
+      "category": "漫威",
+      "title": "雷神4：爱与雷霆",
+      "sha256": "ddedb7871649ac5313b0b07b45c72d2502f2787aec67e9276b72f8bd5dd4415d"
+    },
+    {
+      "id": "marvel-black-panther-wakanda-forever",
+      "language": "ko",
+      "category": "漫威",
+      "title": "黑豹2：瓦坎达万岁",
+      "sha256": "ae91242027f122b85ee2b4e2fd9b7031dbf4a69f99caab3524be23be5ad258d4"
+    },
+    {
+      "id": "marvel-ant-man-and-the-wasp-quantumania",
+      "language": "ko",
+      "category": "漫威",
+      "title": "蚁人3：量子狂潮",
+      "sha256": "b0d1d2aa8da91419a987082c8c5bf0326b6b5e4af4af2eacdd5064e6764dd541"
+    },
+    {
+      "id": "marvel-guardians-of-the-galaxy-vol-3",
+      "language": "ko",
+      "category": "漫威",
+      "title": "银河护卫队3",
+      "sha256": "7b647d532b93920b4c2c685f7035e5180418f42056735a91409259b484dde0bc"
+    },
+    {
+      "id": "marvel-the-marvels",
+      "language": "ko",
+      "category": "漫威",
+      "title": "惊奇队长2",
+      "sha256": "3a603c2a2fc0f3057a4cf1e88395077b26ef53804c085ba2b7c37d9364bff2a7"
+    },
+    {
+      "id": "marvel-deadpool-and-wolverine",
+      "language": "ko",
+      "category": "漫威",
+      "title": "死侍与金刚狼",
+      "sha256": "d208f3618ee00ed80be2c65e3406c9377c9d6ee964ca30edd7c52372d38a65e2"
+    },
+    {
+      "id": "marvel-captain-america-brave-new-world",
+      "language": "ko",
+      "category": "漫威",
+      "title": "美国队长4：勇敢新世界",
+      "sha256": "ebd0bbe69dbf5232f577b99fb4d6c45cddacf36f6b3698fbb0213e923665ebd4"
+    },
+    {
+      "id": "marvel-thunderbolts",
+      "language": "ko",
+      "category": "漫威",
+      "title": "雷霆特攻队*",
+      "sha256": "98a027949729fb729337f83c3f72f2132ffe66fb043c2f7af495285bacf3f254"
+    },
+    {
+      "id": "marvel-the-fantastic-four-first-steps",
+      "language": "ko",
+      "category": "漫威",
+      "title": "神奇4侠：初露锋芒",
+      "sha256": "1455866eaf818eadedaa0e07dc6516b08d50eddfe0f7fc3fac607f9410f3ccd2"
+    },
+    {
+      "id": "marvel-spider-man-brand-new-day",
+      "language": "ko",
+      "category": "漫威",
+      "title": "蜘蛛侠：崭新之日",
+      "sha256": "e0700c052bf0d679727d0c88f024aafab5b54af96e26eabd7333e502c2620bbd"
     }
   ]
 }

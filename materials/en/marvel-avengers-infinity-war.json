@@ -1,0 +1,6803 @@
+{
+  "language": "en",
+  "category": "漫威",
+  "items": [
+    {
+      "title": "复仇者联盟3：无限战争",
+      "lines": [
+        {
+          "text": "This is the Asgardian refugee vessel Statesman. ",
+          "translation": "这里是阿斯加德难民船 要员号"
+        },
+        {
+          "text": "We are under assault. ",
+          "translation": "我们遭遇了袭击"
+        },
+        {
+          "text": "I repeat, we are under assault. ",
+          "translation": "我重复 我们遭遇了袭击"
+        },
+        {
+          "text": "The engines are dead, life support failing. ",
+          "translation": "引擎熄火 生命保障系统濒临崩溃"
+        },
+        {
+          "text": "Requesting aid from any vessel within range. ",
+          "translation": "请求附近飞船支援"
+        },
+        {
+          "text": "We are 22 jump points out of Asgard. ",
+          "translation": "我们距阿斯加德22个跳跃点"
+        },
+        {
+          "text": "Our crew is made up of Asgardian families.",
+          "translation": "船上人员均是阿斯加德家庭"
+        },
+        {
+          "text": "We have very few soldiers here. ",
+          "translation": "这里的士兵很少"
+        },
+        {
+          "text": "This is not a warcraft. ",
+          "translation": "这并非战舰"
+        },
+        {
+          "text": "I repeat, this is not a warcraft. ",
+          "translation": "我重复 这并非战舰"
+        },
+        {
+          "text": "Hear me and rejoice. ",
+          "translation": "听我说 你们应当开心"
+        },
+        {
+          "text": "You have had the privilege ",
+          "translation": "你们有幸"
+        },
+        {
+          "text": "of being saved by the Great Titan. ",
+          "translation": "被伟大泰坦所拯救"
+        },
+        {
+          "text": "You may think this is suffering. ",
+          "translation": "你们或许觉得这是苦难"
+        },
+        {
+          "text": "No. ",
+          "translation": "不是的"
+        },
+        {
+          "text": "It is salvation. ",
+          "translation": "这是拯救"
+        },
+        {
+          "text": "Universal scales tip toward balance ",
+          "translation": "因为你们的牺牲"
+        },
+        {
+          "text": "because of your sacrifice. ",
+          "translation": "宇宙的天平又平衡了一些"
+        },
+        {
+          "text": "Smile.",
+          "translation": "笑笑吧"
+        },
+        {
+          "text": "For even in death, ",
+          "translation": "即便是死了"
+        },
+        {
+          "text": "you have become Children of Thanos. ",
+          "translation": "你们也成为了灭霸的孩子"
+        },
+        {
+          "text": "I know what it's like to lose. ",
+          "translation": "我懂得失败的感觉"
+        },
+        {
+          "text": "To feel so desperately that you're right... ",
+          "translation": "明明深切地知道你是对的"
+        },
+        {
+          "text": "yet to fail, nonetheless. ",
+          "translation": "却还是失败了"
+        },
+        {
+          "text": "It's frightening. ",
+          "translation": "是很可怕"
+        },
+        {
+          "text": "Turns the legs to jelly. ",
+          "translation": "让人的腿发软"
+        },
+        {
+          "text": "But I ask you, to what end? ",
+          "translation": "但我问你 这又何必"
+        },
+        {
+          "text": "Dread it, run from it... ",
+          "translation": "害怕 逃避"
+        },
+        {
+          "text": "destiny arrives all the same.",
+          "translation": "命运总会到来"
+        },
+        {
+          "text": "And now, it's here. ",
+          "translation": "现在 它来了"
+        },
+        {
+          "text": "Or should I say... ",
+          "translation": "或者我该说"
+        },
+        {
+          "text": "I am. ",
+          "translation": "我来了"
+        },
+        {
+          "text": "You talk too much. ",
+          "translation": "你话太多了"
+        },
+        {
+          "text": "The Tesseract. ",
+          "translation": "宇宙魔方"
+        },
+        {
+          "text": "Or your brother's head. ",
+          "translation": "换你哥哥的脑袋"
+        },
+        {
+          "text": "I assume you have a preference. ",
+          "translation": "你应该有所取舍吧"
+        },
+        {
+          "text": "Oh, I do. ",
+          "translation": "当然"
+        },
+        {
+          "text": "Kill away. ",
+          "translation": "杀了他吧"
+        },
+        {
+          "text": "All right, stop! ",
+          "translation": "好吧 住手"
+        },
+        {
+          "text": "We don't have the Tesseract. ",
+          "translation": "宇宙魔方不在我们这儿"
+        },
+        {
+          "text": "It was destroyed on Asgard.",
+          "translation": "它在阿斯加德上被毁了"
+        },
+        {
+          "text": "You really are the worst brother. ",
+          "translation": "你真是最差劲的弟弟"
+        },
+        {
+          "text": "I assure you, brother... ",
+          "translation": "我向你保证 哥哥"
+        },
+        {
+          "text": "the sun will shine on us again. ",
+          "translation": "我们还会时来运转的"
+        },
+        {
+          "text": "Your optimism is misplaced, Asgardian. ",
+          "translation": "你的乐观用错了地方 阿斯加德人"
+        },
+        {
+          "text": "Well, for one thing, I'm not Asgardian. ",
+          "translation": "首先 我不是阿斯加德人"
+        },
+        {
+          "text": "And for another... ",
+          "translation": "另外"
+        },
+        {
+          "text": "we have a Hulk. ",
+          "translation": "我们有绿巨人"
+        },
+        {
+          "text": "Let him have his fun. ",
+          "translation": "让他玩吧"
+        },
+        {
+          "text": "Allfathers... ",
+          "translation": "众神之父"
+        },
+        {
+          "text": "let the dark magic flow through me one last... ",
+          "translation": "让黑暗魔法最后一次"
+        },
+        {
+          "text": "time.",
+          "translation": "流过我"
+        },
+        {
+          "text": "That was a mistake. ",
+          "translation": "那是个错误"
+        },
+        {
+          "text": "No! ",
+          "translation": "不"
+        },
+        {
+          "text": "You're going to die for that. ",
+          "translation": "我会要你偿命的"
+        },
+        {
+          "text": "My humble personage... ",
+          "translation": "卑微的我"
+        },
+        {
+          "text": "bows before your grandeur. ",
+          "translation": "向您的伟大臣服"
+        },
+        {
+          "text": "No other being has ever had the might... ",
+          "translation": "从没有过什么人 如此强大"
+        },
+        {
+          "text": "nay, the nobility... ",
+          "translation": "如此崇高"
+        },
+        {
+          "text": "to wield not one, but two Infinity Stones. ",
+          "translation": "能够操控不仅一枚 而是两枚无限宝石的力量"
+        },
+        {
+          "text": "The universe lies within your grasp. ",
+          "translation": "宇宙已经唾手可得"
+        },
+        {
+          "text": "There are two more stones on Earth.",
+          "translation": "地球上还有两颗"
+        },
+        {
+          "text": "Find them, my children, and bring them to me on Titan. ",
+          "translation": "找到它们 我的孩子 带去泰坦星上给我"
+        },
+        {
+          "text": "Father, we will not fail you. ",
+          "translation": "父亲 我们不会辜负你的"
+        },
+        {
+          "text": "If I might interject. ",
+          "translation": "容我插嘴"
+        },
+        {
+          "text": "If you're going to Earth, you might want a guide. ",
+          "translation": "如果你们要去地球 你们或许需要向导"
+        },
+        {
+          "text": "I do have a bit of experience in that arena. ",
+          "translation": "我在这方面还有点经验"
+        },
+        {
+          "text": "If you consider failure experience. ",
+          "translation": "如果你认为失败也算经验的话"
+        },
+        {
+          "text": "I consider experience experience. ",
+          "translation": "我认为经验就是经验"
+        },
+        {
+          "text": "Almighty Thanos...",
+          "translation": "全能的灭霸"
+        },
+        {
+          "text": "I, Loki, prince of Asgard... ",
+          "translation": "我 洛基 阿斯加德王子"
+        },
+        {
+          "text": "Odinson... ",
+          "translation": "奥丁森"
+        },
+        {
+          "text": "the rightful king of Jotunheim... ",
+          "translation": "约顿海姆的合法国王"
+        },
+        {
+          "text": "god of mischief... ",
+          "translation": "恶作剧之神"
+        },
+        {
+          "text": "do hereby pledge to you... ",
+          "translation": "在此向你宣誓"
+        },
+        {
+          "text": "my undying fidelity. ",
+          "translation": "不死的忠诚"
+        },
+        {
+          "text": "Undying? ",
+          "translation": "不死"
+        },
+        {
+          "text": "You should choose your words more carefully. ",
+          "translation": "你措辞该更小心点的"
+        },
+        {
+          "text": "You... ",
+          "translation": "你"
+        },
+        {
+          "text": "will never be... ",
+          "translation": "永远不会成为"
+        },
+        {
+          "text": "a god. ",
+          "translation": "神"
+        },
+        {
+          "text": "No!",
+          "translation": "不"
+        },
+        {
+          "text": "No resurrections this time. ",
+          "translation": "这次别想复活了"
+        },
+        {
+          "text": "No. Loki. ",
+          "translation": "不 洛基"
+        },
+        {
+          "text": "Seriously, you don't have any money? ",
+          "translation": "你真的一点钱都没有吗"
+        },
+        {
+          "text": "Attachment to the material is detachment from the spiritual. ",
+          "translation": "对物质的依恋 就是与精神的断层"
+        },
+        {
+          "text": "I'll tell the guys at the deli. ",
+          "translation": "我会把这话告诉熟食店的人的"
+        },
+        {
+          "text": "Maybe they'll make you a metaphysical ham on rye. ",
+          "translation": "或许他们能给你做个形而上的黑面包火腿三明治"
+        },
+        {
+          "text": "Wait, wait, wait. I think I have 200. ",
+          "translation": "等等 我好像有两百"
+        },
+        {
+          "text": "Dollars? ",
+          "translation": "美元吗"
+        },
+        {
+          "text": "- Rupees. - Which is?",
+          "translation": "-卢比 -那是多少"
+        },
+        {
+          "text": "Buck and a half. ",
+          "translation": "1.5美元"
+        },
+        {
+          "text": "What do you want? ",
+          "translation": "你想要什么"
+        },
+        {
+          "text": "I wouldn't say no to a tuna melt. ",
+          "translation": "金枪鱼三明治倒是不错"
+        },
+        {
+          "text": "Thanos is coming. ",
+          "translation": "灭霸要来了"
+        },
+        {
+          "text": "He's coming. ",
+          "translation": "他要来了"
+        },
+        {
+          "text": "Who? ",
+          "translation": "谁"
+        },
+        {
+          "text": "Slow down, slow down. ",
+          "translation": "慢点 慢点"
+        },
+        {
+          "text": "- I'll spell it out for you. - You're totally rambling. ",
+          "translation": "-我解释给你听 -你在说胡话呢"
+        },
+        {
+          "text": "- No, I'm not. - You lost me. ",
+          "translation": "-没有啦 -我没听懂"
+        },
+        {
+          "text": "Look, you know how you're having a dream, ",
+          "translation": "你知道那种 做梦的时候"
+        },
+        {
+          "text": "and in the dream you gotta pee.",
+          "translation": "觉得要上厕所的感觉吧"
+        },
+        {
+          "text": "- Yeah. - Okay. ",
+          "translation": "-嗯 -好"
+        },
+        {
+          "text": "And then you're like, \"Oh, my God. ",
+          "translation": "然后你会发现 \"天呐"
+        },
+        {
+          "text": "\"There's no bathrooms. What am I gonna do? ",
+          "translation": "怎么到处都没厕所 怎么办啊"
+        },
+        {
+          "text": "- \"Oh, someone's watching.\" - Right. ",
+          "translation": "-有人在看啊\" -是啊"
+        },
+        {
+          "text": "- \"Oh, I'm gonna go in my pants.\" - And then you wake up ",
+          "translation": "-\"我要尿裤子了\" -然后你醒过来"
+        },
+        {
+          "text": "and in real life you actually have to pee. ",
+          "translation": "发现你其实是真想尿尿"
+        },
+        {
+          "text": "- Yes. - Yeah. ",
+          "translation": "-没错 -嗯"
+        },
+        {
+          "text": "- Okay. - Everybody has that.",
+          "translation": "-好 -每个人都做这种梦"
+        },
+        {
+          "text": "Right, that's the point I'm trying to make. ",
+          "translation": "是啊 这就是我想说的"
+        },
+        {
+          "text": "Apropos of that, last night I dreamt we had a kid. ",
+          "translation": "关于这一点 昨晚 我梦到我们生了个孩子"
+        },
+        {
+          "text": "It was so real. ",
+          "translation": "感觉可真了"
+        },
+        {
+          "text": "We named him after your eccentric uncle. ",
+          "translation": "我们还以一个奇怪的叔叔给他起了名"
+        },
+        {
+          "text": "Uh, what was his name? ",
+          "translation": "他叫什么来着"
+        },
+        {
+          "text": "- Right. - Morgan! Morgan. ",
+          "translation": "-哦 -摩根 摩根"
+        },
+        {
+          "text": "- So you woke up... - Naturally. ",
+          "translation": "-于是你醒来 -当然了"
+        },
+        {
+          "text": "...and thought that we were... ",
+          "translation": "觉得我们..."
+        },
+        {
+          "text": "- Expecting. - Yeah. ",
+          "translation": "-要有了 -嗯"
+        },
+        {
+          "text": "- Yes? - No.",
+          "translation": "-有吗 -没有"
+        },
+        {
+          "text": "I had a dream about it. It was so real. ",
+          "translation": "我梦到了 可真了"
+        },
+        {
+          "text": "If you wanted to have a kid... ",
+          "translation": "如果你想要孩子"
+        },
+        {
+          "text": "you wouldn't have done that. ",
+          "translation": "你就不会这么做了"
+        },
+        {
+          "text": "I'm glad you brought this up, 'cause it's nothing. ",
+          "translation": "我很高兴你提到了这个 因为这没什么"
+        },
+        {
+          "text": "It's just a housing unit for nanoparticles. ",
+          "translation": "就是纳米粒子的储存器"
+        },
+        {
+          "text": "You're not helping your case, okay? ",
+          "translation": "这话是帮倒忙"
+        },
+        {
+          "text": "No, this is detachable. It's not a... ",
+          "translation": "不 这是能拆掉的"
+        },
+        {
+          "text": "You don't need that.",
+          "translation": "你不需要它"
+        },
+        {
+          "text": "I know, I had the surgery. ",
+          "translation": "我知道 我做了手术"
+        },
+        {
+          "text": "I'm just trying to protect us... ",
+          "translation": "我就是想保护我们"
+        },
+        {
+          "text": "and future usses and that's it. ",
+          "translation": "还有未来更多的我们什么的"
+        },
+        {
+          "text": "Just in case there's a monster in the closet. ",
+          "translation": "以防衣橱里藏了怪物"
+        },
+        {
+          "text": "- Instead of, you know... - Shirts. ",
+          "translation": "-而不是 -衬衫"
+        },
+        {
+          "text": "You know me so well. ",
+          "translation": "你好了解我"
+        },
+        {
+          "text": "- God. - You finish all my sentences. ",
+          "translation": "-天呐 -你还能接我的话"
+        },
+        {
+          "text": "You should have shirts in your closet. ",
+          "translation": "你的衣橱里该放衬衣"
+        },
+        {
+          "text": "Yeah.",
+          "translation": "是啊"
+        },
+        {
+          "text": "You know what there should be? No more surprises. ",
+          "translation": "知道该有什么吗 再不制造意外了"
+        },
+        {
+          "text": "We're gonna have a nice dinner tonight. ",
+          "translation": "我们今晚好好吃顿晚饭"
+        },
+        {
+          "text": "Show off this Harry Winston. ",
+          "translation": "炫耀下这枚海瑞温斯顿的钻戒"
+        },
+        {
+          "text": "Right? And we should have no more surprises. Ever. ",
+          "translation": "是吧 今后再不制造什么意外了"
+        },
+        {
+          "text": "I should promise you. ",
+          "translation": "我要向你保证"
+        },
+        {
+          "text": "- Yes. - I will. ",
+          "translation": "-好 -真的"
+        },
+        {
+          "text": "Thank you. ",
+          "translation": "谢谢"
+        },
+        {
+          "text": "Tony Stark. ",
+          "translation": "托尼·斯塔克"
+        },
+        {
+          "text": "I'm Doctor Stephen Strange. I need you to come with me.",
+          "translation": "我是斯蒂芬·斯特兰奇博士 我需要你跟我来"
+        },
+        {
+          "text": "Oh, uh, congratulations on the wedding, by the way. ",
+          "translation": "恭喜你们要结婚了"
+        },
+        {
+          "text": "I'm sorry, you giving out tickets to something? ",
+          "translation": "抱歉 你是卖票的吗"
+        },
+        {
+          "text": "We need your help. ",
+          "translation": "我们需要你帮忙"
+        },
+        {
+          "text": "It's not overselling it to say that ",
+          "translation": "可以不夸张地说"
+        },
+        {
+          "text": "the fate of the universe is at stake. ",
+          "translation": "这事关全宇宙的命运"
+        },
+        {
+          "text": "And who's \"we\"? ",
+          "translation": "\"我们\"是谁"
+        },
+        {
+          "text": "Hey, Tony. ",
+          "translation": "托尼"
+        },
+        {
+          "text": "Bruce. ",
+          "translation": "布鲁斯"
+        },
+        {
+          "text": "Pepper. ",
+          "translation": "派珀"
+        },
+        {
+          "text": "You okay? ",
+          "translation": "你没事吧"
+        },
+        {
+          "text": "At the dawn of the universe, ",
+          "translation": "宇宙之初"
+        },
+        {
+          "text": "there was nothing. Then...",
+          "translation": "是一片虚无 然后..."
+        },
+        {
+          "text": "The Big Bang sent six elemental crystals... ",
+          "translation": "大爆炸把六颗元素水晶"
+        },
+        {
+          "text": "hurtling across the virgin universe. ",
+          "translation": "抛到了新宇宙的深处"
+        },
+        {
+          "text": "These Infinity Stones ",
+          "translation": "这些无限宝石"
+        },
+        {
+          "text": "each control an essential aspect of existence. ",
+          "translation": "每一颗都控制一种存在的基本方面"
+        },
+        {
+          "text": "Space. ",
+          "translation": "空间"
+        },
+        {
+          "text": "Reality. ",
+          "translation": "现实"
+        },
+        {
+          "text": "Power. ",
+          "translation": "力量"
+        },
+        {
+          "text": "Soul. ",
+          "translation": "灵魂"
+        },
+        {
+          "text": "Mind. ",
+          "translation": "心灵"
+        },
+        {
+          "text": "And Time. ",
+          "translation": "还有时间"
+        },
+        {
+          "text": "Tell me his name again. ",
+          "translation": "再跟我说一遍他的名字"
+        },
+        {
+          "text": "Thanos.",
+          "translation": "灭霸"
+        },
+        {
+          "text": "He's a plague, Tony. ",
+          "translation": "他就像瘟疫 托尼"
+        },
+        {
+          "text": "He invades planets. He takes what he wants. ",
+          "translation": "他入侵星球 肆意夺取"
+        },
+        {
+          "text": "He wipes out half the population. ",
+          "translation": "抹去半数人口"
+        },
+        {
+          "text": "He sent Loki. ",
+          "translation": "当初是他派洛基来的"
+        },
+        {
+          "text": "The attack on New York, that's him. ",
+          "translation": "纽约的袭击 是他搞的鬼"
+        },
+        {
+          "text": "This is it. ",
+          "translation": "决战来了"
+        },
+        {
+          "text": "What's our timeline? ",
+          "translation": "我们还有多少时间"
+        },
+        {
+          "text": "No telling. He has the Power and Space Stones. ",
+          "translation": "不知道 他拿到了力量和空间宝石"
+        },
+        {
+          "text": "That already makes him the strongest creature in the whole universe.",
+          "translation": "这已经使他成为全宇宙最有威力的人了"
+        },
+        {
+          "text": "If he gets his hands on all six stones, Tony... ",
+          "translation": "如果他拿到全部六颗宝石 托尼"
+        },
+        {
+          "text": "He could destroy life on a scale hitherto undreamt of. ",
+          "translation": "他能以此前无法想象的方式毁灭生命"
+        },
+        {
+          "text": "Did you seriously just say \"hitherto undreamt of\"? ",
+          "translation": "你刚刚真的说了\"此前无法想象\"吗"
+        },
+        {
+          "text": "Are you seriously leaning on the Cauldron of the Cosmos? ",
+          "translation": "你真的要倚在宇宙大锅上吗"
+        },
+        {
+          "text": "Is that what it is? ",
+          "translation": "是叫这个吗"
+        },
+        {
+          "text": "I'm going to allow that. ",
+          "translation": "我就不跟你计较了"
+        },
+        {
+          "text": "If Thanos needs all six,",
+          "translation": "如果灭霸需要全部六颗"
+        },
+        {
+          "text": "why don't we just stick this one down a garbage disposal? ",
+          "translation": "那我们何不毁了这颗"
+        },
+        {
+          "text": "No can do. ",
+          "translation": "不行"
+        },
+        {
+          "text": "We swore an oath to protect the Time Stone with our lives. ",
+          "translation": "我们曾起誓要以性命维护时间宝石"
+        },
+        {
+          "text": "And I swore off dairy... ",
+          "translation": "我还曾起誓要戒掉乳制品"
+        },
+        {
+          "text": "but then Ben & Jerry's named a flavor after me. ",
+          "translation": "但班杰瑞以我命名了一种冰淇淋口味"
+        },
+        {
+          "text": "- Stark Raving Hazelnuts. - Not bad. ",
+          "translation": "-斯塔克狂热榛仁 -不赖啊"
+        },
+        {
+          "text": "A bit chalky. ",
+          "translation": "有点牙碜"
+        },
+        {
+          "text": "A Hunk of Hulk of Burning Fudge is our favorite.",
+          "translation": "我最喜欢大块绿巨人热巧克力"
+        },
+        {
+          "text": "- That's a thing? - Whatever. ",
+          "translation": "-有这玩意吗 -不重要"
+        },
+        {
+          "text": "Point is, things change. ",
+          "translation": "重点是 情况会变"
+        },
+        {
+          "text": "Our oath to protect the Time Stone cannot change. ",
+          "translation": "我们保护时间宝石的誓言不能改变"
+        },
+        {
+          "text": "And this stone may be the best chance we have against Thanos. ",
+          "translation": "这颗宝石可能是我们对抗灭霸的最佳机会了"
+        },
+        {
+          "text": "Yeah, so conversely, ",
+          "translation": "那么反过来"
+        },
+        {
+          "text": "it may also be his best chance against us. ",
+          "translation": "也可能是他对付我们的最佳机会"
+        },
+        {
+          "text": "Well, if we don't do our jobs. ",
+          "translation": "如果我们不能尽职的话"
+        },
+        {
+          "text": "What is your job exactly?",
+          "translation": "你的职责究竟是什么"
+        },
+        {
+          "text": "Besides making balloon animals. ",
+          "translation": "除了捏气球动物"
+        },
+        {
+          "text": "Protecting your reality, douchebag. ",
+          "translation": "保护你的现实 混球"
+        },
+        {
+          "text": "Okay, guys. Could we table this discussion right now? ",
+          "translation": "好了 各位 我们能先别吵吗"
+        },
+        {
+          "text": "The fact is we have this stone. ",
+          "translation": "事实就是 我们有这颗宝石"
+        },
+        {
+          "text": "We know where it is. ",
+          "translation": "我们知道它在哪"
+        },
+        {
+          "text": "Vision is out there somewhere with the Mind Stone... ",
+          "translation": "幻视还带着心灵宝石不知道人在何处呢"
+        },
+        {
+          "text": "and we have to find him now. ",
+          "translation": "我们得马上找到他"
+        },
+        {
+          "text": "Yeah, that's the thing. ",
+          "translation": "问题就在这里"
+        },
+        {
+          "text": "What do you mean?",
+          "translation": "什么意思"
+        },
+        {
+          "text": "Two weeks ago, Vision turned off his transponder. ",
+          "translation": "两周前 幻视关闭了他的应答机"
+        },
+        {
+          "text": "He's offline. ",
+          "translation": "他下线了"
+        },
+        {
+          "text": "- What? - Yeah. ",
+          "translation": "-什么 -嗯"
+        },
+        {
+          "text": "Tony, you lost another super-bot? ",
+          "translation": "托尼 你又弄丢一个超级机器人"
+        },
+        {
+          "text": "I didn't lose him. He's more than that. He's evolving. ",
+          "translation": "我没弄丢他 他没那么简单了 他在进化"
+        },
+        {
+          "text": "Who could find Vision then? ",
+          "translation": "那谁能找到幻视"
+        },
+        {
+          "text": "Shit. ",
+          "translation": "该死"
+        },
+        {
+          "text": "Probably Steve Rogers. ",
+          "translation": "史蒂夫·罗杰斯或许能"
+        },
+        {
+          "text": "Oh, great. ",
+          "translation": "太好了"
+        },
+        {
+          "text": "Maybe. ",
+          "translation": "或许吧"
+        },
+        {
+          "text": "But... ",
+          "translation": "但是"
+        },
+        {
+          "text": "Call him.",
+          "translation": "打给他"
+        },
+        {
+          "text": "It's not that easy. ",
+          "translation": "没那么简单"
+        },
+        {
+          "text": "God, we haven't caught up in a spell, have we? ",
+          "translation": "天呐 我们真是好久没联络了 是吧"
+        },
+        {
+          "text": "No. ",
+          "translation": "是啊"
+        },
+        {
+          "text": "The Avengers broke up. We're toast. ",
+          "translation": "复仇者联盟解散了 我们完了"
+        },
+        {
+          "text": "Broke up? ",
+          "translation": "解散了"
+        },
+        {
+          "text": "Like a band? Like... Like the Beatles? ",
+          "translation": "像乐队那样吗 像披头士那样吗"
+        },
+        {
+          "text": "Cap and I fell out hard. ",
+          "translation": "队长和我闹得很僵"
+        },
+        {
+          "text": "We're not on speaking terms. ",
+          "translation": "我们现在不说话了"
+        },
+        {
+          "text": "Tony, listen to me. ",
+          "translation": "托尼 听我说"
+        },
+        {
+          "text": "Thor's gone. ",
+          "translation": "托尔死了"
+        },
+        {
+          "text": "Thanos is coming.",
+          "translation": "灭霸要来了"
+        },
+        {
+          "text": "It doesn't matter who you're talking to or not. ",
+          "translation": "你跟不跟谁说话都无所谓了"
+        },
+        {
+          "text": "Flip phone. ",
+          "translation": "翻盖手机"
+        },
+        {
+          "text": "Say, Doc, you wouldn't happen to be moving your hair, would ya? ",
+          "translation": "博士 你是在自己动头发吗"
+        },
+        {
+          "text": "Not at the moment, no. ",
+          "translation": "现在没有"
+        },
+        {
+          "text": "You okay? ",
+          "translation": "你没事吧"
+        },
+        {
+          "text": "- Help him! - Banner! ",
+          "translation": "-帮帮他 -班纳"
+        },
+        {
+          "text": "- Wong! Look alive! - Go, go! We got it! ",
+          "translation": "-王 精神点 -去吧 我们能行"
+        },
+        {
+          "text": "Friday, what am I looking at? ",
+          "translation": "星期五 什么情况"
+        },
+        {
+          "text": "Not sure. I'm working on it.",
+          "translation": "不确定 我还在查看"
+        },
+        {
+          "text": "You might wanna put that Time Stone ",
+          "translation": "你最好把时间宝石"
+        },
+        {
+          "text": "in your back pocket, Doc! ",
+          "translation": "塞后兜里 博士"
+        },
+        {
+          "text": "Might wanna use it. ",
+          "translation": "还是用它更好"
+        },
+        {
+          "text": "Ned, hey. I need you to cause a distraction. ",
+          "translation": "内德 我需要你分散大家的注意"
+        },
+        {
+          "text": "Holy shit. ",
+          "translation": "我去"
+        },
+        {
+          "text": "We're all gonna die! ",
+          "translation": "我们都要死了"
+        },
+        {
+          "text": "There's a spaceship! ",
+          "translation": "那里有架飞船"
+        },
+        {
+          "text": "- What's going on? - Oh, my God! ",
+          "translation": "-怎么回事啊 -天呐"
+        },
+        {
+          "text": "What's the matter with you kids? ",
+          "translation": "你们这些孩子怎么回事"
+        },
+        {
+          "text": "You never seen a spaceship before?",
+          "translation": "没见过宇宙飞船啊"
+        },
+        {
+          "text": "Friday, evac anyone south of 43rd Street. ",
+          "translation": "星期五 疏散43街以南的群众"
+        },
+        {
+          "text": "Notify first responders. ",
+          "translation": "通知应急人员"
+        },
+        {
+          "text": "Will do. ",
+          "translation": "好"
+        },
+        {
+          "text": "Hear me and rejoice. ",
+          "translation": "听我说 你们应当开心"
+        },
+        {
+          "text": "You are about to die ",
+          "translation": "你们即将死在"
+        },
+        {
+          "text": "at the hands of the Children of Thanos. ",
+          "translation": "灭霸的孩子手下"
+        },
+        {
+          "text": "Be thankful... ",
+          "translation": "心怀感激吧"
+        },
+        {
+          "text": "that your meaningless lives are now contributing... ",
+          "translation": "你们毫无意义的人生将贡献..."
+        },
+        {
+          "text": "I'm sorry, Earth is closed today. ",
+          "translation": "抱歉 地球今天歇业"
+        },
+        {
+          "text": "You better pack it up and get outta here.",
+          "translation": "你们最好收拾东西滚蛋"
+        },
+        {
+          "text": "Stonekeeper. ",
+          "translation": "宝石守护者"
+        },
+        {
+          "text": "Does this chattering animal speak for you? ",
+          "translation": "这喋喋不休的动物能替你说话吗"
+        },
+        {
+          "text": "Certainly not. I speak for myself. ",
+          "translation": "当然不 我想说什么自己说"
+        },
+        {
+          "text": "You're trespassing in this city and on this planet. ",
+          "translation": "你们在这座城市和这颗星球都不受欢迎"
+        },
+        {
+          "text": "He means get lost, Squidward. ",
+          "translation": "就是滚蛋的意思 章鱼哥"
+        },
+        {
+          "text": "He exhausts me. ",
+          "translation": "他让我厌烦"
+        },
+        {
+          "text": "Bring me the stone. ",
+          "translation": "把宝石拿来给我"
+        },
+        {
+          "text": "Banner, you want a piece? ",
+          "translation": "班纳 你想出手吗"
+        },
+        {
+          "text": "No, not really. ",
+          "translation": "并不想"
+        },
+        {
+          "text": "But when do I ever get what I want? ",
+          "translation": "但我什么时候如愿过了"
+        },
+        {
+          "text": "That's right.",
+          "translation": "这就对了"
+        },
+        {
+          "text": "Okay. Push! ",
+          "translation": "好 加把劲"
+        },
+        {
+          "text": "It's been a while. ",
+          "translation": "好久没见了"
+        },
+        {
+          "text": "It's gonna be good to have you, buddy. ",
+          "translation": "能再见到你会很高兴的 哥们"
+        },
+        {
+          "text": "Okay. ",
+          "translation": "好吧"
+        },
+        {
+          "text": "Let me just... I need to concentrate here for a second. ",
+          "translation": "容我...我得集中精神"
+        },
+        {
+          "text": "Come on, come on, man. ",
+          "translation": "来啊 拜托"
+        },
+        {
+          "text": "God! ",
+          "translation": "天呐"
+        },
+        {
+          "text": "Where's your guy? ",
+          "translation": "那家伙呢"
+        },
+        {
+          "text": "I don't know. We've sorta been having a thing. ",
+          "translation": "我不知道 我们最近有点问题"
+        },
+        {
+          "text": "- It's no time for a thing. - I know.",
+          "translation": "-现在不是有问题的时候 -我知道"
+        },
+        {
+          "text": "That's the thing right there. Let's go. ",
+          "translation": "那才是问题 来吧"
+        },
+        {
+          "text": "Dude, you're embarrassing me in front of the wizards. ",
+          "translation": "哥们 你让我在巫师面前下不来台了"
+        },
+        {
+          "text": "Tony, I'm sorry. Either I can't or he won't. ",
+          "translation": "托尼 抱歉 不是我不能 就是他不想"
+        },
+        {
+          "text": "It's okay. ",
+          "translation": "没事的"
+        },
+        {
+          "text": "Hey, stand down. Keep an eye on him. Thank you. ",
+          "translation": "退后吧 替我看着点他 谢谢"
+        },
+        {
+          "text": "- I have him. - Damn it. ",
+          "translation": "-交给我吧 -该死"
+        },
+        {
+          "text": "Where'd that come from? ",
+          "translation": "那是哪来的"
+        },
+        {
+          "text": "It's nanotech. ",
+          "translation": "是纳米科技"
+        },
+        {
+          "text": "You like it? A little something I...",
+          "translation": "喜欢吗 是我..."
+        },
+        {
+          "text": "Doctor Banner, if the rest of your green friend won't be joining us... ",
+          "translation": "班纳博士 如果你的绿朋友不打算来了"
+        },
+        {
+          "text": "Gotta get that stone outta here, now. ",
+          "translation": "快把宝石送走"
+        },
+        {
+          "text": "It stays with me. ",
+          "translation": "我人在宝石在"
+        },
+        {
+          "text": "Exactly. Bye. ",
+          "translation": "没错 再见"
+        },
+        {
+          "text": "Tony, you okay? ",
+          "translation": "托尼 你没事吧"
+        },
+        {
+          "text": "- How we doing? Good? Bad? - Really, really good. ",
+          "translation": "-情况怎么样 是好是坏 -可好了"
+        },
+        {
+          "text": "Really good. Do you plan on helping out? ",
+          "translation": "可好了 你想不想帮忙啊"
+        },
+        {
+          "text": "I'm trying. He won't come out. ",
+          "translation": "我也想 他不肯出来"
+        },
+        {
+          "text": "Hammer.",
+          "translation": "锤子"
+        },
+        {
+          "text": "Come on, Hulk! What are you doing to me? ",
+          "translation": "拜托 绿巨人 你这是干什么啊"
+        },
+        {
+          "text": "Come out! Come out! Come out! ",
+          "translation": "出来啊 出来啊"
+        },
+        {
+          "text": "No! ",
+          "translation": "不要"
+        },
+        {
+          "text": "What do you mean, \"No\"? ",
+          "translation": "什么叫\"不要\""
+        },
+        {
+          "text": "Hey, man. What's up, Mr. Stark? ",
+          "translation": "好啊 斯塔克先生 你好吗"
+        },
+        {
+          "text": "Kid, where'd you come from? ",
+          "translation": "孩子 你哪冒出来的"
+        },
+        {
+          "text": "A field trip to MoMA. ",
+          "translation": "学校组织去现代艺术博物馆"
+        },
+        {
+          "text": "What is this guy's problem, Mr. Stark? ",
+          "translation": "这家伙什么毛病 斯塔克先生"
+        },
+        {
+          "text": "Uh, he's from space. ",
+          "translation": "他是外太空来的"
+        },
+        {
+          "text": "He came here to steal a necklace from a wizard.",
+          "translation": "他是来偷一个巫师的项链的"
+        },
+        {
+          "text": "Your powers are quaint. ",
+          "translation": "你的能力很有意思"
+        },
+        {
+          "text": "You must be popular with children. ",
+          "translation": "你一定很受孩子的喜欢吧"
+        },
+        {
+          "text": "It's a simple spell but quite unbreakable. ",
+          "translation": "虽然是简单的咒语 但不可攻破"
+        },
+        {
+          "text": "Then I'll take it off your corpse. ",
+          "translation": "那我就先杀了你再拿"
+        },
+        {
+          "text": "You'll find ",
+          "translation": "你会发现"
+        },
+        {
+          "text": "removing ",
+          "translation": "想解除"
+        },
+        {
+          "text": "a dead man's spell ",
+          "translation": "一个死人的咒语"
+        },
+        {
+          "text": "troublesome. ",
+          "translation": "会很困难"
+        },
+        {
+          "text": "You'll only wish you were dead. ",
+          "translation": "你会生不如死"
+        },
+        {
+          "text": "No! ",
+          "translation": "不"
+        },
+        {
+          "text": "Kid, that's the wizard. Get on it. ",
+          "translation": "孩子 就是那个巫师 快去"
+        },
+        {
+          "text": "On it!",
+          "translation": "去了"
+        },
+        {
+          "text": "Not cool. ",
+          "translation": "好过分"
+        },
+        {
+          "text": "Gotcha! ",
+          "translation": "抓到你了"
+        },
+        {
+          "text": "Wait! ",
+          "translation": "等等"
+        },
+        {
+          "text": "Uh, Mr. Stark, I'm being beamed up. ",
+          "translation": "斯塔克先生 我被光吸上去了"
+        },
+        {
+          "text": "Hang on, kid. ",
+          "translation": "撑着 孩子"
+        },
+        {
+          "text": "Wong, you're invited to my wedding. ",
+          "translation": "王 我婚礼你一定要来"
+        },
+        {
+          "text": "Give me a little juice, Friday. ",
+          "translation": "给我点动力 星期五"
+        },
+        {
+          "text": "Unlock 17:A. ",
+          "translation": "启动17A"
+        },
+        {
+          "text": "Pete, you gotta let go. I'm gonna catch you. ",
+          "translation": "彼得 放手吧 我来接住你"
+        },
+        {
+          "text": "But you said save the wizard! ",
+          "translation": "但你叫我救巫师的"
+        },
+        {
+          "text": "I can't breathe. ",
+          "translation": "我不能呼吸了"
+        },
+        {
+          "text": "We're too high up. You're running out of air.",
+          "translation": "我们太高了 你要没空气了"
+        },
+        {
+          "text": "Yeah. That makes sense. ",
+          "translation": "是啊 这讲得通"
+        },
+        {
+          "text": "Mr. Stark, it smells like a new car in here! ",
+          "translation": "斯塔克先生 这里面闻起来像新车"
+        },
+        {
+          "text": "Happy trails, kid. ",
+          "translation": "一路顺风 孩子"
+        },
+        {
+          "text": "- Friday, send him home. - Yep. ",
+          "translation": "-星期五 送他回家 -好"
+        },
+        {
+          "text": "Oh, come on! ",
+          "translation": "拜托"
+        },
+        {
+          "text": "Boss, incoming call from Miss Potts. ",
+          "translation": "老板 波茨小姐来电"
+        },
+        {
+          "text": "Tony? Oh, my God. ",
+          "translation": "托尼 天呐"
+        },
+        {
+          "text": "Are you all right? What's going on? ",
+          "translation": "你没事吧 怎么回事啊"
+        },
+        {
+          "text": "Yeah, I'm fine. ",
+          "translation": "我没事"
+        },
+        {
+          "text": "I just think we might have to push our 8:30 res. ",
+          "translation": "但我们8:30的预约可能得延期了"
+        },
+        {
+          "text": "Why?",
+          "translation": "为什么"
+        },
+        {
+          "text": "Just 'cause I'll probably not make it back for a while. ",
+          "translation": "就是我可能一时半会儿回不去"
+        },
+        {
+          "text": "Tell me you're not on that ship. ",
+          "translation": "告诉我你没在那艘飞船上"
+        },
+        {
+          "text": "Yeah. ",
+          "translation": "嗯"
+        },
+        {
+          "text": "God, no, please tell me you're not on the ship. ",
+          "translation": "天呐 不 告诉我你没在那艘飞船上"
+        },
+        {
+          "text": "Honey, I'm sorry. ",
+          "translation": "亲爱的 对不起"
+        },
+        {
+          "text": "I'm sorry, I don't know what to say. ",
+          "translation": "对不起 我不知道该怎么说"
+        },
+        {
+          "text": "Come back here, Tony. I swear to God. ",
+          "translation": "给我回来 托尼 我发誓"
+        },
+        {
+          "text": "- Pep. - Come back here right now. ",
+          "translation": "-派珀 -赶紧给我回来"
+        },
+        {
+          "text": "Come back.",
+          "translation": "回来"
+        },
+        {
+          "text": "Boss, we're losing her. ",
+          "translation": "老板 信号要断了"
+        },
+        {
+          "text": "I'm going too. ",
+          "translation": "我也去"
+        },
+        {
+          "text": "Oh, my God! ",
+          "translation": "天呐"
+        },
+        {
+          "text": "I shoulda stayed on the bus. ",
+          "translation": "我就该待在校车上"
+        },
+        {
+          "text": "Where you going? ",
+          "translation": "你去哪"
+        },
+        {
+          "text": "The Time Stone's been taken. ",
+          "translation": "时间宝石被夺走了"
+        },
+        {
+          "text": "The Sanctum remains unguarded. ",
+          "translation": "圣殿无人守护"
+        },
+        {
+          "text": "What will you do? ",
+          "translation": "你要怎么办"
+        },
+        {
+          "text": "I'm gonna make a call. ",
+          "translation": "我要打个电话"
+        },
+        {
+          "text": "Sing it, Drax! ",
+          "translation": "唱吧 德拉克斯"
+        },
+        {
+          "text": "Why are we doing this again? ",
+          "translation": "我们为什么要这么做来着"
+        },
+        {
+          "text": "It's a distress signal, Rocket.",
+          "translation": "有人发了求救信号 火箭"
+        },
+        {
+          "text": "Someone could be dying. ",
+          "translation": "可能有人有危险"
+        },
+        {
+          "text": "I get that, but why are we doing it? ",
+          "translation": "这我懂 但我们为什么要来"
+        },
+        {
+          "text": "'Cause we're nice. ",
+          "translation": "因为我们是好人"
+        },
+        {
+          "text": "And maybe whoever it is ",
+          "translation": "或许求救的人"
+        },
+        {
+          "text": "will give us a little cheddar cheese for our effort. ",
+          "translation": "会给我们点切达奶酪作为感谢"
+        },
+        {
+          "text": "- Which isn't the point. - Which isn't the point. ",
+          "translation": "-这不是重点 -这不是重点"
+        },
+        {
+          "text": "I mean, if he doesn't pony up... ",
+          "translation": "如果他不给谢礼"
+        },
+        {
+          "text": "We take his ship. ",
+          "translation": "我们就夺他的船"
+        },
+        {
+          "text": "- Exactly! - Bingo! ",
+          "translation": "-没错 -正确"
+        },
+        {
+          "text": "All right!",
+          "translation": "好嘞"
+        },
+        {
+          "text": "We are arriving. ",
+          "translation": "我们要到了"
+        },
+        {
+          "text": "All right, Guardians, ",
+          "translation": "好了 护卫队"
+        },
+        {
+          "text": "don't forget this might be dangerous... ",
+          "translation": "别忘了 情况可能很危险"
+        },
+        {
+          "text": "so let's put on our mean faces. ",
+          "translation": "大家都凶起来"
+        },
+        {
+          "text": "Groot, put that thing away, now. ",
+          "translation": "格鲁特 马上把那玩意放起来"
+        },
+        {
+          "text": "I don't wanna tell you again. ",
+          "translation": "别让我再说你"
+        },
+        {
+          "text": "Groot. ",
+          "translation": "格鲁特"
+        },
+        {
+          "text": "I am Groot! ",
+          "translation": "我是格鲁特"
+        },
+        {
+          "text": "Language! ",
+          "translation": "怎么说话呢"
+        },
+        {
+          "text": "You got some acorns on you, kid. ",
+          "translation": "你胆子不小 小子"
+        },
+        {
+          "text": "Ever since you got a little sap, ",
+          "translation": "自从你开始分泌树液"
+        },
+        {
+          "text": "you're a total d-hole.",
+          "translation": "你就变成了个小混蛋"
+        },
+        {
+          "text": "Now, keep it up, and I'm gonna smash that thing to pieces. ",
+          "translation": "再这么下去 我就把那玩意给砸了"
+        },
+        {
+          "text": "What happened? ",
+          "translation": "发生了什么"
+        },
+        {
+          "text": "Oh, my God. ",
+          "translation": "天呐"
+        },
+        {
+          "text": "Looks like we're not getting paid. ",
+          "translation": "看来我们别想拿钱了"
+        },
+        {
+          "text": "Wipers! Wipers! ",
+          "translation": "开雨刷 开雨刷"
+        },
+        {
+          "text": "Get it off. ",
+          "translation": "把它弄掉"
+        },
+        {
+          "text": "How the hell is this dude still alive? ",
+          "translation": "这哥们怎么会还活着"
+        },
+        {
+          "text": "He is not a dude. ",
+          "translation": "他不是个\"哥们\""
+        },
+        {
+          "text": "You're a dude. ",
+          "translation": "你是个哥们"
+        },
+        {
+          "text": "This... This is a man. ",
+          "translation": "这 是个男人"
+        },
+        {
+          "text": "A handsome, muscular man. ",
+          "translation": "一个帅气的肌肉男"
+        },
+        {
+          "text": "I'm muscular.",
+          "translation": "我也挺肌肉的"
+        },
+        {
+          "text": "But who are you kidding, Quill? ",
+          "translation": "你骗谁呢 奎尔"
+        },
+        {
+          "text": "You're one sandwich away from fat. ",
+          "translation": "你再吃一个三明治就是一身肥膘了"
+        },
+        {
+          "text": "Yeah, right. ",
+          "translation": "得了吧"
+        },
+        {
+          "text": "It's true, Quill. You have put on weight. ",
+          "translation": "没错 奎尔 你是胖了点"
+        },
+        {
+          "text": "What? ",
+          "translation": "什么"
+        },
+        {
+          "text": "Gamora, do you think I'm... ",
+          "translation": "卡魔拉 你也觉得我..."
+        },
+        {
+          "text": "He is anxious, angry. ",
+          "translation": "他很焦虑 愤怒"
+        },
+        {
+          "text": "He feels tremendous loss and guilt. ",
+          "translation": "他失去了很多 非常愧疚"
+        },
+        {
+          "text": "It's like a pirate had a baby with an angel. ",
+          "translation": "简直就像一个海盗跟一个天使生了个孩子"
+        },
+        {
+          "text": "This is a real wake-up call for me. Okay.",
+          "translation": "这对我真是一记警钟啊 好吧"
+        },
+        {
+          "text": "I'm gonna get a Bowflex. I'm gonna commit. ",
+          "translation": "我去买个博飞健身器 认真减肥"
+        },
+        {
+          "text": "I'm gonna get some dumbbells. ",
+          "translation": "再去弄个哑铃"
+        },
+        {
+          "text": "You know you can't eat dumbbells, right? ",
+          "translation": "你知道哑铃是不能吃的吧"
+        },
+        {
+          "text": "It's like his muscles are made of Cotati metal fibers. ",
+          "translation": "他的肌肉就像是柯塔蒂金属纤维做的"
+        },
+        {
+          "text": "Stop massaging his muscles. ",
+          "translation": "别给他的肌肉按摩了"
+        },
+        {
+          "text": "Wake him up. ",
+          "translation": "弄醒他"
+        },
+        {
+          "text": "Wake. ",
+          "translation": "醒来"
+        },
+        {
+          "text": "Who the hell are you guys? ",
+          "translation": "你们是谁"
+        },
+        {
+          "text": "The entire time I knew Thanos, he only ever had one goal.",
+          "translation": "自从我认识灭霸 他就只有一个目标"
+        },
+        {
+          "text": "To bring balance to the universe ",
+          "translation": "让宇宙获得平衡"
+        },
+        {
+          "text": "by wiping out half of all life. ",
+          "translation": "方法是抹去一半生命"
+        },
+        {
+          "text": "He used to kill people planet by planet, ",
+          "translation": "他以前会一个个星球地杀人"
+        },
+        {
+          "text": "massacre by massacre. ",
+          "translation": "一次次地进行屠杀"
+        },
+        {
+          "text": "Including my own. ",
+          "translation": "包括我的星球"
+        },
+        {
+          "text": "If he gets all six Infinity Stones... ",
+          "translation": "如果他拿到全部六颗无限宝石"
+        },
+        {
+          "text": "he can do it with the snap of his fingers like this. ",
+          "translation": "那他打一个响指就能实现愿望"
+        },
+        {
+          "text": "You seem to know a great deal about Thanos.",
+          "translation": "你似乎对灭霸很了解"
+        },
+        {
+          "text": "Gamora is the daughter of Thanos. ",
+          "translation": "卡魔拉是灭霸的女儿"
+        },
+        {
+          "text": "Your father killed my brother. ",
+          "translation": "你父亲杀了我弟弟"
+        },
+        {
+          "text": "Oh, boy. ",
+          "translation": "天呐"
+        },
+        {
+          "text": "Stepfather, technically. ",
+          "translation": "严格讲是继父"
+        },
+        {
+          "text": "And she hates him as much as you do. ",
+          "translation": "她跟你一样恨他"
+        },
+        {
+          "text": "Families can be tough. ",
+          "translation": "家家有本难念的经"
+        },
+        {
+          "text": "Before my father died, ",
+          "translation": "我父亲死前"
+        },
+        {
+          "text": "he told me that I had a half-sister... ",
+          "translation": "才跟我说我还有个异母姐姐"
+        },
+        {
+          "text": "that he imprisoned in Hel.",
+          "translation": "被他囚禁在了地狱"
+        },
+        {
+          "text": "And then she returned home and stabbed me in the eye. ",
+          "translation": "然后她回了家 捅瞎了我的眼睛"
+        },
+        {
+          "text": "So I had to kill her. ",
+          "translation": "于是我不得不杀了她"
+        },
+        {
+          "text": "That's life though, isn't it, I guess. ",
+          "translation": "人生啊 是吧"
+        },
+        {
+          "text": "Goes round and round and... ",
+          "translation": "兜兜转转"
+        },
+        {
+          "text": "I feel your pain. ",
+          "translation": "我能理解你的痛苦"
+        },
+        {
+          "text": "I feel your pain as well, because... ",
+          "translation": "我也能理解你的痛苦"
+        },
+        {
+          "text": "I mean, it's not a competition, ",
+          "translation": "虽然这不是比赛"
+        },
+        {
+          "text": "but I've been through a lot. ",
+          "translation": "但我也吃过不少苦"
+        },
+        {
+          "text": "My father killed my mother.",
+          "translation": "我爸杀了我妈"
+        },
+        {
+          "text": "And then I had to kill my father. ",
+          "translation": "然后我不得不杀了我爸"
+        },
+        {
+          "text": "That was hard. ",
+          "translation": "那可痛苦了"
+        },
+        {
+          "text": "Probably even harder than having to kill a sister. ",
+          "translation": "可能比杀姐姐还痛苦"
+        },
+        {
+          "text": "Plus, I came out with both my eyes, which was... ",
+          "translation": "而且我还两眼完好无损地回来了"
+        },
+        {
+          "text": "I need a hammer, not a spoon. ",
+          "translation": "我需要一把锤子 不是勺子"
+        },
+        {
+          "text": "How do I open this thing? Is there some sort of, uh... ",
+          "translation": "这玩意怎么开 有什么..."
+        },
+        {
+          "text": "A four-digit code, maybe? Maybe a birthdate.",
+          "translation": "四位密码 是生日吗"
+        },
+        {
+          "text": "- What are you doing? - Taking your pod. ",
+          "translation": "-你干什么呢 -开走你们的飞行舱"
+        },
+        {
+          "text": "No, you're not. ",
+          "translation": "你别想"
+        },
+        {
+          "text": "You will not be taking our pod today, sir. ",
+          "translation": "你今天别想开走我们的飞行舱 先生"
+        },
+        {
+          "text": "Quill, are you making your voice deeper? ",
+          "translation": "奎尔 你是在故意把嗓音压低吗"
+        },
+        {
+          "text": "- No. - You are. ",
+          "translation": "-没有 -就有"
+        },
+        {
+          "text": "You're imitating the god-man. It's weird. ",
+          "translation": "你在模仿那个男神 好奇怪"
+        },
+        {
+          "text": "No, I'm not. ",
+          "translation": "我没有"
+        },
+        {
+          "text": "- He just did it again! - This is my voice. ",
+          "translation": "-他又来了 -我的嗓音就是这样"
+        },
+        {
+          "text": "Are you mocking me?",
+          "translation": "你在嘲笑我吗"
+        },
+        {
+          "text": "- Are you mocking me? - Stop it. You did it again. ",
+          "translation": "-你在嘲笑我吗 -别闹了 你又那样了"
+        },
+        {
+          "text": "He's trying to copy me. ",
+          "translation": "他想模仿我"
+        },
+        {
+          "text": "I need you to stop doing that. ",
+          "translation": "你给我停下"
+        },
+        {
+          "text": "- Enough! - He's doing it first. ",
+          "translation": "-够了 -他先开始的"
+        },
+        {
+          "text": "We need to stop Thanos. ",
+          "translation": "我们得阻止灭霸"
+        },
+        {
+          "text": "Which means we need to find out ",
+          "translation": "所以 我们得查明"
+        },
+        {
+          "text": "where he's going next. ",
+          "translation": "他接下来要去哪"
+        },
+        {
+          "text": "Knowhere. ",
+          "translation": "虚无知地[不去哪]"
+        },
+        {
+          "text": "He must be going somewhere. ",
+          "translation": "他肯定会去什么地方的"
+        },
+        {
+          "text": "No, no. Knowhere?",
+          "translation": "不对 虚无知地吗"
+        },
+        {
+          "text": "It's a place. We've been there. It sucks. ",
+          "translation": "那是个地方 我们去过 烂爆了"
+        },
+        {
+          "text": "- Excuse me, that's our food. - Not anymore. ",
+          "translation": "-抱歉 那是我们的食物 -现在不是了"
+        },
+        {
+          "text": "Thor, why would he go to Knowhere? ",
+          "translation": "托尔 他为什么要去虚无知地"
+        },
+        {
+          "text": "Because for years... ",
+          "translation": "因为多年来"
+        },
+        {
+          "text": "the Reality Stone's been safely stored there ",
+          "translation": "现实宝石一直安全地放在那里"
+        },
+        {
+          "text": "with a man called the Collector. ",
+          "translation": "在一个叫收藏者的人手上"
+        },
+        {
+          "text": "If it's with the Collector, then it's not safe.",
+          "translation": "如果是在收藏者手上 那就不安全了"
+        },
+        {
+          "text": "Only an idiot would give that man a stone. ",
+          "translation": "只有白痴才会把宝石交给那人"
+        },
+        {
+          "text": "- Or a genius. - How do you know... ",
+          "translation": "-或是天才 -你怎么知道"
+        },
+        {
+          "text": "he's not going for one of the other stones? ",
+          "translation": "他不会去找其他的宝石"
+        },
+        {
+          "text": "There are six stones out there. ",
+          "translation": "一共有六颗宝石"
+        },
+        {
+          "text": "Thanos already has the Power Stone... ",
+          "translation": "灭霸已经拿到了力量宝石"
+        },
+        {
+          "text": "because he stole it last week when he decimated Xandar. ",
+          "translation": "那是他上周摧毁山达尔星时偷走的"
+        },
+        {
+          "text": "He stole the Space Stone from me...",
+          "translation": "他从我这儿偷走了空间宝石"
+        },
+        {
+          "text": "when he destroyed my ship and slaughtered half my people. ",
+          "translation": "还摧毁了我的飞船 杀了我一半人民"
+        },
+        {
+          "text": "The Time and Mind Stones are safe on Earth. ",
+          "translation": "时间和心灵宝石在地球上很安全"
+        },
+        {
+          "text": "They're with the Avengers. ",
+          "translation": "在复仇者联盟手里"
+        },
+        {
+          "text": "- The Avengers? - Earth's mightiest heroes. ",
+          "translation": "-复仇者联盟 -地球最强大的英雄"
+        },
+        {
+          "text": "Like Kevin Bacon? ",
+          "translation": "就像凯文·贝肯吗"
+        },
+        {
+          "text": "He may be on the team. I don't know. ",
+          "translation": "或许有他吧 我不知道"
+        },
+        {
+          "text": "I haven't been there in a while.",
+          "translation": "我挺久没回去了"
+        },
+        {
+          "text": "As for the Soul Stone, well, no one's ever seen that. ",
+          "translation": "至于灵魂宝石 根本没人见过"
+        },
+        {
+          "text": "No one even knows where it is. ",
+          "translation": "都没人知道它在哪"
+        },
+        {
+          "text": "Therefore Thanos can't get it. ",
+          "translation": "因此灭霸得不到它"
+        },
+        {
+          "text": "Therefore he's going to Knowhere. ",
+          "translation": "因此他会去虚无知地"
+        },
+        {
+          "text": "Hence he'll be getting the Reality Stone. ",
+          "translation": "好拿到现实宝石"
+        },
+        {
+          "text": "You're welcome. ",
+          "translation": "不客气"
+        },
+        {
+          "text": "Then we have to go to Knowhere now. ",
+          "translation": "那我们得马上去虚无知地"
+        },
+        {
+          "text": "Wrong. Where we have to go is Nidavellir.",
+          "translation": "不 我们得去尼德威阿尔"
+        },
+        {
+          "text": "- That's a made-up word. - All words are made up. ",
+          "translation": "-那个词是编出来的 -所有词都是编出来的"
+        },
+        {
+          "text": "Nidavellir is real? Seriously? ",
+          "translation": "尼德威阿尔是真的 你认真的吗"
+        },
+        {
+          "text": "That place is a legend. ",
+          "translation": "那地方是个传奇"
+        },
+        {
+          "text": "They make the most powerful, horrific weapons ",
+          "translation": "他们能造出最强大 最可怕的武器"
+        },
+        {
+          "text": "to ever torment the universe. ",
+          "translation": "来折腾整个宇宙"
+        },
+        {
+          "text": "I would very much like to go there, please. ",
+          "translation": "我可是非常愿意去的"
+        },
+        {
+          "text": "The rabbit is correct ",
+          "translation": "这只兔子说的对"
+        },
+        {
+          "text": "and clearly the smartest among you.",
+          "translation": "它显然是你们当中最聪明的"
+        },
+        {
+          "text": "- Rabbit? - Only Eitri the Dwarf can make me the weapon I need. ",
+          "translation": "-兔子 -只有矮人伊特里能造出我需要的武器"
+        },
+        {
+          "text": "I assume you're the captain, sir. ",
+          "translation": "你就是船长吧 先生"
+        },
+        {
+          "text": "You're very perceptive. ",
+          "translation": "有眼光"
+        },
+        {
+          "text": "You seem like a noble leader. ",
+          "translation": "你看起来像个高贵的领袖"
+        },
+        {
+          "text": "Will you join me on my quest to Nidavellir? ",
+          "translation": "你愿意跟我一起去尼德威阿尔吗"
+        },
+        {
+          "text": "Let me just ask the captain. Oh, wait a second, it's me! ",
+          "translation": "让我问下船长 等一下 我就是船长"
+        },
+        {
+          "text": "- Yeah. I'll go. - Wonderful!",
+          "translation": "-好 我加入 -太棒了"
+        },
+        {
+          "text": "Except for that I'm the captain. ",
+          "translation": "不过 我才是船长"
+        },
+        {
+          "text": "Quiet. ",
+          "translation": "安静"
+        },
+        {
+          "text": "- That's my backpack. - Go sit down. ",
+          "translation": "-那是我的背包 -坐下吧你"
+        },
+        {
+          "text": "Look, this is my ship. ",
+          "translation": "这是我的飞船"
+        },
+        {
+          "text": "And I'm not goin' to... ",
+          "translation": "我才不会去什么..."
+        },
+        {
+          "text": "Wait, what kinda weapon are we talkin' about here? ",
+          "translation": "等一下 那是什么样的武器"
+        },
+        {
+          "text": "The Thanos-killing kind. ",
+          "translation": "能杀灭霸的那种"
+        },
+        {
+          "text": "Don't you think that we should all have a weapon like that?",
+          "translation": "你不觉得我们每个人都应该弄把那样的武器吗"
+        },
+        {
+          "text": "No. You simply lack the strength to wield them. ",
+          "translation": "不 你们没有驾驭它们的力量"
+        },
+        {
+          "text": "Your bodies would crumble ",
+          "translation": "你们的身体会碎裂"
+        },
+        {
+          "text": "as your minds collapsed into madness. ",
+          "translation": "思维会崩溃 甚至疯掉"
+        },
+        {
+          "text": "Is it weird that I wanna do it even more now? ",
+          "translation": "我现在更想要了 会不会很奇怪"
+        },
+        {
+          "text": "Mmm, a little bit, yeah. ",
+          "translation": "没错 是有一点"
+        },
+        {
+          "text": "If we don't go to Knowhere ",
+          "translation": "如果我们不去虚无知地"
+        },
+        {
+          "text": "and Thanos retrieves another stone... ",
+          "translation": "而灭霸又得到一颗宝石"
+        },
+        {
+          "text": "he'll be too powerful to stop.",
+          "translation": "他就会强大得不可阻挡了"
+        },
+        {
+          "text": "- He already is. - I got it figured out. ",
+          "translation": "-他已经不可阻挡了 -我有办法了"
+        },
+        {
+          "text": "We got two ships ",
+          "translation": "我们有两艘船"
+        },
+        {
+          "text": "and a large assortment of morons. ",
+          "translation": "和一群各种各样的白痴"
+        },
+        {
+          "text": "So me and Groot will go with the pirate angel here. ",
+          "translation": "我和格鲁特跟这位海盗天使走"
+        },
+        {
+          "text": "And the morons will go to Knowhere ",
+          "translation": "白痴们去虚无知地"
+        },
+        {
+          "text": "to try to stop Thanos. ",
+          "translation": "试图阻止灭霸"
+        },
+        {
+          "text": "- Cool? Cool. - So cool. ",
+          "translation": "-好吗 好 -很好"
+        },
+        {
+          "text": "For the record... ",
+          "translation": "就说一句"
+        },
+        {
+          "text": "I know that you're going with him",
+          "translation": "我知道你跟他走"
+        },
+        {
+          "text": "because it's where Thanos isn't. ",
+          "translation": "是因为灭霸不在那里"
+        },
+        {
+          "text": "You know, you really shouldn't ",
+          "translation": "你真的不应该"
+        },
+        {
+          "text": "talk that way to your captain, Quill. ",
+          "translation": "这样跟你的船长讲话 奎尔"
+        },
+        {
+          "text": "Come on, Groot. ",
+          "translation": "走了 格鲁特"
+        },
+        {
+          "text": "Put that game down. You'll rot your brain. ",
+          "translation": "把游戏放下 你的脑子会烂掉的"
+        },
+        {
+          "text": "I bid you farewell and good luck, morons. ",
+          "translation": "再会了 祝你们好运 白痴们"
+        },
+        {
+          "text": "Bye. ",
+          "translation": "再见"
+        },
+        {
+          "text": "Vis? ",
+          "translation": "小幻"
+        },
+        {
+          "text": "Is it the stone again? ",
+          "translation": "又是宝石"
+        },
+        {
+          "text": "It's as if it's speaking to me. ",
+          "translation": "它好像在跟我说话"
+        },
+        {
+          "text": "What does it say?",
+          "translation": "它说什么"
+        },
+        {
+          "text": "I don't... I don't know, but something. ",
+          "translation": "我...不知道 但它说了些什么"
+        },
+        {
+          "text": "Tell me what you feel. ",
+          "translation": "告诉我你感觉到了什么"
+        },
+        {
+          "text": "I just feel you. ",
+          "translation": "我只感觉到了你"
+        },
+        {
+          "text": "So there's a 10:00 A.M. to Glasgow... ",
+          "translation": "10点有一班去格拉斯哥的列车"
+        },
+        {
+          "text": "which would give us more time together before you went back. ",
+          "translation": "这样你回去之前 我们还能一起多待会儿"
+        },
+        {
+          "text": "What if I miss that train? ",
+          "translation": "如果我错过那班车呢"
+        },
+        {
+          "text": "There's an 11:00. ",
+          "translation": "11点还有一班"
+        },
+        {
+          "text": "What if I missed all the trains? ",
+          "translation": "如果我错过所有车次呢"
+        },
+        {
+          "text": "What if this time I didn't go back?",
+          "translation": "这次我不回去了怎么样"
+        },
+        {
+          "text": "But you gave Stark your word. ",
+          "translation": "但你向斯塔克承诺过"
+        },
+        {
+          "text": "I'd rather give it to you. ",
+          "translation": "我更想向你许下承诺"
+        },
+        {
+          "text": "Well, there are people who are expecting me too, you know. ",
+          "translation": "也有人在等我回去"
+        },
+        {
+          "text": "We both made promises. ",
+          "translation": "我们都做过承诺"
+        },
+        {
+          "text": "Not to each other. ",
+          "translation": "但没对彼此承诺过"
+        },
+        {
+          "text": "Wanda. ",
+          "translation": "旺达"
+        },
+        {
+          "text": "For two years, we've stolen these moments... ",
+          "translation": "两年了 我们偷来了这些相处的时光"
+        },
+        {
+          "text": "trying to see if this could work and... ",
+          "translation": "想看看我们是不是合得来"
+        },
+        {
+          "text": "I don't know.",
+          "translation": "我不知道"
+        },
+        {
+          "text": "You know what, I'm just gonna speak for myself. ",
+          "translation": "我只想说说自己的看法"
+        },
+        {
+          "text": "I think... ",
+          "translation": "我觉得..."
+        },
+        {
+          "text": "- It works. - It works. ",
+          "translation": "-我们合得来 -是啊"
+        },
+        {
+          "text": "It works. ",
+          "translation": "是啊"
+        },
+        {
+          "text": "Stay. ",
+          "translation": "留下来"
+        },
+        {
+          "text": "Stay with me. ",
+          "translation": "留下陪我"
+        },
+        {
+          "text": "Or not. If I'm overstepping... ",
+          "translation": "或者算了 如果我出格了"
+        },
+        {
+          "text": "What are they? ",
+          "translation": "他们是什么"
+        },
+        {
+          "text": "What the stone was warning me about. ",
+          "translation": "正是宝石警告我的东西"
+        },
+        {
+          "text": "I have to go. ",
+          "translation": "我得走了"
+        },
+        {
+          "text": "No, Vision. ",
+          "translation": "不 幻视"
+        },
+        {
+          "text": "Vision, if that's true,",
+          "translation": "幻视 如果那是真的"
+        },
+        {
+          "text": "then maybe going isn't the best idea. ",
+          "translation": "那也许回去不是最好的选择"
+        },
+        {
+          "text": "Wanda, I... ",
+          "translation": "旺达 我..."
+        },
+        {
+          "text": "Vision! ",
+          "translation": "幻视"
+        },
+        {
+          "text": "The blade, it stopped me from phasing. ",
+          "translation": "那刀刃 让我无法变相"
+        },
+        {
+          "text": "- Is that even possible? - It isn't supposed to be. ",
+          "translation": "-那可能吗 -不该这样的"
+        },
+        {
+          "text": "My systems are failing. ",
+          "translation": "我的系统正在崩溃"
+        },
+        {
+          "text": "I'm beginning to think we should have stayed in bed. ",
+          "translation": "我开始觉得我们不该下床了"
+        },
+        {
+          "text": "Vis! ",
+          "translation": "小幻"
+        },
+        {
+          "text": "Give up the stone, and she lives. ",
+          "translation": "放弃宝石 她才能活"
+        },
+        {
+          "text": "Hands off. ",
+          "translation": "放开他"
+        },
+        {
+          "text": "Come on. Come on.",
+          "translation": "快 快"
+        },
+        {
+          "text": "Come on, you gotta get up. ",
+          "translation": "快 你得站起来"
+        },
+        {
+          "text": "You gotta get up. Come on. ",
+          "translation": "你得站起来 快"
+        },
+        {
+          "text": "We have to go. ",
+          "translation": "我们得走了"
+        },
+        {
+          "text": "Please. Please leave. ",
+          "translation": "拜托 你走吧"
+        },
+        {
+          "text": "You asked me to stay. ",
+          "translation": "你让我留下来的"
+        },
+        {
+          "text": "- I'm staying. - Please. ",
+          "translation": "-我要留下 -拜托"
+        },
+        {
+          "text": "- Get up. - I can't. ",
+          "translation": "-起来 -我起不来"
+        },
+        {
+          "text": "We don't wanna kill you, but we will. ",
+          "translation": "我们不想杀你 但我们不会手软的"
+        },
+        {
+          "text": "You'll never get the chance again. ",
+          "translation": "过时不候"
+        },
+        {
+          "text": "Can you stand? ",
+          "translation": "你能站起来吗"
+        },
+        {
+          "text": "Thank you, Captain. ",
+          "translation": "谢谢你 队长"
+        },
+        {
+          "text": "Let's get you on the jet.",
+          "translation": "先扶你上飞机吧"
+        },
+        {
+          "text": "Now, I thought we had a deal. ",
+          "translation": "我们不是说好了吗"
+        },
+        {
+          "text": "Stay close, check in, don't take any chances. ",
+          "translation": "别走太远 保持联系 不要冒险"
+        },
+        {
+          "text": "I'm sorry. ",
+          "translation": "对不起"
+        },
+        {
+          "text": "We just wanted time. ",
+          "translation": "我们只是需要时间"
+        },
+        {
+          "text": "Where to, Cap? ",
+          "translation": "去哪里 队长"
+        },
+        {
+          "text": "Home. ",
+          "translation": "回家"
+        },
+        {
+          "text": "We'll be safe. We'll be safe. ",
+          "translation": "我们会安全的 会安全的"
+        },
+        {
+          "text": "Zehobereians. ",
+          "translation": "泽霍贝瑞人"
+        },
+        {
+          "text": "Mother! Where's my mother? ",
+          "translation": "母亲 我母亲呢"
+        },
+        {
+          "text": "Choose a side or die. ",
+          "translation": "不选一边就要死"
+        },
+        {
+          "text": "Mother! ",
+          "translation": "母亲"
+        },
+        {
+          "text": "One side is a revelation...",
+          "translation": "一边是启示"
+        },
+        {
+          "text": "the other an honor known only to a few. ",
+          "translation": "另一边是只有少数人拥有的荣耀"
+        },
+        {
+          "text": "What's wrong, little one? ",
+          "translation": "你怎么了 小家伙"
+        },
+        {
+          "text": "My mother. Where is my mother? ",
+          "translation": "我母亲 我母亲在哪"
+        },
+        {
+          "text": "What's your name? ",
+          "translation": "你叫什么名字"
+        },
+        {
+          "text": "Gamora. ",
+          "translation": "我叫卡魔拉"
+        },
+        {
+          "text": "You're quite the fighter, Gamora. ",
+          "translation": "你很有斗志 卡魔拉"
+        },
+        {
+          "text": "Come. ",
+          "translation": "来"
+        },
+        {
+          "text": "Let me help you. ",
+          "translation": "我来帮你"
+        },
+        {
+          "text": "Look. ",
+          "translation": "你看"
+        },
+        {
+          "text": "Pretty, isn't it? ",
+          "translation": "很漂亮是吧"
+        },
+        {
+          "text": "Perfectly balanced, as all things should be. ",
+          "translation": "平衡感恰到好处 正是一切事物应有的样子"
+        },
+        {
+          "text": "Too much to one side or the other...",
+          "translation": "左右偏移太多的话..."
+        },
+        {
+          "text": "Here. You try. ",
+          "translation": "给 你试试"
+        },
+        {
+          "text": "Now, go in peace to meet your maker. ",
+          "translation": "安详地去见你们的造物主吧"
+        },
+        {
+          "text": "Concentrate. ",
+          "translation": "集中注意力"
+        },
+        {
+          "text": "There. You've got it. ",
+          "translation": "这就对了 你掌握了"
+        },
+        {
+          "text": "Gamora. ",
+          "translation": "卡魔拉"
+        },
+        {
+          "text": "Do you know if these grenades ",
+          "translation": "你知不知道这些手榴弹"
+        },
+        {
+          "text": "are the blow-off-your-junk kind or the gas kind? ",
+          "translation": "是炸掉蛋蛋的 还是毒气弹"
+        },
+        {
+          "text": "Because I was thinking about ",
+          "translation": "因为我想"
+        },
+        {
+          "text": "hanging a couple on my belt right here. ",
+          "translation": "在皮带上挂几个"
+        },
+        {
+          "text": "But I don't want to if they're the...",
+          "translation": "但我可不想被炸..."
+        },
+        {
+          "text": "I need to ask a favor. ",
+          "translation": "我需要你帮忙"
+        },
+        {
+          "text": "Yeah, sure. ",
+          "translation": "当然"
+        },
+        {
+          "text": "One way or another, ",
+          "translation": "不管怎样"
+        },
+        {
+          "text": "the path that we're on leads to Thanos. ",
+          "translation": "我们都会与灭霸交手的"
+        },
+        {
+          "text": "Which is what the grenades are for. ",
+          "translation": "这就是手榴弹的用处"
+        },
+        {
+          "text": "I'm sorry. What's the favor? ",
+          "translation": "抱歉 你要我帮什么忙"
+        },
+        {
+          "text": "If things go wrong... ",
+          "translation": "如果事情出了岔子"
+        },
+        {
+          "text": "If Thanos gets me... ",
+          "translation": "如果灭霸抓到了我"
+        },
+        {
+          "text": "I want you to promise me... ",
+          "translation": "我要你答应我"
+        },
+        {
+          "text": "you'll kill me. ",
+          "translation": "你会杀了我"
+        },
+        {
+          "text": "What? ",
+          "translation": "什么"
+        },
+        {
+          "text": "I know something he doesn't.",
+          "translation": "我知道一些他不知道的事"
+        },
+        {
+          "text": "And if he finds it out, ",
+          "translation": "如果他知道了"
+        },
+        {
+          "text": "the entire universe could be at risk. ",
+          "translation": "那整个宇宙都有危险了"
+        },
+        {
+          "text": "What do you know? ",
+          "translation": "你知道什么"
+        },
+        {
+          "text": "If I tell you, you'd know too. ",
+          "translation": "如果我告诉你 你也知道了"
+        },
+        {
+          "text": "If it's so important... ",
+          "translation": "如果这事如此重要"
+        },
+        {
+          "text": "shouldn't I? ",
+          "translation": "难道我不该知道吗"
+        },
+        {
+          "text": "Only if you wanna die. ",
+          "translation": "除非你想死"
+        },
+        {
+          "text": "Why does somebody always have to die in this scenario? ",
+          "translation": "为什么总有人要死"
+        },
+        {
+          "text": "Just... ",
+          "translation": "你就"
+        },
+        {
+          "text": "Trust me. And possibly kill me. ",
+          "translation": "相信我 可能还要杀了我"
+        },
+        {
+          "text": "I mean, I'd like to.",
+          "translation": "我倒是愿意"
+        },
+        {
+          "text": "I really would. But you... ",
+          "translation": "真的 但是你..."
+        },
+        {
+          "text": "Swear to me. ",
+          "translation": "向我发誓"
+        },
+        {
+          "text": "Swear to me on your mother. ",
+          "translation": "以你母亲的名义向我发誓"
+        },
+        {
+          "text": "Okay. ",
+          "translation": "好"
+        },
+        {
+          "text": "Okay. ",
+          "translation": "好吧"
+        },
+        {
+          "text": "Dude. ",
+          "translation": "老兄"
+        },
+        {
+          "text": "How long have you been standing there? ",
+          "translation": "你在那里站了多久"
+        },
+        {
+          "text": "An hour. ",
+          "translation": "一小时"
+        },
+        {
+          "text": "An hour? ",
+          "translation": "一小时"
+        },
+        {
+          "text": "Are you serious? ",
+          "translation": "你不是吧"
+        },
+        {
+          "text": "I've mastered the ability ",
+          "translation": "我已经掌握了"
+        },
+        {
+          "text": "of standing so incredibly still...",
+          "translation": "纹丝不动站立的能力"
+        },
+        {
+          "text": "that I become invisible to the eye. ",
+          "translation": "肉眼是看不到我的"
+        },
+        {
+          "text": "Watch. ",
+          "translation": "看好了"
+        },
+        {
+          "text": "You're eating a zarg-nut. ",
+          "translation": "你在吃花生糖呢"
+        },
+        {
+          "text": "But my movement... ",
+          "translation": "但是我的动作"
+        },
+        {
+          "text": "was so slow... ",
+          "translation": "如此缓慢"
+        },
+        {
+          "text": "that it's imperceptible. ",
+          "translation": "令人难以察觉"
+        },
+        {
+          "text": "Mmm, no. ",
+          "translation": "不是"
+        },
+        {
+          "text": "I'm sure I'm invisible. ",
+          "translation": "我坚信没人能看到我"
+        },
+        {
+          "text": "Hi, Drax. ",
+          "translation": "德拉克斯"
+        },
+        {
+          "text": "Damn it. ",
+          "translation": "该死的"
+        },
+        {
+          "text": "This place looks deserted. ",
+          "translation": "这地方似乎已经荒废了"
+        },
+        {
+          "text": "I'm reading movement in the third quadrant.",
+          "translation": "第三象限有动静"
+        },
+        {
+          "text": "Yep, I'm picking that up too. ",
+          "translation": "没错 我也看到了"
+        },
+        {
+          "text": "Let's put down right here. ",
+          "translation": "我们在这里降落吧"
+        },
+        {
+          "text": "I don't have it. ",
+          "translation": "东西不在我这里"
+        },
+        {
+          "text": "Everyone in the galaxy knows ",
+          "translation": "银河系的人都知道"
+        },
+        {
+          "text": "you'd sell your own brother... ",
+          "translation": "你愿出卖亲兄弟"
+        },
+        {
+          "text": "if you thought it would add even the slightest trinket ",
+          "translation": "来为你可悲的收藏"
+        },
+        {
+          "text": "to your pathetic collection. ",
+          "translation": "增添一点小装饰品"
+        },
+        {
+          "text": "I know you have the Reality Stone, Tivan.",
+          "translation": "我知道现实宝石在你手上 蒂万"
+        },
+        {
+          "text": "Giving it to me will spare you a great deal of suffering. ",
+          "translation": "把宝石交给我 你就不必遭受折磨"
+        },
+        {
+          "text": "I told you. ",
+          "translation": "我和你说了"
+        },
+        {
+          "text": "I sold it. ",
+          "translation": "我卖掉了"
+        },
+        {
+          "text": "Why would I lie? ",
+          "translation": "我为什么要骗你"
+        },
+        {
+          "text": "I imagine it's like breathing for you. ",
+          "translation": "我想骗人是你的天性"
+        },
+        {
+          "text": "Like suicide. ",
+          "translation": "那是自杀"
+        },
+        {
+          "text": "You do understand. ",
+          "translation": "看来你明白啊"
+        },
+        {
+          "text": "Not even you would surrender something so precious. ",
+          "translation": "就算是你也不会交出如此宝贵的东西"
+        },
+        {
+          "text": "I didn't know what it was. ",
+          "translation": "我当时并不知道它是什么"
+        },
+        {
+          "text": "Then you're more of a fool than I took you for.",
+          "translation": "那你比我想的还蠢"
+        },
+        {
+          "text": "It's him. ",
+          "translation": "是他"
+        },
+        {
+          "text": "Last chance, charlatan. ",
+          "translation": "最后的机会 你这骗子"
+        },
+        {
+          "text": "Where's the stone? ",
+          "translation": "宝石呢"
+        },
+        {
+          "text": "Today... ",
+          "translation": "今天"
+        },
+        {
+          "text": "Drax. Drax. ",
+          "translation": "德拉克斯"
+        },
+        {
+          "text": "...he pays for the deaths of my wife and daughter. ",
+          "translation": "他要为我妻女的死付出代价"
+        },
+        {
+          "text": "Drax, wait. ",
+          "translation": "德拉克斯 等等"
+        },
+        {
+          "text": "Not yet, not yet, not yet. ",
+          "translation": "别急 别急"
+        },
+        {
+          "text": "Drax. ",
+          "translation": "德拉克斯"
+        },
+        {
+          "text": "Drax, Drax, Drax. Listen to me. ",
+          "translation": "德拉克斯 听我说"
+        },
+        {
+          "text": "He doesn't have the stone yet. ",
+          "translation": "他还没拿到宝石"
+        },
+        {
+          "text": "If we get it, then we can stop him.",
+          "translation": "如果我们拿到宝石 就能阻止他"
+        },
+        {
+          "text": "We have to get the stone first. Yeah. ",
+          "translation": "我们得先拿到宝石 没错"
+        },
+        {
+          "text": "No. ",
+          "translation": "不"
+        },
+        {
+          "text": "No. For Ovette, for Camaria. ",
+          "translation": "不 为了奥薇特 为了卡玛莉亚"
+        },
+        {
+          "text": "Sleep. ",
+          "translation": "睡吧"
+        },
+        {
+          "text": "Okay. ",
+          "translation": "好吧"
+        },
+        {
+          "text": "Gamora, Mantis, you go right. ",
+          "translation": "卡魔拉 螳螂 你们去右边"
+        },
+        {
+          "text": "The other right. ",
+          "translation": "另一个右边"
+        },
+        {
+          "text": "Why? ",
+          "translation": "为什么"
+        },
+        {
+          "text": "Why you, daughter? ",
+          "translation": "为什么是你 女儿"
+        },
+        {
+          "text": "That was quick. ",
+          "translation": "好快啊"
+        },
+        {
+          "text": "Magnificent! Magnificent! Magnificent! ",
+          "translation": "了不起 了不起 了不起"
+        },
+        {
+          "text": "Is that sadness I sense in you, daughter?",
+          "translation": "你难过了吗 女儿"
+        },
+        {
+          "text": "In my heart, I knew you still cared. ",
+          "translation": "我心里知道 你依然在乎我"
+        },
+        {
+          "text": "But one never knows for sure. ",
+          "translation": "但毕竟没法确定"
+        },
+        {
+          "text": "Reality is often disappointing. ",
+          "translation": "现实往往令人失望"
+        },
+        {
+          "text": "That is, it was. ",
+          "translation": "至少以前是的"
+        },
+        {
+          "text": "Now... ",
+          "translation": "现在"
+        },
+        {
+          "text": "reality can be whatever I want. ",
+          "translation": "现实可以任我摆布了"
+        },
+        {
+          "text": "You knew I'd come. ",
+          "translation": "你早知道我会来"
+        },
+        {
+          "text": "I counted on it. ",
+          "translation": "我就指望着呢"
+        },
+        {
+          "text": "There's something we need to discuss, little one. ",
+          "translation": "我们需要谈谈 小家伙"
+        },
+        {
+          "text": "Thanos! ",
+          "translation": "灭霸"
+        },
+        {
+          "text": "No! ",
+          "translation": "不"
+        },
+        {
+          "text": "Let her go, Grimace.",
+          "translation": "放了她 奶昔大哥"
+        },
+        {
+          "text": "Peter. ",
+          "translation": "彼得"
+        },
+        {
+          "text": "I told you to go right. ",
+          "translation": "我叫你走右边的"
+        },
+        {
+          "text": "Now? Really? ",
+          "translation": "现在还说这个"
+        },
+        {
+          "text": "You let her go! ",
+          "translation": "你放了她"
+        },
+        {
+          "text": "Ah, the boyfriend. ",
+          "translation": "你是那个男友"
+        },
+        {
+          "text": "No. ",
+          "translation": "不"
+        },
+        {
+          "text": "Like to think of myself more as a ",
+          "translation": "我更喜欢自视为"
+        },
+        {
+          "text": "Titan-killing, long-term booty call. ",
+          "translation": "杀泰坦的长期炮友"
+        },
+        {
+          "text": "- Let her go. - Peter. ",
+          "translation": "-放了她 -彼得"
+        },
+        {
+          "text": "I'm gonna blow that nutsack of a chin right off your face. ",
+          "translation": "否则我轰掉你阴囊一样的下巴"
+        },
+        {
+          "text": "Not him. ",
+          "translation": "不是他"
+        },
+        {
+          "text": "You promised. You promised.",
+          "translation": "你答应过我 你答应了"
+        },
+        {
+          "text": "Oh, daughter. ",
+          "translation": "女儿"
+        },
+        {
+          "text": "You expect too much from him. ",
+          "translation": "你对他提的要求他做不到"
+        },
+        {
+          "text": "She's asked, hasn't she? ",
+          "translation": "她跟你提过了 是吧"
+        },
+        {
+          "text": "Do it. ",
+          "translation": "动手吧"
+        },
+        {
+          "text": "Do it! ",
+          "translation": "动手"
+        },
+        {
+          "text": "I told you to go right. ",
+          "translation": "我叫你走右边的"
+        },
+        {
+          "text": "I love you more than anything. ",
+          "translation": "我爱你超过一切"
+        },
+        {
+          "text": "I love you too. ",
+          "translation": "我也爱你"
+        },
+        {
+          "text": "I like him. ",
+          "translation": "我喜欢他"
+        },
+        {
+          "text": "Still no word from Vision? ",
+          "translation": "幻视还没消息吗"
+        },
+        {
+          "text": "Satellites lost him somewhere over Edinburgh. ",
+          "translation": "卫星在爱丁堡附近跟丢了他"
+        },
+        {
+          "text": "On a stolen Quinjet",
+          "translation": "驾驶盗走的昆式战斗机"
+        },
+        {
+          "text": "with four of the world's most wanted criminals. ",
+          "translation": "还有四个全球头号通缉犯"
+        },
+        {
+          "text": "You know they're only criminals ",
+          "translation": "你知道他们是\"罪犯\""
+        },
+        {
+          "text": "because you've chosen to call them that, right, sir? ",
+          "translation": "只是因为你非要那么称呼他们"
+        },
+        {
+          "text": "My God, Rhodes. ",
+          "translation": "天呐 罗德"
+        },
+        {
+          "text": "Your talent for horseshit rivals my own. ",
+          "translation": "你鬼扯的本事能跟我有一拼了"
+        },
+        {
+          "text": "If it weren't for those Accords, ",
+          "translation": "要不是因为《协议》"
+        },
+        {
+          "text": "Vision would've been right here.",
+          "translation": "幻视根本不会走"
+        },
+        {
+          "text": "I remember your signature on those papers, Colonel. ",
+          "translation": "我记得你也签了那份文件 中校"
+        },
+        {
+          "text": "That's right. ",
+          "translation": "是啊"
+        },
+        {
+          "text": "And I'm pretty sure I paid for that. ",
+          "translation": "我也为此付出了代价"
+        },
+        {
+          "text": "You have second thoughts? ",
+          "translation": "你后悔了吗"
+        },
+        {
+          "text": "Not anymore. ",
+          "translation": "现在没了"
+        },
+        {
+          "text": "Mr. Secretary. ",
+          "translation": "国务卿先生"
+        },
+        {
+          "text": "You got some nerve. ",
+          "translation": "你好大胆"
+        },
+        {
+          "text": "I'll give you that. ",
+          "translation": "这我承认"
+        },
+        {
+          "text": "You could use some of that right now. ",
+          "translation": "你现在正需要点胆呢"
+        },
+        {
+          "text": "The world's on fire. ",
+          "translation": "世界有危险了"
+        },
+        {
+          "text": "And you think all is forgiven?",
+          "translation": "你觉得一切都被原谅了吗"
+        },
+        {
+          "text": "I'm not looking for forgiveness. ",
+          "translation": "我想要的不是原谅"
+        },
+        {
+          "text": "And I'm way past asking permission. ",
+          "translation": "我更不想征求同意了"
+        },
+        {
+          "text": "Earth just lost her best defender. ",
+          "translation": "地球刚失去了最好的守卫者"
+        },
+        {
+          "text": "So we're here to fight. ",
+          "translation": "我们是来战斗的"
+        },
+        {
+          "text": "And if you wanna stand in our way... ",
+          "translation": "如果你想挡路"
+        },
+        {
+          "text": "we'll fight you too. ",
+          "translation": "我们连你一起打"
+        },
+        {
+          "text": "Arrest them. ",
+          "translation": "逮捕他们"
+        },
+        {
+          "text": "All over it. ",
+          "translation": "这就去"
+        },
+        {
+          "text": "That's a court-martial. ",
+          "translation": "得上军事法庭了"
+        },
+        {
+          "text": "It's great to see you, Cap. ",
+          "translation": "见到你真高兴 队长"
+        },
+        {
+          "text": "You too, Rhodey. ",
+          "translation": "你也是 罗德"
+        },
+        {
+          "text": "You guys...",
+          "translation": "你们"
+        },
+        {
+          "text": "really look like crap. ",
+          "translation": "看上去状况真差"
+        },
+        {
+          "text": "Must've been a rough couple years. ",
+          "translation": "这几年很辛苦吧"
+        },
+        {
+          "text": "Yeah, well, the hotels weren't exactly five star. ",
+          "translation": "是啊 没怎么住五星酒店"
+        },
+        {
+          "text": "I think you look great. ",
+          "translation": "我觉得你们看上去很棒"
+        },
+        {
+          "text": "Yeah, I'm back. ",
+          "translation": "是啊 我回来了"
+        },
+        {
+          "text": "Hi, Bruce. ",
+          "translation": "你好啊 布鲁斯"
+        },
+        {
+          "text": "Nat. ",
+          "translation": "小娜"
+        },
+        {
+          "text": "This is awkward. ",
+          "translation": "好尴尬"
+        },
+        {
+          "text": "So we gotta assume they're coming back, right? ",
+          "translation": "那他们还会再回来吧"
+        },
+        {
+          "text": "And they can clearly find us. ",
+          "translation": "他们显然能找到我们"
+        },
+        {
+          "text": "We need all hands on deck. Where's Clint?",
+          "translation": "我们得全体出动 克林特呢"
+        },
+        {
+          "text": "After the whole Accords situation, ",
+          "translation": "《协议》的事后"
+        },
+        {
+          "text": "he and Scott took a deal. ",
+          "translation": "他和斯科特做了协议"
+        },
+        {
+          "text": "It was too tough on their families. They're on house arrest. ",
+          "translation": "他们的家人承受不了 所以他们被软禁在家了"
+        },
+        {
+          "text": "- Who's Scott? - Ant-Man. ",
+          "translation": "-斯科特是谁 -蚁人"
+        },
+        {
+          "text": "There's an Ant-Man and a Spider-Man? ",
+          "translation": "有蚁人还有蜘蛛侠"
+        },
+        {
+          "text": "Okay, look. ",
+          "translation": "好吧"
+        },
+        {
+          "text": "Thanos has the biggest army in the universe... ",
+          "translation": "灭霸有全宇宙最大的军队"
+        },
+        {
+          "text": "and he is not gonna stop until he gets...",
+          "translation": "他不会罢休的 除非他得到"
+        },
+        {
+          "text": "Vision's stone. ",
+          "translation": "幻视的宝石"
+        },
+        {
+          "text": "Then we have to protect it. ",
+          "translation": "那我们得保护它"
+        },
+        {
+          "text": "No, we have to destroy it. ",
+          "translation": "不 我们得毁掉它"
+        },
+        {
+          "text": "I've been giving a good deal of thought ",
+          "translation": "我好好想过了"
+        },
+        {
+          "text": "to this entity in my head. ",
+          "translation": "我脑袋上的这东西"
+        },
+        {
+          "text": "About its nature. ",
+          "translation": "关于它的性质"
+        },
+        {
+          "text": "But also its composition. ",
+          "translation": "以及它的组成"
+        },
+        {
+          "text": "I think if it were exposed ",
+          "translation": "我觉得如果它遭遇"
+        },
+        {
+          "text": "to a sufficiently powerful energy source...",
+          "translation": "足够强大的能量源"
+        },
+        {
+          "text": "something very similar to its own signature, perhaps... ",
+          "translation": "特性类似其本身的能量 那或许"
+        },
+        {
+          "text": "its molecular integrity could fail. ",
+          "translation": "它的分子完整性就会被破坏"
+        },
+        {
+          "text": "Yeah, and you with it. ",
+          "translation": "你也会随之被摧毁"
+        },
+        {
+          "text": "We're not having this conversation. ",
+          "translation": "这不是个选择"
+        },
+        {
+          "text": "Eliminating the stone is the only way ",
+          "translation": "只有销毁宝石"
+        },
+        {
+          "text": "to be certain that Thanos can't get it. ",
+          "translation": "才能确保灭霸拿不到它"
+        },
+        {
+          "text": "That's too high a price. ",
+          "translation": "那代价太高了"
+        },
+        {
+          "text": "Only you have the power to pay it.",
+          "translation": "只有你有能力付出这代价"
+        },
+        {
+          "text": "Thanos threatens half the universe. ",
+          "translation": "灭霸威胁宇宙一半的生命"
+        },
+        {
+          "text": "One life cannot stand in the way of defeating him. ",
+          "translation": "不能让一人的生命阻碍战胜他的希望"
+        },
+        {
+          "text": "But it should. ",
+          "translation": "这样不对"
+        },
+        {
+          "text": "We don't trade lives, Vision. ",
+          "translation": "我们不以命换命 幻视"
+        },
+        {
+          "text": "Captain, 70 years ago, you laid down your life... ",
+          "translation": "队长 70年前 你付出生命"
+        },
+        {
+          "text": "to save how many millions of people? ",
+          "translation": "来挽救了多少人"
+        },
+        {
+          "text": "Tell me, why is this any different? ",
+          "translation": "告诉我 这有什么不同"
+        },
+        {
+          "text": "Because you might have a choice.",
+          "translation": "因为 你可能还有选择"
+        },
+        {
+          "text": "Your mind is made up ",
+          "translation": "你的心灵是由"
+        },
+        {
+          "text": "of a complex construct of overlays. ",
+          "translation": "许多东西叠加而成的"
+        },
+        {
+          "text": "Jarvis, Ultron, Tony, me, the stone. ",
+          "translation": "贾维斯 奥创 托尼 我 宝石"
+        },
+        {
+          "text": "All of them mixed together, ",
+          "translation": "他们混在了一起"
+        },
+        {
+          "text": "all of them learning from one another. ",
+          "translation": "彼此学习"
+        },
+        {
+          "text": "You're saying Vision isn't just the stone? ",
+          "translation": "你是说幻视并不只是那块宝石"
+        },
+        {
+          "text": "I'm saying that if we take out the stone... ",
+          "translation": "我是说 如果我们取出宝石"
+        },
+        {
+          "text": "there's still a whole lot of Vision left.",
+          "translation": "还剩下不少的幻视"
+        },
+        {
+          "text": "Perhaps the best parts. ",
+          "translation": "或许还是最好的部分"
+        },
+        {
+          "text": "Can we do that? ",
+          "translation": "这能做到吗"
+        },
+        {
+          "text": "Not me, not here. ",
+          "translation": "我在这里是不行"
+        },
+        {
+          "text": "Well, you better find someone ",
+          "translation": "那你最好赶紧找到"
+        },
+        {
+          "text": "and somewhere fast. ",
+          "translation": "合适的地方和人"
+        },
+        {
+          "text": "Ross isn't just gonna let you guys ",
+          "translation": "罗斯可不会让你们"
+        },
+        {
+          "text": "have your old rooms back. ",
+          "translation": "再回老房间住"
+        },
+        {
+          "text": "I know somewhere. ",
+          "translation": "我知道个地方"
+        },
+        {
+          "text": "The Kingsguard ",
+          "translation": "御林护卫"
+        },
+        {
+          "text": "and the Dora Milaje have been alerted. ",
+          "translation": "和女子皇家护卫队都已得到通知"
+        },
+        {
+          "text": "And the Border Tribe? ",
+          "translation": "边境部落呢"
+        },
+        {
+          "text": "Those that are left.",
+          "translation": "还剩的都通知了"
+        },
+        {
+          "text": "Send word to the Jabari as well. ",
+          "translation": "派人传话去贾巴里"
+        },
+        {
+          "text": "M'Baku likes a good fight. ",
+          "translation": "姆巴库就喜欢好好打一场"
+        },
+        {
+          "text": "And what of this one? ",
+          "translation": "他呢"
+        },
+        {
+          "text": "This one may be tired of war. ",
+          "translation": "他可能已经厌倦了战争"
+        },
+        {
+          "text": "But the White Wolf has rested long enough. ",
+          "translation": "但白狼已经休息够久了"
+        },
+        {
+          "text": "Where's the fight? ",
+          "translation": "哪里要打仗了"
+        },
+        {
+          "text": "On its way. ",
+          "translation": "他们就来"
+        },
+        {
+          "text": "In all the time I've served Thanos... ",
+          "translation": "我为灭霸效力这么久"
+        },
+        {
+          "text": "I have never failed him. ",
+          "translation": "从未让他失望过"
+        },
+        {
+          "text": "If I were to reach our rendezvous on Titan...",
+          "translation": "如果我赶到了我们泰坦星的汇合点"
+        },
+        {
+          "text": "with the Time Stone still attached ",
+          "translation": "而时间宝石还连在"
+        },
+        {
+          "text": "to your vaguely irritating person... ",
+          "translation": "你这讨厌鬼身上"
+        },
+        {
+          "text": "there would be judgment. ",
+          "translation": "我会受到 责罚的"
+        },
+        {
+          "text": "Give me... ",
+          "translation": "给我"
+        },
+        {
+          "text": "the stone. ",
+          "translation": "宝石"
+        },
+        {
+          "text": "You're a seriously loyal piece of outerwear, aren't you? ",
+          "translation": "你还真是件忠心耿耿的外套啊"
+        },
+        {
+          "text": "Yeah, uh, speaking of loyalty... ",
+          "translation": "说到忠诚"
+        },
+        {
+          "text": "What the... ",
+          "translation": "什么..."
+        },
+        {
+          "text": "- I know what you're gonna say. - You should not be here.",
+          "translation": "-我知道你要说什么 -你不该在这儿的"
+        },
+        {
+          "text": "- I was gonna go home. - I don't wanna hear it. ",
+          "translation": "-我本想回家的 -我不想听"
+        },
+        {
+          "text": "But it was such a long way down ",
+          "translation": "但下去的路好远啊"
+        },
+        {
+          "text": "and I just thought about you on the way... ",
+          "translation": "我路上就在想你"
+        },
+        {
+          "text": "And now I gotta hear it. ",
+          "translation": "你还说上了"
+        },
+        {
+          "text": "...and kinda stuck to the side of the ship. ",
+          "translation": "然后我就卡在飞船边上了"
+        },
+        {
+          "text": "And this suit is ridiculously intuitive, ",
+          "translation": "这件战衣的直觉特别准"
+        },
+        {
+          "text": "- by the way. - God damn it.",
+          "translation": "-真的 -该死"
+        },
+        {
+          "text": "So, if anything, it's kinda your fault that I'm here. ",
+          "translation": "所以如果要说 我在这儿其实怪你"
+        },
+        {
+          "text": "- What did you just say? - I take that back. ",
+          "translation": "-你说什么 -我收回"
+        },
+        {
+          "text": "And now, I'm here in space. ",
+          "translation": "现在 我在外太空里了"
+        },
+        {
+          "text": "Yeah, right where I didn't want you to be. ",
+          "translation": "是啊 在我不想要你在的地方"
+        },
+        {
+          "text": "This isn't Coney Island. This isn't a field trip. ",
+          "translation": "这里不是科尼岛 不是学校出游"
+        },
+        {
+          "text": "This is a one-way ticket. ",
+          "translation": "这可是有去无回"
+        },
+        {
+          "text": "You hear me? Don't pretend you thought this through.",
+          "translation": "听到了吗 别假装你都想清楚了"
+        },
+        {
+          "text": "- No, I did think this through. - I know you didn't. ",
+          "translation": "-不 我想清楚了 -你肯定没有"
+        },
+        {
+          "text": "You could not have possibly thought this through. ",
+          "translation": "你根本不可能想清楚了"
+        },
+        {
+          "text": "You can't be a friendly neighborhood Spider-Man... ",
+          "translation": "我想当个友好邻居蜘蛛侠"
+        },
+        {
+          "text": "if there's no neighborhood. ",
+          "translation": "但没有邻居了还怎么做"
+        },
+        {
+          "text": "Okay, that didn't really make sense, ",
+          "translation": "好吧 这话不是很通"
+        },
+        {
+          "text": "but you know what I'm trying to say. ",
+          "translation": "但你明白我想说什么"
+        },
+        {
+          "text": "Come on. We got a situation.",
+          "translation": "好了 还有情况要处理呢"
+        },
+        {
+          "text": "See him down there? He's in trouble. ",
+          "translation": "看到下面那个了吗 他有麻烦了"
+        },
+        {
+          "text": "What's your plan? ",
+          "translation": "你有什么计划"
+        },
+        {
+          "text": "Go. ",
+          "translation": "说吧"
+        },
+        {
+          "text": "Okay, okay... ",
+          "translation": "好吧"
+        },
+        {
+          "text": "Okay. Did you ever see this really old movie, Aliens? ",
+          "translation": "好吧 你看过一部特老的电影《异形》吗"
+        },
+        {
+          "text": "Painful, aren't they? ",
+          "translation": "疼吧 是不是"
+        },
+        {
+          "text": "They were originally designed for microsurgery. ",
+          "translation": "原本是用来做显微手术的"
+        },
+        {
+          "text": "And any one of them... ",
+          "translation": "任何一个"
+        },
+        {
+          "text": "could end your friend's life in an instant.",
+          "translation": "都能瞬间杀死你的朋友"
+        },
+        {
+          "text": "I gotta tell you, he's not really my friend. ",
+          "translation": "我得告诉你 他算不上是我的朋友"
+        },
+        {
+          "text": "Saving his life is more of a professional courtesy. ",
+          "translation": "救他命更多是职业上的礼貌"
+        },
+        {
+          "text": "You've saved nothing. ",
+          "translation": "你什么都没救"
+        },
+        {
+          "text": "Your powers are inconsequential compared to mine. ",
+          "translation": "你的力量跟我比微不足道"
+        },
+        {
+          "text": "Yeah, but the kid's seen more movies. ",
+          "translation": "是啊 但那孩子看的电影多"
+        },
+        {
+          "text": "Yes! Wait. What are those? ",
+          "translation": "棒啊 等等 这是什么"
+        },
+        {
+          "text": "Hey, we haven't officially met. ",
+          "translation": "我们还没正式介绍过呢"
+        },
+        {
+          "text": "Cool.",
+          "translation": "好吧"
+        },
+        {
+          "text": "We gotta turn this ship around. ",
+          "translation": "我们得调头回去"
+        },
+        {
+          "text": "Yeah, now he wants to run. ",
+          "translation": "是啊 他现在想跑了"
+        },
+        {
+          "text": "- Great plan. - No, I want to protect the stone. ",
+          "translation": "-好计划 -我想保护宝石"
+        },
+        {
+          "text": "And I want you to thank me. ",
+          "translation": "我还想要你谢我呢"
+        },
+        {
+          "text": "Now, go ahead. I'm listening. ",
+          "translation": "说吧 我听着呢"
+        },
+        {
+          "text": "For what? Nearly blasting me into space? ",
+          "translation": "谢什么 差点把我轰进太空里吗"
+        },
+        {
+          "text": "Who just saved your magical ass? Me.",
+          "translation": "刚是谁救了你个魔法师 是我"
+        },
+        {
+          "text": "I seriously don't know how you fit your head into that helmet. ",
+          "translation": "真不知道你这么膨胀的脑袋怎么塞得进头盔里"
+        },
+        {
+          "text": "Admit it, you should've ducked out when I told you to. ",
+          "translation": "承认吧 你早该听我的躲起来"
+        },
+        {
+          "text": "I tried to bench you. You refused. ",
+          "translation": "我让你别插手的 你不肯"
+        },
+        {
+          "text": "Unlike everyone else in your life, I don't work for you. ",
+          "translation": "不像你人生中的其他所有人 我不为你工作"
+        },
+        {
+          "text": "And due to that fact, ",
+          "translation": "因为这个"
+        },
+        {
+          "text": "we're now in a flying doughnut...",
+          "translation": "我们现在在一艘飞行甜甜圈上"
+        },
+        {
+          "text": "billions of miles from Earth with no backup. ",
+          "translation": "离地球十万八千里 还没有后援"
+        },
+        {
+          "text": "- I'm backup. - No, you're a stowaway. ",
+          "translation": "-我是后援 -不 你是偷渡的"
+        },
+        {
+          "text": "The adults are talking. ",
+          "translation": "大人说话呢"
+        },
+        {
+          "text": "I'm sorry, I'm confused as to the relationship here. ",
+          "translation": "抱歉 我搞不懂你们什么关系"
+        },
+        {
+          "text": "What is he, your ward? ",
+          "translation": "他是你的养子吗"
+        },
+        {
+          "text": "No. ",
+          "translation": "不是"
+        },
+        {
+          "text": "- I'm Peter, by the way. - Doctor Strange. ",
+          "translation": "-我是彼得 -斯特兰奇博士[奇异博士]"
+        },
+        {
+          "text": "You're using our made-up names. ",
+          "translation": "你在用诨号吗"
+        },
+        {
+          "text": "I'm Spider-Man, then.",
+          "translation": "那我是蜘蛛侠"
+        },
+        {
+          "text": "This ship is self-correcting its course. ",
+          "translation": "这艘船在自我纠正航线"
+        },
+        {
+          "text": "Thing's on autopilot. ",
+          "translation": "它在自动驾驶"
+        },
+        {
+          "text": "Can we control it? ",
+          "translation": "我们能控制它吗"
+        },
+        {
+          "text": "Fly us home? ",
+          "translation": "飞回家"
+        },
+        {
+          "text": "- Stark? - Yeah. ",
+          "translation": "-斯塔克 -嗯"
+        },
+        {
+          "text": "Can you get us home? ",
+          "translation": "你能带我们回家吗"
+        },
+        {
+          "text": "Yeah, I heard you. ",
+          "translation": "我听到了"
+        },
+        {
+          "text": "I'm thinking I'm not so sure we should. ",
+          "translation": "我在想 或许我们不该回去"
+        },
+        {
+          "text": "Under no circumstances ",
+          "translation": "我们决不能"
+        },
+        {
+          "text": "can we bring the Time Stone to Thanos. ",
+          "translation": "把时间宝石送去灭霸那里"
+        },
+        {
+          "text": "I don't think you quite understand",
+          "translation": "你恐怕还不明白"
+        },
+        {
+          "text": "- what's at stake here. - What? No. ",
+          "translation": "-事情的严重性吧 -什么 不"
+        },
+        {
+          "text": "It's you who doesn't understand... ",
+          "translation": "是你不明白"
+        },
+        {
+          "text": "that Thanos has been inside my head for six years. ",
+          "translation": "灭霸萦绕我的脑海六年了"
+        },
+        {
+          "text": "Since he sent an army to New York ",
+          "translation": "自从他派了支军队去纽约"
+        },
+        {
+          "text": "and now he's back. ",
+          "translation": "现在他又回来了"
+        },
+        {
+          "text": "And I don't know what to do. ",
+          "translation": "我不知道该怎么办"
+        },
+        {
+          "text": "So I'm not so sure ",
+          "translation": "所以我不能确定"
+        },
+        {
+          "text": "if it's a better plan to fight him on our turf or his...",
+          "translation": "是该在我们的地盘还是他的地盘跟他打"
+        },
+        {
+          "text": "but you saw what they did, what they can do. ",
+          "translation": "但你看到了他们做的事 看到了他们能做什么"
+        },
+        {
+          "text": "At least on his turf, he's not expecting it. ",
+          "translation": "至少去他的地盘 还能出其不意"
+        },
+        {
+          "text": "So I say we take the fight to him. ",
+          "translation": "我说 我们打上门去"
+        },
+        {
+          "text": "Doctor. ",
+          "translation": "博士"
+        },
+        {
+          "text": "Do you concur? ",
+          "translation": "你同意吗"
+        },
+        {
+          "text": "All right, Stark. We go to him. ",
+          "translation": "好吧 斯塔克 我们去找他"
+        },
+        {
+          "text": "But you have to understand... ",
+          "translation": "但你要明白"
+        },
+        {
+          "text": "if it comes to saving you ",
+          "translation": "如果我要选择救你"
+        },
+        {
+          "text": "or the kid or the Time Stone...",
+          "translation": "那孩子 或是时间宝石"
+        },
+        {
+          "text": "I will not hesitate to let either of you die. ",
+          "translation": "我会毫不犹豫地任你们死去"
+        },
+        {
+          "text": "I can't, because the universe depends on it. ",
+          "translation": "我必须如此 因为这事关宇宙的命运"
+        },
+        {
+          "text": "Nice. Good, moral compass. ",
+          "translation": "好 好三观"
+        },
+        {
+          "text": "We're straight. ",
+          "translation": "我们没问题了"
+        },
+        {
+          "text": "All right, kid. ",
+          "translation": "好吧 小子"
+        },
+        {
+          "text": "You're an Avenger now. ",
+          "translation": "你是复仇者了"
+        },
+        {
+          "text": "I thought you might be hungry. ",
+          "translation": "我觉得你可能饿了"
+        },
+        {
+          "text": "I always hated that chair. ",
+          "translation": "我一直讨厌那椅子"
+        },
+        {
+          "text": "So I've been told. ",
+          "translation": "我听说了"
+        },
+        {
+          "text": "Even so, I'd hoped you'd sit in it one day.",
+          "translation": "即便如此 我还是希望有天你能坐上去"
+        },
+        {
+          "text": "I hated this room. ",
+          "translation": "我讨厌这个房间"
+        },
+        {
+          "text": "This ship. ",
+          "translation": "这艘飞船"
+        },
+        {
+          "text": "I hated my life. ",
+          "translation": "我讨厌我曾经的生活"
+        },
+        {
+          "text": "You told me that too. ",
+          "translation": "这你也跟我说过"
+        },
+        {
+          "text": "Every day. ",
+          "translation": "每天都说"
+        },
+        {
+          "text": "For almost 20 years. ",
+          "translation": "说了将近20年"
+        },
+        {
+          "text": "I was a child when you took me. ",
+          "translation": "你带走我时 我还是孩子"
+        },
+        {
+          "text": "I saved you. ",
+          "translation": "我救了你"
+        },
+        {
+          "text": "No. ",
+          "translation": "不"
+        },
+        {
+          "text": "No. We were happy on my home planet. ",
+          "translation": "不 我们在母星上时 本来很幸福"
+        },
+        {
+          "text": "Going to bed hungry... ",
+          "translation": "饿着肚子睡觉"
+        },
+        {
+          "text": "scrounging for scraps.",
+          "translation": "到处找残羹冷炙"
+        },
+        {
+          "text": "Your planet was on the brink of collapse. ",
+          "translation": "你的星球当时已濒临崩溃"
+        },
+        {
+          "text": "I'm the one who stopped that. ",
+          "translation": "是我阻止了那发生"
+        },
+        {
+          "text": "Do you know what's happened since then? ",
+          "translation": "你知道它后来怎么样了吗"
+        },
+        {
+          "text": "The children born... ",
+          "translation": "新生的孩子"
+        },
+        {
+          "text": "have known nothing but full bellies and clear skies. ",
+          "translation": "都能吃饱肚子 看到清澈的天空"
+        },
+        {
+          "text": "It's a paradise. ",
+          "translation": "那里成了天堂"
+        },
+        {
+          "text": "Because you murdered half the planet. ",
+          "translation": "因为你杀了半个星球的人"
+        },
+        {
+          "text": "A small price to pay for salvation. ",
+          "translation": "为得到拯救 这只是小小代价"
+        },
+        {
+          "text": "You're insane.",
+          "translation": "你疯了"
+        },
+        {
+          "text": "Little one, it's a simple calculus. ",
+          "translation": "小家伙 这只是简单的数学"
+        },
+        {
+          "text": "This universe is finite, its resources finite. ",
+          "translation": "宇宙是有限的 资源也是有限的"
+        },
+        {
+          "text": "If life is left unchecked, life will cease to exist. ",
+          "translation": "如果生命不加以控制 就会消亡"
+        },
+        {
+          "text": "It needs correction. ",
+          "translation": "它需要纠正"
+        },
+        {
+          "text": "You don't know that! ",
+          "translation": "这你怎么知道"
+        },
+        {
+          "text": "I'm the only one who knows that. ",
+          "translation": "只有我知道这个道理"
+        },
+        {
+          "text": "At least, I'm the only one with the will to act on it. ",
+          "translation": "至少 只有我愿意为此采取行动"
+        },
+        {
+          "text": "For a time...",
+          "translation": "曾经"
+        },
+        {
+          "text": "you had that same will... ",
+          "translation": "你也有那样的意愿"
+        },
+        {
+          "text": "as you fought by my side. ",
+          "translation": "与我一同战斗"
+        },
+        {
+          "text": "Daughter. ",
+          "translation": "女儿"
+        },
+        {
+          "text": "I'm not your daughter. ",
+          "translation": "我不是你的女儿"
+        },
+        {
+          "text": "Everything I hate about myself you taught me. ",
+          "translation": "我恨自己的一切都是你教的"
+        },
+        {
+          "text": "And, in doing so, ",
+          "translation": "而你因此"
+        },
+        {
+          "text": "made you the fiercest woman in the galaxy. ",
+          "translation": "也成了银河系里最威猛的女人"
+        },
+        {
+          "text": "That's why I trusted you to find the Soul Stone. ",
+          "translation": "所以我派你去寻找灵魂宝石"
+        },
+        {
+          "text": "I'm sorry I disappointed you. ",
+          "translation": "抱歉我让你失望了"
+        },
+        {
+          "text": "I am disappointed.",
+          "translation": "我是失望"
+        },
+        {
+          "text": "But not because you didn't find it. ",
+          "translation": "但不是因为你没找到"
+        },
+        {
+          "text": "But because you did. ",
+          "translation": "是因为你找到了"
+        },
+        {
+          "text": "And you lied. ",
+          "translation": "但你却撒谎了"
+        },
+        {
+          "text": "Nebula. ",
+          "translation": "星云"
+        },
+        {
+          "text": "Don't do this. ",
+          "translation": "别这样"
+        },
+        {
+          "text": "Some time ago, ",
+          "translation": "一段时间之前"
+        },
+        {
+          "text": "your sister snuck aboard this ship to kill me. ",
+          "translation": "你妹妹溜上船来杀我"
+        },
+        {
+          "text": "Please don't do this. ",
+          "translation": "求你别这样"
+        },
+        {
+          "text": "And very nearly succeeded. ",
+          "translation": "还差点成功了"
+        },
+        {
+          "text": "So I brought her here. ",
+          "translation": "所以我把她带来了这里"
+        },
+        {
+          "text": "To talk. ",
+          "translation": "好跟她谈谈"
+        },
+        {
+          "text": "Stop. Stop it.",
+          "translation": "住手 住手"
+        },
+        {
+          "text": "I swear to you on my life. ",
+          "translation": "我以生命起誓"
+        },
+        {
+          "text": "I never found the Soul Stone. ",
+          "translation": "我没找到灵魂宝石"
+        },
+        {
+          "text": "Accessing memory files. ",
+          "translation": "读取记忆文件"
+        },
+        {
+          "text": "You know what he's about to do. ",
+          "translation": "你知道他要做什么"
+        },
+        {
+          "text": "He's finally ready, and he's going for the stones. ",
+          "translation": "他总算准备好了 他要去找宝石"
+        },
+        {
+          "text": "- All of them. - He can never get them all. ",
+          "translation": "-所有宝石 -他不可能得到所有宝石"
+        },
+        {
+          "text": "He will! ",
+          "translation": "他会的"
+        },
+        {
+          "text": "He can't, Nebula. ",
+          "translation": "他不能 星云"
+        },
+        {
+          "text": "Because I found the map to the Soul Stone...",
+          "translation": "因为我找到了灵魂宝石的地图"
+        },
+        {
+          "text": "and I burned it to ash. I burned it. ",
+          "translation": "然后把它烧成了灰 我把它烧了"
+        },
+        {
+          "text": "You're strong. ",
+          "translation": "你很强壮"
+        },
+        {
+          "text": "Me. ",
+          "translation": "这是我教的"
+        },
+        {
+          "text": "You're generous. ",
+          "translation": "你很慷慨"
+        },
+        {
+          "text": "Me. ",
+          "translation": "这是我教的"
+        },
+        {
+          "text": "But I never taught you to lie. ",
+          "translation": "但我可没教过你撒谎"
+        },
+        {
+          "text": "That's why you're so bad at it. ",
+          "translation": "所以你很不擅长"
+        },
+        {
+          "text": "Where is the Soul Stone? ",
+          "translation": "灵魂宝石在哪"
+        },
+        {
+          "text": "Vormir! ",
+          "translation": "沃密尔星球"
+        },
+        {
+          "text": "The stone is on Vormir. ",
+          "translation": "宝石在沃密尔"
+        },
+        {
+          "text": "Show me. ",
+          "translation": "带我去"
+        },
+        {
+          "text": "I am Groot.",
+          "translation": "我是格鲁特"
+        },
+        {
+          "text": "Tinkle in the cup. ",
+          "translation": "在杯子里尿"
+        },
+        {
+          "text": "We're not looking. What's there to see? ",
+          "translation": "我们不看 有什么可看的"
+        },
+        {
+          "text": "What's a twig? Everybody's seen a twig before. ",
+          "translation": "小树枝是什么 谁都见过小树枝"
+        },
+        {
+          "text": "I am Groot. ",
+          "translation": "我是格鲁特"
+        },
+        {
+          "text": "Tree, pour what's in the cup ",
+          "translation": "树人 把杯子里的东西"
+        },
+        {
+          "text": "out into space and go in the cup again. ",
+          "translation": "倒进太空里 然后再用杯子"
+        },
+        {
+          "text": "You speak Groot? ",
+          "translation": "你会格鲁特语"
+        },
+        {
+          "text": "Yes, they taught it on Asgard. It was an elective. ",
+          "translation": "阿斯加德教这个 选修课"
+        },
+        {
+          "text": "I am Groot. ",
+          "translation": "我是格鲁特"
+        },
+        {
+          "text": "You'll know when we're close.",
+          "translation": "等我们快到了你会知道的"
+        },
+        {
+          "text": "Nidavellir's forge harnesses ",
+          "translation": "尼德威阿尔的锻炉汲取"
+        },
+        {
+          "text": "the blazing power of a neutron star. ",
+          "translation": "一颗中子星的炙热能量"
+        },
+        {
+          "text": "It's the birthplace of my hammer. ",
+          "translation": "我的锤子就是在那里铸造的"
+        },
+        {
+          "text": "It's truly awesome. ",
+          "translation": "可赞了"
+        },
+        {
+          "text": "Okay, time to be the captain. ",
+          "translation": "好吧 该拿出船长的样子了"
+        },
+        {
+          "text": "So, dead brother, huh? ",
+          "translation": "弟弟死了啊"
+        },
+        {
+          "text": "Yeah, that could be annoying. ",
+          "translation": "嗯 那是挺烦人的"
+        },
+        {
+          "text": "Well, he's been dead before. ",
+          "translation": "他以前也死过"
+        },
+        {
+          "text": "But, no, this time I think it really might be true.",
+          "translation": "但这次可能是真的了"
+        },
+        {
+          "text": "And you said your sister and your dad? ",
+          "translation": "你说你还有姐姐和爸爸"
+        },
+        {
+          "text": "Both dead. ",
+          "translation": "都死了"
+        },
+        {
+          "text": "But still got a mom, though? ",
+          "translation": "还有妈妈吧"
+        },
+        {
+          "text": "Killed by a dark elf. ",
+          "translation": "被黑暗精灵杀了"
+        },
+        {
+          "text": "A best friend? ",
+          "translation": "最好朋友呢"
+        },
+        {
+          "text": "Stabbed through the heart. ",
+          "translation": "利刃穿心而死"
+        },
+        {
+          "text": "You sure you're up to this particular murder mission? ",
+          "translation": "你真想执行这趟杀人任务吗"
+        },
+        {
+          "text": "Absolutely. ",
+          "translation": "非常想"
+        },
+        {
+          "text": "Rage and vengeance, anger, loss, regret... ",
+          "translation": "愤怒 复仇 怒火 失去 后悔"
+        },
+        {
+          "text": "they're all tremendous motivators.",
+          "translation": "都是很好的动力"
+        },
+        {
+          "text": "They really clear the mind. ",
+          "translation": "让人脑袋很清醒"
+        },
+        {
+          "text": "So I'm good to go. ",
+          "translation": "我没问题的"
+        },
+        {
+          "text": "Yeah, but this Thanos we're talkin' about... ",
+          "translation": "是啊 但这个灭霸"
+        },
+        {
+          "text": "he's the toughest there is. ",
+          "translation": "他可是最厉害的"
+        },
+        {
+          "text": "- Well, he's never fought me. - Yeah, he has. ",
+          "translation": "-他是没打过我 -他打过的"
+        },
+        {
+          "text": "He's never fought me twice. ",
+          "translation": "他没打过我两次"
+        },
+        {
+          "text": "And I'm getting a new hammer, don't forget. ",
+          "translation": "别忘了 我还要去铸把新锤子"
+        },
+        {
+          "text": "It better be some hammer. ",
+          "translation": "这锤子最好厉害"
+        },
+        {
+          "text": "You know, I'm 1,500 years old.",
+          "translation": "我1500岁了"
+        },
+        {
+          "text": "I've killed twice as many enemies as that. ",
+          "translation": "我杀过的敌人是我岁数的一倍"
+        },
+        {
+          "text": "And every one of them would've rather killed me, ",
+          "translation": "他们每个人都想杀死我"
+        },
+        {
+          "text": "but none succeeded. ",
+          "translation": "但没人成功过"
+        },
+        {
+          "text": "I'm only alive because fate wants me alive. ",
+          "translation": "我还活着是因为命运希望我活着"
+        },
+        {
+          "text": "Thanos is just the latest in a long line of bastards... ",
+          "translation": "灭霸只是又一个这样的混蛋"
+        },
+        {
+          "text": "and he'll be the latest to feel my vengeance. ",
+          "translation": "而他会是又一个我复仇的对象"
+        },
+        {
+          "text": "Fate wills it so.",
+          "translation": "这是命运的意愿"
+        },
+        {
+          "text": "And what if you're wrong? ",
+          "translation": "如果你错了呢"
+        },
+        {
+          "text": "If I'm wrong, then... ",
+          "translation": "如果我错了"
+        },
+        {
+          "text": "what more could I lose? ",
+          "translation": "那我还有什么可失去的呢"
+        },
+        {
+          "text": "I could lose a lot. ",
+          "translation": "我可以失去很多"
+        },
+        {
+          "text": "Me, personally, I could lose a lot. ",
+          "translation": "我个人而言可以失去很多呢"
+        },
+        {
+          "text": "Okay. ",
+          "translation": "好吧"
+        },
+        {
+          "text": "If fate does want you to kill that crapsack... ",
+          "translation": "如果命运真希望你杀了那混球"
+        },
+        {
+          "text": "you're gonna need more than one stupid eyeball. ",
+          "translation": "你会需要不止一颗眼球"
+        },
+        {
+          "text": "- What's this? - What's it look like?",
+          "translation": "-这是什么 -你说呢"
+        },
+        {
+          "text": "Some jerk lost a bet with me on Contraxia. ",
+          "translation": "康特西亚星球上一个混蛋打赌输给我的"
+        },
+        {
+          "text": "He gave you his eye? ",
+          "translation": "他把眼睛给你了"
+        },
+        {
+          "text": "No, he gave me 100 credits. ",
+          "translation": "不 他给了我100信用点"
+        },
+        {
+          "text": "I snuck into his room later that night and stole his eye. ",
+          "translation": "我那晚稍后溜进了他房里偷走了他的眼睛"
+        },
+        {
+          "text": "Thank you, sweet rabbit. ",
+          "translation": "谢谢 好兔子"
+        },
+        {
+          "text": "I would've washed that. ",
+          "translation": "你该洗洗的"
+        },
+        {
+          "text": "The only way I could sneak it off Contraxia was up my... ",
+          "translation": "我唯一能把它从康特西亚偷出来的办法就是塞进我"
+        },
+        {
+          "text": "Hey, we're here!",
+          "translation": "我们到了"
+        },
+        {
+          "text": "I don't think this thing works. ",
+          "translation": "这玩意好像不好使"
+        },
+        {
+          "text": "Everything seems dark. ",
+          "translation": "怎么暗乎乎的"
+        },
+        {
+          "text": "It ain't the eye. ",
+          "translation": "不是眼睛的问题"
+        },
+        {
+          "text": "Something's wrong. ",
+          "translation": "情况不对"
+        },
+        {
+          "text": "The star's gone out. ",
+          "translation": "中子星熄灭了"
+        },
+        {
+          "text": "And the rings are frozen. ",
+          "translation": "环也冻住了"
+        },
+        {
+          "text": "I hope these dwarves ",
+          "translation": "希望这些矮人"
+        },
+        {
+          "text": "are better at forging than they are cleaning. ",
+          "translation": "铸造的本事比打扫强"
+        },
+        {
+          "text": "Maybe they realized that ",
+          "translation": "或许他们是意识到"
+        },
+        {
+          "text": "they live in a junk pile in the middle of space.",
+          "translation": "自己住在太空里的一个垃圾堆里"
+        },
+        {
+          "text": "This forge hasn't gone dark in centuries. ",
+          "translation": "这个锻炉几世纪都没熄过火了"
+        },
+        {
+          "text": "You said Thanos had a gauntlet, right? ",
+          "translation": "你说灭霸有个手套 是吧"
+        },
+        {
+          "text": "Yes, why? ",
+          "translation": "对 怎么"
+        },
+        {
+          "text": "It look anything like that? ",
+          "translation": "像那样的吗"
+        },
+        {
+          "text": "I am Groot. ",
+          "translation": "我是格鲁特"
+        },
+        {
+          "text": "Go back to the pod. ",
+          "translation": "回飞行舱去"
+        },
+        {
+          "text": "Eitri, wait! ",
+          "translation": "伊特里 等等"
+        },
+        {
+          "text": "Stop! ",
+          "translation": "住手"
+        },
+        {
+          "text": "Stop. ",
+          "translation": "住手"
+        },
+        {
+          "text": "Thor? ",
+          "translation": "托尔"
+        },
+        {
+          "text": "What happened here? ",
+          "translation": "这里发生了什么"
+        },
+        {
+          "text": "You were supposed to protect us.",
+          "translation": "你本该保护我们的"
+        },
+        {
+          "text": "Asgard was supposed to protect us. ",
+          "translation": "阿斯加德本该保护我们的"
+        },
+        {
+          "text": "Asgard is destroyed. ",
+          "translation": "阿斯加德被毁了"
+        },
+        {
+          "text": "Eitri, the glove. What did you do? ",
+          "translation": "伊特里 手套 你做了什么"
+        },
+        {
+          "text": "300 dwarves lived on this ring. ",
+          "translation": "环上住了300个矮人"
+        },
+        {
+          "text": "I thought if I did what he asked, they'd be safe. ",
+          "translation": "我以为如果我听从他的命令 他们就会安全"
+        },
+        {
+          "text": "I made what he wanted. ",
+          "translation": "我造出了他要的东西"
+        },
+        {
+          "text": "A device capable of harnessing the power of the stones. ",
+          "translation": "一件能汲取宝石力量的装置"
+        },
+        {
+          "text": "Then he killed everyone anyway. ",
+          "translation": "然后他还是杀了所有人"
+        },
+        {
+          "text": "All except me.",
+          "translation": "除了我"
+        },
+        {
+          "text": "\"Your life is yours,\" He said. ",
+          "translation": "\"你的命属于你\" 他说"
+        },
+        {
+          "text": "\"But your hands are mine alone.\" ",
+          "translation": "\"但你的手 属于我\""
+        },
+        {
+          "text": "Eitri, this isn't about your hands. ",
+          "translation": "伊特里 你的手不是重点"
+        },
+        {
+          "text": "Every weapon you've ever designed, ",
+          "translation": "你设计的每一件武器"
+        },
+        {
+          "text": "every axe, hammer, sword... ",
+          "translation": "每把斧子 锤子 剑"
+        },
+        {
+          "text": "it's all inside your head. ",
+          "translation": "都在你脑袋里"
+        },
+        {
+          "text": "Now, I know it feels like all hope is lost. ",
+          "translation": "我知道你现在觉得希望尽失"
+        },
+        {
+          "text": "Trust me, I know. ",
+          "translation": "相信我 我知道"
+        },
+        {
+          "text": "But together, you and I, we can kill Thanos.",
+          "translation": "但你我联手 我们能杀了灭霸"
+        },
+        {
+          "text": "Mantis, listen very carefully. ",
+          "translation": "螳螂 听好了"
+        },
+        {
+          "text": "I need you to meet me on Titan. ",
+          "translation": "我需要你去泰坦星见我"
+        },
+        {
+          "text": "Hey, what's going on? ",
+          "translation": "怎么了"
+        },
+        {
+          "text": "I think we're here. ",
+          "translation": "我们好像到了"
+        },
+        {
+          "text": "I don't think this rig has a self-park function. ",
+          "translation": "这玩意恐怕没有自动停车功能"
+        },
+        {
+          "text": "Get your hand inside the steering gimbal. ",
+          "translation": "把手伸到方向装置里"
+        },
+        {
+          "text": "Close those around it. ",
+          "translation": "把这个合上"
+        },
+        {
+          "text": "- You understand? - Yep, got it. ",
+          "translation": "-懂吗 -好的"
+        },
+        {
+          "text": "This was meant for one big guy,",
+          "translation": "这是给一个大块头准备的"
+        },
+        {
+          "text": "- so we gotta move at the same time. - Okay, okay. Ready. ",
+          "translation": "-我们动作得同步 -好的 好了"
+        },
+        {
+          "text": "We might wanna turn. ",
+          "translation": "我们最好转向"
+        },
+        {
+          "text": "Turn! Turn! Turn! ",
+          "translation": "转向 转向啊"
+        },
+        {
+          "text": "You all right? ",
+          "translation": "你没事吧"
+        },
+        {
+          "text": "That was close. ",
+          "translation": "好悬啊"
+        },
+        {
+          "text": "I owe you one. ",
+          "translation": "我欠你的"
+        },
+        {
+          "text": "Let me just say, if aliens ",
+          "translation": "我想说 如果外星人"
+        },
+        {
+          "text": "wind up implanting eggs in my chest or something... ",
+          "translation": "在我胸腔里植入了卵什么的"
+        },
+        {
+          "text": "and I eat one of you, I'm sorry.",
+          "translation": "而我吃掉了你们谁 那我很抱歉"
+        },
+        {
+          "text": "I do not want another single pop culture reference ",
+          "translation": "余下的时间里不许你"
+        },
+        {
+          "text": "out of you for the rest of the trip. You understand? ",
+          "translation": "再提流行文化梗了 懂吗"
+        },
+        {
+          "text": "I'm trying to say that something is coming. ",
+          "translation": "我是想说 有东西过来了"
+        },
+        {
+          "text": "Thanos! ",
+          "translation": "灭霸"
+        },
+        {
+          "text": "Please don't put your eggs in me! ",
+          "translation": "拜托别把你的卵放进我身体里"
+        },
+        {
+          "text": "Stay down, clown. ",
+          "translation": "别动 小丑"
+        },
+        {
+          "text": "Die, blanket of death! ",
+          "translation": "死吧 死亡毯子"
+        },
+        {
+          "text": "Everybody stay where you are. Chill the eff out.",
+          "translation": "都别动 都给我冷静"
+        },
+        {
+          "text": "I'm gonna ask you this one time. ",
+          "translation": "我就问你一次"
+        },
+        {
+          "text": "Where is Gamora? ",
+          "translation": "卡魔拉呢"
+        },
+        {
+          "text": "Yeah. I'll do you one better. Who's Gamora? ",
+          "translation": "我问你个更好的 卡魔拉是谁"
+        },
+        {
+          "text": "I'll do you one better. Why is Gamora? ",
+          "translation": "我问你个更好的 为什么卡魔拉"
+        },
+        {
+          "text": "Tell me where the girl is or I swear to you ",
+          "translation": "告诉我她在哪 否则我发誓"
+        },
+        {
+          "text": "I'm gonna French fry this little freak. ",
+          "translation": "我会把这小怪物烧焦的"
+        },
+        {
+          "text": "Let's do it. You shoot my guy and I'll blast him. Let's go!",
+          "translation": "来吧 你打我的人 我打你的人 来吧"
+        },
+        {
+          "text": "Do it, Quill! I can take it. ",
+          "translation": "动手吧 奎尔 我承受得住"
+        },
+        {
+          "text": "No, he can't take it! ",
+          "translation": "不 他承受不住"
+        },
+        {
+          "text": "She's right. You can't. ",
+          "translation": "她说得对 你承受不住"
+        },
+        {
+          "text": "Oh, yeah? You don't wanna tell me where she is? That's fine. ",
+          "translation": "是吗 你不告诉我她在哪吗 好啊"
+        },
+        {
+          "text": "I'll kill all three of you ",
+          "translation": "我杀了你们三个"
+        },
+        {
+          "text": "and I'll beat it out of Thanos myself. ",
+          "translation": "然后揍到灭霸开口"
+        },
+        {
+          "text": "Starting with you. ",
+          "translation": "从你开始"
+        },
+        {
+          "text": "Wait, what, Thanos? ",
+          "translation": "等等 灭霸"
+        },
+        {
+          "text": "All right, let me ask you this one time.",
+          "translation": "好吧 我问你个问题"
+        },
+        {
+          "text": "What master do you serve? ",
+          "translation": "你效忠哪位主人"
+        },
+        {
+          "text": "What master do I serve? ",
+          "translation": "我效忠哪位主人"
+        },
+        {
+          "text": "What am I supposed to say, \"Jesus\"? ",
+          "translation": "怎么 我该说\"耶稣\"吗"
+        },
+        {
+          "text": "You're from Earth. ",
+          "translation": "你是地球人"
+        },
+        {
+          "text": "I'm not from Earth, I'm from Missouri. ",
+          "translation": "我不是地球人 我是密苏里人"
+        },
+        {
+          "text": "Yeah, that's on Earth, dipshit. ",
+          "translation": "那就是地球 白痴"
+        },
+        {
+          "text": "What are you hassling us for? ",
+          "translation": "你打我们干什么"
+        },
+        {
+          "text": "So you're not with Thanos? ",
+          "translation": "你们不是灭霸的人"
+        },
+        {
+          "text": "With Thanos? ",
+          "translation": "灭霸的人"
+        },
+        {
+          "text": "No, I'm here to kill Thanos.",
+          "translation": "不 我是来杀灭霸的"
+        },
+        {
+          "text": "He took my girl. Wait, who are you? ",
+          "translation": "他带走了我女人 等等 你们是谁"
+        },
+        {
+          "text": "We're the Avengers, man. ",
+          "translation": "我们是复仇者 哥们"
+        },
+        {
+          "text": "You're the ones Thor told us about. ",
+          "translation": "你们是托尔说的人"
+        },
+        {
+          "text": "You know Thor? ",
+          "translation": "你们认识托尔"
+        },
+        {
+          "text": "Yeah. ",
+          "translation": "是啊"
+        },
+        {
+          "text": "Tall guy, not that good-looking, needed saving. ",
+          "translation": "高个 长得不咋样 还需要别人救"
+        },
+        {
+          "text": "Where is he now? ",
+          "translation": "他现在在哪"
+        },
+        {
+          "text": "This is the plan? We're gonna hit him with a brick? ",
+          "translation": "这就是你的计划 用砖头拍他"
+        },
+        {
+          "text": "It's a mold. ",
+          "translation": "这是模具"
+        },
+        {
+          "text": "A king's weapon. ",
+          "translation": "国王的武器"
+        },
+        {
+          "text": "Meant to be the greatest in Asgard.",
+          "translation": "本该是阿斯加德最强大的"
+        },
+        {
+          "text": "In theory, it could even summon the Bifrost. ",
+          "translation": "理论上 它甚至能召唤彩虹桥"
+        },
+        {
+          "text": "Did it have a name? ",
+          "translation": "它有名字吗"
+        },
+        {
+          "text": "Stormbreaker. ",
+          "translation": "风暴斧"
+        },
+        {
+          "text": "That's a bit much. ",
+          "translation": "有点过了"
+        },
+        {
+          "text": "So how do we make it? ",
+          "translation": "要怎么打造它"
+        },
+        {
+          "text": "You'll have to restart the forge. ",
+          "translation": "你得重启锻炉"
+        },
+        {
+          "text": "Awaken the heart of a dying star. ",
+          "translation": "唤醒濒死恒星的核心"
+        },
+        {
+          "text": "Rabbit, fire up the pod. ",
+          "translation": "兔子 启动飞行舱"
+        },
+        {
+          "text": "The hell happened to this planet? ",
+          "translation": "这星球遭遇了什么"
+        },
+        {
+          "text": "It's eight degrees off its axis.",
+          "translation": "偏离自转轴八度"
+        },
+        {
+          "text": "Gravitational pull is all over the place. ",
+          "translation": "引力到处都是"
+        },
+        {
+          "text": "Yeah, we got one advantage. He's coming to us. ",
+          "translation": "我们有一个优势 他会自己来"
+        },
+        {
+          "text": "We'll use it. ",
+          "translation": "我们要利用这一点"
+        },
+        {
+          "text": "All right, I have a plan. ",
+          "translation": "好了 我有个计划"
+        },
+        {
+          "text": "Or at least the beginnings of one. ",
+          "translation": "至少有个大致轮廓"
+        },
+        {
+          "text": "It's pretty simple. We draw him in, ",
+          "translation": "非常简单 我们引他过来"
+        },
+        {
+          "text": "pin him down, get what we need. ",
+          "translation": "把他打趴下 拿到需要的东西"
+        },
+        {
+          "text": "Definitely don't wanna dance with this guy.",
+          "translation": "我可不想跟他纠缠[陪他跳舞]"
+        },
+        {
+          "text": "We just want the gauntlet. ",
+          "translation": "我们只想拿手套"
+        },
+        {
+          "text": "Are you yawning? ",
+          "translation": "你打哈欠"
+        },
+        {
+          "text": "In the middle of this, while I'm breaking it down? ",
+          "translation": "我讲解计划的时候你竟然打哈欠"
+        },
+        {
+          "text": "Did you hear what I said? ",
+          "translation": "你听见我说的了吗"
+        },
+        {
+          "text": "I stopped listening after you said, \"We need a plan.\" ",
+          "translation": "你说\"我们需要计划\"之后我就没在听了"
+        },
+        {
+          "text": "Okay, Mr. Clean is on his own page. ",
+          "translation": "好吧 他沉浸在自己的世界里"
+        },
+        {
+          "text": "See, \"Not winging it\" isn't really what they do. ",
+          "translation": "他们一般不会\"不随机应变\""
+        },
+        {
+          "text": "Uh, what exactly is it that they do?",
+          "translation": "那他们都会什么"
+        },
+        {
+          "text": "Kick names, take ass. ",
+          "translation": "打仇恨 拉群架"
+        },
+        {
+          "text": "Yeah, that's right. ",
+          "translation": "没错"
+        },
+        {
+          "text": "All right, just get over here, please. ",
+          "translation": "好了 请各位都过来"
+        },
+        {
+          "text": "Mr. Lord, can you get your folks to circle up? ",
+          "translation": "爵先生 能不能让你的伙伴们围过来"
+        },
+        {
+          "text": "\"Mr. Lord.\" Star-Lord is fine. ",
+          "translation": "别爵先生 叫我星爵就好"
+        },
+        {
+          "text": "We gotta coalesce. ",
+          "translation": "我们得联合起来"
+        },
+        {
+          "text": "'Cause if all we come at him with is a plucky attitude... ",
+          "translation": "因为如果我们只凭一腔勇气去面对他"
+        },
+        {
+          "text": "Dude, don't call us plucky. ",
+          "translation": "哥们 别说什么一腔勇气"
+        },
+        {
+          "text": "We don't know what it means.",
+          "translation": "我们不知道那是什么意思"
+        },
+        {
+          "text": "All right, we're optimistic, yes. I like your plan. ",
+          "translation": "我们很乐观 我喜欢你的计划"
+        },
+        {
+          "text": "Except it sucks, so let me do the plan... ",
+          "translation": "只不过它烂透了 让我来做计划"
+        },
+        {
+          "text": "and that way it might be really good. ",
+          "translation": "这样就完美无缺了"
+        },
+        {
+          "text": "Tell him about the dance-off to save the universe. ",
+          "translation": "告诉他你斗舞拯救宇宙的事"
+        },
+        {
+          "text": "- What dance-off? - It's nothing. ",
+          "translation": "-什么斗舞 -不值一提"
+        },
+        {
+          "text": "Like in Footloose, the movie? ",
+          "translation": "就像那部电影《浑身是劲》一样"
+        },
+        {
+          "text": "Exactly like Footloose.",
+          "translation": "就是《浑身是劲》那样"
+        },
+        {
+          "text": "Is it still the greatest movie in history? ",
+          "translation": "它依然是史上最棒的电影吗"
+        },
+        {
+          "text": "It never was. ",
+          "translation": "从来都不是"
+        },
+        {
+          "text": "Don't encourage this, all right? ",
+          "translation": "别打岔 好不好"
+        },
+        {
+          "text": "- Okay. - We're getting no help ",
+          "translation": "-好 -这位飞侠哥顿"
+        },
+        {
+          "text": "- from Flash Gordon here. - Flash Gordon? ",
+          "translation": "-帮不上我们什么 -《飞侠哥顿》"
+        },
+        {
+          "text": "By the way, that's a compliment. ",
+          "translation": "那可是在夸我哦"
+        },
+        {
+          "text": "Don't forget, I'm half human. ",
+          "translation": "别忘了 我有一半人类血统"
+        },
+        {
+          "text": "So that 50% of me that's stupid... ",
+          "translation": "也就是说我有一半的蠢"
+        },
+        {
+          "text": "that's 100% you.",
+          "translation": "而你是百分百的蠢"
+        },
+        {
+          "text": "Your math is blowing my mind. ",
+          "translation": "我真佩服你数学这么好"
+        },
+        {
+          "text": "Excuse me. ",
+          "translation": "打扰一下"
+        },
+        {
+          "text": "But does your friend often do that? ",
+          "translation": "你的朋友经常那样吗"
+        },
+        {
+          "text": "Strange, we all right? ",
+          "translation": "斯特兰奇 没事吧"
+        },
+        {
+          "text": "You're back. You're all right. ",
+          "translation": "你恢复了 你没事"
+        },
+        {
+          "text": "Hey, what was that? ",
+          "translation": "你刚刚怎么了"
+        },
+        {
+          "text": "I went forward in time to view alternate futures. ",
+          "translation": "我推进了时间 浏览未来的可能性"
+        },
+        {
+          "text": "To see all the possible outcomes of the coming conflict. ",
+          "translation": "看即将到来的一战所有可能出现的结果"
+        },
+        {
+          "text": "How many did you see? ",
+          "translation": "你看到了多少种"
+        },
+        {
+          "text": "14,000,605.",
+          "translation": "一千四百万六百零五种"
+        },
+        {
+          "text": "How many did we win? ",
+          "translation": "我们赢了几种"
+        },
+        {
+          "text": "One. ",
+          "translation": "一种"
+        },
+        {
+          "text": "The stone had better be up there. ",
+          "translation": "灵魂宝石最好在山上"
+        },
+        {
+          "text": "For your sister's sake. ",
+          "translation": "不然你妹妹就完了"
+        },
+        {
+          "text": "Welcome, Thanos, son of Alars. ",
+          "translation": "欢迎 灭霸 阿拉尔斯之子"
+        },
+        {
+          "text": "Gamora, daughter of Thanos. ",
+          "translation": "卡魔拉 灭霸之女"
+        },
+        {
+          "text": "You know us? ",
+          "translation": "你认识我们"
+        },
+        {
+          "text": "It is my curse to know all who journey here. ",
+          "translation": "我被诅咒认识所有来到此地的人"
+        },
+        {
+          "text": "Where is the Soul Stone? ",
+          "translation": "灵魂宝石在哪"
+        },
+        {
+          "text": "You should know... ",
+          "translation": "你应该知道"
+        },
+        {
+          "text": "it extracts a terrible price. ",
+          "translation": "得到它的代价极大"
+        },
+        {
+          "text": "I am prepared.",
+          "translation": "我准备好了"
+        },
+        {
+          "text": "We all think that at first. ",
+          "translation": "我们一开始都这么以为"
+        },
+        {
+          "text": "We are all wrong. ",
+          "translation": "但我们都错了"
+        },
+        {
+          "text": "How is it you know this place so well? ",
+          "translation": "你怎么如此熟悉这里"
+        },
+        {
+          "text": "A lifetime ago, I, too, sought the stones. ",
+          "translation": "上一世我也想找无限宝石"
+        },
+        {
+          "text": "I even held one in my hand. ",
+          "translation": "甚至曾把一个攥在手里过"
+        },
+        {
+          "text": "But it cast me out, banished me here. ",
+          "translation": "但它把我流放到这里"
+        },
+        {
+          "text": "Guiding others to a treasure I cannot possess. ",
+          "translation": "指引别人寻找我无法拥有的珍宝"
+        },
+        {
+          "text": "What you seek lies in front of you. ",
+          "translation": "你所寻找的就在你面前"
+        },
+        {
+          "text": "As does what you fear.",
+          "translation": "你所害怕的也在那里"
+        },
+        {
+          "text": "What's this? ",
+          "translation": "这是什么"
+        },
+        {
+          "text": "The price. ",
+          "translation": "代价"
+        },
+        {
+          "text": "Soul holds a special place among the Infinity Stones. ",
+          "translation": "无限宝石中 灵魂宝石很特别"
+        },
+        {
+          "text": "You might say it has a certain wisdom. ",
+          "translation": "可以说它有一定的智慧"
+        },
+        {
+          "text": "Tell me what it needs. ",
+          "translation": "告诉我它需要什么"
+        },
+        {
+          "text": "To ensure that whoever possesses it... ",
+          "translation": "为了确保拥有它的人"
+        },
+        {
+          "text": "understands its power... ",
+          "translation": "理解它的力量"
+        },
+        {
+          "text": "the stone demands a sacrifice. ",
+          "translation": "灵魂宝石需要献祭"
+        },
+        {
+          "text": "Of what? ",
+          "translation": "献祭什么"
+        },
+        {
+          "text": "In order to take the stone,",
+          "translation": "要得到灵魂宝石"
+        },
+        {
+          "text": "you must lose that which you love. ",
+          "translation": "你必须失去自己的珍爱之物"
+        },
+        {
+          "text": "A soul... ",
+          "translation": "以一个灵魂"
+        },
+        {
+          "text": "for a soul. ",
+          "translation": "换取一个灵魂"
+        },
+        {
+          "text": "All my life, I dreamed of a day... ",
+          "translation": "我这一生 都梦想有一天"
+        },
+        {
+          "text": "a moment... ",
+          "translation": "有一瞬"
+        },
+        {
+          "text": "when you got what you deserved. ",
+          "translation": "让你得到应有的报应"
+        },
+        {
+          "text": "And I was always so disappointed. ",
+          "translation": "而我总是会失望"
+        },
+        {
+          "text": "But now... ",
+          "translation": "但现在"
+        },
+        {
+          "text": "You kill and torture... ",
+          "translation": "你杀戮 折磨"
+        },
+        {
+          "text": "and you call it mercy. ",
+          "translation": "还说这是仁慈"
+        },
+        {
+          "text": "The universe has judged you.",
+          "translation": "宇宙已对你作出了评判"
+        },
+        {
+          "text": "You asked it for a prize, and it told you no. ",
+          "translation": "你想得到奖赏 而它拒绝了你"
+        },
+        {
+          "text": "You failed. ",
+          "translation": "你失败了"
+        },
+        {
+          "text": "And do you wanna know why? ",
+          "translation": "知道为什么吗"
+        },
+        {
+          "text": "Because you love nothing. ",
+          "translation": "因为你没有爱过"
+        },
+        {
+          "text": "No one. ",
+          "translation": "你谁也不爱"
+        },
+        {
+          "text": "No. ",
+          "translation": "不"
+        },
+        {
+          "text": "Really? ",
+          "translation": "不是吧"
+        },
+        {
+          "text": "Tears? ",
+          "translation": "还流泪"
+        },
+        {
+          "text": "They're not for him. ",
+          "translation": "他不是为自己流泪"
+        },
+        {
+          "text": "No. ",
+          "translation": "不"
+        },
+        {
+          "text": "This isn't love. ",
+          "translation": "这不是爱"
+        },
+        {
+          "text": "I ignored my destiny once.",
+          "translation": "我曾忽视过自己的命运"
+        },
+        {
+          "text": "I cannot do that again. ",
+          "translation": "我不能再重蹈覆辙"
+        },
+        {
+          "text": "Even for you. ",
+          "translation": "就算是为你也不行"
+        },
+        {
+          "text": "I'm sorry, little one. ",
+          "translation": "对不起了 小家伙"
+        },
+        {
+          "text": "No! ",
+          "translation": "不"
+        },
+        {
+          "text": "Drop to 2600, heading 0-3-0. ",
+          "translation": "高度降至2600 030方向"
+        },
+        {
+          "text": "I hope you're right about this. ",
+          "translation": "希望你是对的"
+        },
+        {
+          "text": "Or we're gonna land a lot faster than you want to. ",
+          "translation": "否则我们降落的速度会比你希望的快得多"
+        },
+        {
+          "text": "When you said we were going to open Wakanda ",
+          "translation": "你说我们要让瓦坎达"
+        },
+        {
+          "text": "to the rest of the world... ",
+          "translation": "对世界开放"
+        },
+        {
+          "text": "this is not what I imagined.",
+          "translation": "我没想到是这样"
+        },
+        {
+          "text": "And what did you imagine? ",
+          "translation": "那你以为是什么样"
+        },
+        {
+          "text": "The Olympics. ",
+          "translation": "奥运会"
+        },
+        {
+          "text": "Maybe even a Starbucks. ",
+          "translation": "或许开家星巴克"
+        },
+        {
+          "text": "Should we bow? ",
+          "translation": "我们要鞠躬吗"
+        },
+        {
+          "text": "Yeah, he's a king. ",
+          "translation": "要 他是国王"
+        },
+        {
+          "text": "Seems like I'm always thanking you for something. ",
+          "translation": "我好像总要为什么谢你"
+        },
+        {
+          "text": "What are you doing? ",
+          "translation": "你在干嘛呢"
+        },
+        {
+          "text": "Uh, we don't do that here. ",
+          "translation": "我们这儿没这习俗"
+        },
+        {
+          "text": "So how big of an assault should we expect? ",
+          "translation": "我们会遭到多猛烈的袭击"
+        },
+        {
+          "text": "Sir, I think you should expect quite a big assault.",
+          "translation": "先生 我认为你应该准备应对非常猛烈的袭击"
+        },
+        {
+          "text": "How we looking? ",
+          "translation": "情况如何"
+        },
+        {
+          "text": "You will have my Kingsguard, ",
+          "translation": "我的御林护卫会参战"
+        },
+        {
+          "text": "the Border Tribe, the Dora Milaje, and... ",
+          "translation": "还有边境部落 女子皇家护卫队 还有..."
+        },
+        {
+          "text": "And a semi-stable 100-year-old man. ",
+          "translation": "一个还算稳定的百岁老人"
+        },
+        {
+          "text": "How you been, Buck? ",
+          "translation": "你怎么样了 巴基"
+        },
+        {
+          "text": "Not bad, for the end of the world. ",
+          "translation": "还行吧 毕竟都快世界末日了"
+        },
+        {
+          "text": "The structure is polymorphic. ",
+          "translation": "多态结构的"
+        },
+        {
+          "text": "Right, we had to attach each neuron non-sequentially. ",
+          "translation": "对 神经元是非序列排列的"
+        },
+        {
+          "text": "Why didn't you just",
+          "translation": "为什么不直接"
+        },
+        {
+          "text": "reprogram the synapses to work collectively? ",
+          "translation": "重新编码突触 让它们协调工作"
+        },
+        {
+          "text": "Because we didn't think of it. ",
+          "translation": "因为我们没想到"
+        },
+        {
+          "text": "I'm sure you did your best. ",
+          "translation": "你相信你尽力了"
+        },
+        {
+          "text": "Can you do it? ",
+          "translation": "你能做到吗"
+        },
+        {
+          "text": "Yes, but there are more than two trillion neurons here. ",
+          "translation": "可以 但这里有超过两万亿神经元"
+        },
+        {
+          "text": "One misalignment could cause a cascade of circuit failures. ",
+          "translation": "一点小误差就可能导致大规模的回路故障"
+        },
+        {
+          "text": "It will take time, brother. ",
+          "translation": "会需要点时间 哥哥"
+        },
+        {
+          "text": "How long? ",
+          "translation": "多长时间"
+        },
+        {
+          "text": "As long as you can give me.",
+          "translation": "越长越好"
+        },
+        {
+          "text": "Something's entered the atmosphere. ",
+          "translation": "有东西进入了大气层"
+        },
+        {
+          "text": "Hey, Cap, we got a situation here. ",
+          "translation": "队长 我们有麻烦了"
+        },
+        {
+          "text": "God, I love this place. ",
+          "translation": "天哪 我爱这个地方"
+        },
+        {
+          "text": "Yeah, don't start celebrating yet, guys. ",
+          "translation": "别高兴太早 各位"
+        },
+        {
+          "text": "We got more incoming outside the dome. ",
+          "translation": "穹顶外有更多入侵者过来了"
+        },
+        {
+          "text": "It's too late. ",
+          "translation": "来不及了"
+        },
+        {
+          "text": "We need to destroy the stone now. ",
+          "translation": "我们现在就得把宝石毁掉"
+        },
+        {
+          "text": "Vision, get your ass back on the table. ",
+          "translation": "幻视 你给我躺回去"
+        },
+        {
+          "text": "We will hold them off.",
+          "translation": "我们会拖住它们"
+        },
+        {
+          "text": "Wanda, as soon as that stone's out of his head... ",
+          "translation": "旺达 这石头一旦从他头部取出"
+        },
+        {
+          "text": "you blow it to hell. ",
+          "translation": "你就把它毁掉"
+        },
+        {
+          "text": "I will. ",
+          "translation": "我会的"
+        },
+        {
+          "text": "Evacuate the city. Engage all defenses. ",
+          "translation": "全城疏散 启动全面防御"
+        },
+        {
+          "text": "And get this man a shield. ",
+          "translation": "给这人拿块盾牌"
+        },
+        {
+          "text": "I don't think you get the scientifics here. ",
+          "translation": "我认为你没太搞懂状况"
+        },
+        {
+          "text": "These rings are gigantic. You wanna get them moving...",
+          "translation": "这些环很巨大 你想移动它们"
+        },
+        {
+          "text": "you're gonna need something a lot bigger to yank 'em loose. ",
+          "translation": "会需要大得多的东西才能把它们带动起来"
+        },
+        {
+          "text": "- Leave that to me. - Leave it to you? ",
+          "translation": "-交给我 -交给你"
+        },
+        {
+          "text": "Buddy, you're in space. ",
+          "translation": "伙计 你在太空里"
+        },
+        {
+          "text": "All you got is a rope and a... ",
+          "translation": "你就拿了一根绳和一个..."
+        },
+        {
+          "text": "Fire the engines! ",
+          "translation": "发动引擎"
+        },
+        {
+          "text": "More power, rabbit! ",
+          "translation": "再加把力 兔子"
+        },
+        {
+          "text": "Well done, boy. ",
+          "translation": "干得漂亮 小子"
+        },
+        {
+          "text": "That's Nidavellir. ",
+          "translation": "那就是尼德威阿尔"
+        },
+        {
+          "text": "Damn it. ",
+          "translation": "该死"
+        },
+        {
+          "text": "\"Damn it\"? What's \"Damn it\"? ",
+          "translation": "\"该死\" \"该死\"是什么意思"
+        },
+        {
+          "text": "The mechanism is crippled.",
+          "translation": "机械装置坏了"
+        },
+        {
+          "text": "- What? - With the iris closed, ",
+          "translation": "-什么 -光圈不打开"
+        },
+        {
+          "text": "I can't heat the metal. ",
+          "translation": "我就没法加热金属"
+        },
+        {
+          "text": "How long will it take to heat it? ",
+          "translation": "加热需要多久"
+        },
+        {
+          "text": "A few minutes, maybe more. Why? ",
+          "translation": "几分钟 或许更久 怎么了"
+        },
+        {
+          "text": "I'm gonna hold it open. ",
+          "translation": "我去把它撑开"
+        },
+        {
+          "text": "That's suicide. ",
+          "translation": "那是自杀"
+        },
+        {
+          "text": "So is facing Thanos without that axe. ",
+          "translation": "不拿风暴斧就去找灭霸也是自杀"
+        },
+        {
+          "text": "How we looking, Bruce? ",
+          "translation": "情况如何 布鲁斯"
+        },
+        {
+          "text": "Yeah, I think I'm getting the hang of it. ",
+          "translation": "我觉得我已经掌握诀窍了"
+        },
+        {
+          "text": "This is amazing, man.",
+          "translation": "感觉太棒了"
+        },
+        {
+          "text": "It's like being the Hulk without actually... ",
+          "translation": "就像不用变身就成了绿巨人"
+        },
+        {
+          "text": "I'm okay. I'm okay. ",
+          "translation": "我没事 我没事"
+        },
+        {
+          "text": "I've got two heat signatures ",
+          "translation": "有两处热信号"
+        },
+        {
+          "text": "breaking through the tree line. ",
+          "translation": "要冲破林线了"
+        },
+        {
+          "text": "Thank you for standing with us. ",
+          "translation": "谢谢你和我们并肩作战"
+        },
+        {
+          "text": "Where's your other friend? ",
+          "translation": "你那个朋友呢"
+        },
+        {
+          "text": "You will pay for his life with yours. ",
+          "translation": "他的命你要用命偿"
+        },
+        {
+          "text": "Thanos will have that stone. ",
+          "translation": "灭霸会拿到那块宝石的"
+        },
+        {
+          "text": "That's not gonna happen. ",
+          "translation": "不可能"
+        },
+        {
+          "text": "You are in Wakanda now.",
+          "translation": "你是在瓦坎达"
+        },
+        {
+          "text": "Thanos will have nothing but dust and blood. ",
+          "translation": "灭霸除了灰烬和鲜血什么也别想得到"
+        },
+        {
+          "text": "We ",
+          "translation": "我们..."
+        },
+        {
+          "text": "have blood to spare. ",
+          "translation": "不吝鲜血"
+        },
+        {
+          "text": "They surrender? ",
+          "translation": "他们投降了吗"
+        },
+        {
+          "text": "Not exactly. ",
+          "translation": "并没有"
+        },
+        {
+          "text": "What the hell? ",
+          "translation": "什么鬼"
+        },
+        {
+          "text": "Looks like we pissed her off. ",
+          "translation": "看来惹毛她了"
+        },
+        {
+          "text": "They're killing themselves. ",
+          "translation": "他们在自杀"
+        },
+        {
+          "text": "You see the teeth on those things? ",
+          "translation": "看到他们的牙了吗"
+        },
+        {
+          "text": "All right, back up, Sam. ",
+          "translation": "好了 你退后 山姆"
+        },
+        {
+          "text": "You're gonna get your wings singed.",
+          "translation": "别烧了你的翅膀"
+        },
+        {
+          "text": "Cap, if these things circle the perimeter ",
+          "translation": "队长 如果他们绕过防线"
+        },
+        {
+          "text": "and get in behind us... ",
+          "translation": "从我们后面进来"
+        },
+        {
+          "text": "there's nothing between them and Vision. ",
+          "translation": "就没人挡在他们和幻视之间了"
+        },
+        {
+          "text": "Then we better keep 'em in front of us. ",
+          "translation": "那我们最好确保他们都在我们眼前"
+        },
+        {
+          "text": "How do we do that? ",
+          "translation": "怎么做"
+        },
+        {
+          "text": "We open the barrier. ",
+          "translation": "打开屏障"
+        },
+        {
+          "text": "On my signal, open North-West Section Seventeen. ",
+          "translation": "听我口令 打开西北17区屏障"
+        },
+        {
+          "text": "Requesting confirmation, My King. ",
+          "translation": "请求确认 陛下"
+        },
+        {
+          "text": "You said open the barrier?",
+          "translation": "你是说要打开屏障吗"
+        },
+        {
+          "text": "On my signal. ",
+          "translation": "听我口令"
+        },
+        {
+          "text": "This will be the end of Wakanda. ",
+          "translation": "这将是瓦坎达的末日"
+        },
+        {
+          "text": "Then it will be the noblest ending in history. ",
+          "translation": "那也是史上最壮烈的末日"
+        },
+        {
+          "text": "Wakanda forever! ",
+          "translation": "瓦坎达万岁"
+        },
+        {
+          "text": "Now! ",
+          "translation": "打开"
+        },
+        {
+          "text": "How much longer, Shuri? ",
+          "translation": "还需要多久 苏睿"
+        },
+        {
+          "text": "I've barely begun, brother. ",
+          "translation": "我都还没开始 哥哥"
+        },
+        {
+          "text": "You might want to pick up the pace. ",
+          "translation": "你最好快点"
+        },
+        {
+          "text": "Allfathers, give me strength. ",
+          "translation": "众神之父 赐我力量"
+        },
+        {
+          "text": "You understand, boy?",
+          "translation": "你清楚吗 小子"
+        },
+        {
+          "text": "You're about to take the full force of a star. ",
+          "translation": "你这是要承受一颗恒星的所有能量"
+        },
+        {
+          "text": "It'll kill you. ",
+          "translation": "你会没命的"
+        },
+        {
+          "text": "Only if I die. ",
+          "translation": "除非我死了"
+        },
+        {
+          "text": "Yes. ",
+          "translation": "对"
+        },
+        {
+          "text": "That's what killing you means. ",
+          "translation": "没命就是这个意思"
+        },
+        {
+          "text": "Hold it! Hold it, Thor! ",
+          "translation": "撑住 撑住 托尔"
+        },
+        {
+          "text": "Thor! Say something. Come on. ",
+          "translation": "托尔 说话 拜托"
+        },
+        {
+          "text": "Thor, you okay? ",
+          "translation": "托尔 你没事吧"
+        },
+        {
+          "text": "I think he's dying. ",
+          "translation": "我觉得他要死了"
+        },
+        {
+          "text": "He needs the axe! ",
+          "translation": "他需要风暴斧"
+        },
+        {
+          "text": "Where's the handle? ",
+          "translation": "斧柄呢"
+        },
+        {
+          "text": "Tree, help me find the handle!",
+          "translation": "树人 快帮我找斧柄"
+        },
+        {
+          "text": "There's too many of 'em! ",
+          "translation": "太多了"
+        },
+        {
+          "text": "You guys are so screwed now! ",
+          "translation": "这下你们倒霉了"
+        },
+        {
+          "text": "Bring me Thanos! ",
+          "translation": "给我叫灭霸出来"
+        },
+        {
+          "text": "Oh, yeah. ",
+          "translation": "嗯"
+        },
+        {
+          "text": "You're much more of a Thanos. ",
+          "translation": "你是像个灭霸"
+        },
+        {
+          "text": "I take it the Maw is dead. ",
+          "translation": "看来乌木喉已经死了"
+        },
+        {
+          "text": "This day extracts a heavy toll. ",
+          "translation": "今天损失惨重"
+        },
+        {
+          "text": "Still, he accomplished his mission. ",
+          "translation": "不过 他也算完成了任务"
+        },
+        {
+          "text": "You may regret that. ",
+          "translation": "对你恐怕不是好事"
+        },
+        {
+          "text": "He brought you face-to-face ",
+          "translation": "他带你来"
+        },
+        {
+          "text": "with the Master of the Mystic Arts.",
+          "translation": "正面迎战魔法师了"
+        },
+        {
+          "text": "And where do you think he brought you? ",
+          "translation": "那你觉得他把你带来了哪里"
+        },
+        {
+          "text": "Let me guess. Your home? ",
+          "translation": "我猜猜 你家吗"
+        },
+        {
+          "text": "It was. ",
+          "translation": "曾经是"
+        },
+        {
+          "text": "And it was beautiful. ",
+          "translation": "而且它曾经美丽"
+        },
+        {
+          "text": "Titan was like most planets. ",
+          "translation": "泰坦曾经如同很多行星"
+        },
+        {
+          "text": "Too many mouths, not enough to go around. ",
+          "translation": "要吃饭的嘴多 能吃的却远远不够"
+        },
+        {
+          "text": "And when we faced extinction, I offered a solution. ",
+          "translation": "当我们面临灭绝 我提出了解决方案"
+        },
+        {
+          "text": "Genocide. ",
+          "translation": "屠杀"
+        },
+        {
+          "text": "But random, dispassionate, fair to rich and poor alike.",
+          "translation": "但是随机 公正 不分贫富"
+        },
+        {
+          "text": "They called me a madman. ",
+          "translation": "他们说我疯了"
+        },
+        {
+          "text": "And what I predicted came to pass. ",
+          "translation": "我的预言最终成真了"
+        },
+        {
+          "text": "Congratulations, you're a prophet. ",
+          "translation": "恭喜 你是预言家"
+        },
+        {
+          "text": "I'm a survivor. ",
+          "translation": "我是幸存者"
+        },
+        {
+          "text": "Who wants to murder trillions. ",
+          "translation": "想谋杀数十亿生命的幸存者"
+        },
+        {
+          "text": "With all six stones, I could simply snap my fingers. ",
+          "translation": "集齐六颗宝石 只要我一个响指"
+        },
+        {
+          "text": "They would all cease to exist. I call that mercy. ",
+          "translation": "他们就将灰飞烟灭 我认为这是慈悲"
+        },
+        {
+          "text": "And then what? ",
+          "translation": "然后呢"
+        },
+        {
+          "text": "I'd finally rest...",
+          "translation": "然后是久违的休息"
+        },
+        {
+          "text": "and watch the sun rise on a grateful universe. ",
+          "translation": "在全宇宙的感激中坐看日出"
+        },
+        {
+          "text": "The hardest choices require the strongest wills. ",
+          "translation": "最难的抉择需要最强的意志"
+        },
+        {
+          "text": "I think you'll find our will equal to yours. ",
+          "translation": "你会发现我们的意志不比你弱"
+        },
+        {
+          "text": "Our? ",
+          "translation": "我们"
+        },
+        {
+          "text": "Piece of cake, Quill. ",
+          "translation": "小菜一碟 奎尔"
+        },
+        {
+          "text": "Yeah, if your goal was to piss him off. ",
+          "translation": "没错 如果你的目标是激怒他 你做到了"
+        },
+        {
+          "text": "Don't let him close his fist. ",
+          "translation": "别让他握拳"
+        },
+        {
+          "text": "Magic. ",
+          "translation": "魔法"
+        },
+        {
+          "text": "More magic. ",
+          "translation": "魔法再来"
+        },
+        {
+          "text": "Magic with a kick. ",
+          "translation": "魔法踢"
+        },
+        {
+          "text": "Magic with a... ",
+          "translation": "魔法..."
+        },
+        {
+          "text": "Insect!",
+          "translation": "小虫子"
+        },
+        {
+          "text": "Well, well. ",
+          "translation": "好啊"
+        },
+        {
+          "text": "You should've killed me. ",
+          "translation": "你该杀了我的"
+        },
+        {
+          "text": "It would've been a waste of parts! ",
+          "translation": "那多浪费零件"
+        },
+        {
+          "text": "Where's Gamora? ",
+          "translation": "卡魔拉呢"
+        },
+        {
+          "text": "Is he under? Don't let up. ",
+          "translation": "晕了吗 别放手"
+        },
+        {
+          "text": "Be quick. He is very strong. ",
+          "translation": "要快 他很强壮"
+        },
+        {
+          "text": "Parker, help! Get over here. ",
+          "translation": "帕克 帮忙 过来"
+        },
+        {
+          "text": "She can't hold him much longer. Let's go. ",
+          "translation": "她控制不住多久 开始"
+        },
+        {
+          "text": "We gotta open his fingers to get it off. ",
+          "translation": "得张开他的手指才能脱下来"
+        },
+        {
+          "text": "I thought you'd be hard to catch.",
+          "translation": "我以为他不好抓呢"
+        },
+        {
+          "text": "For the record, this was my plan. ",
+          "translation": "说清楚 这是我的计划"
+        },
+        {
+          "text": "You're not so strong now, huh? ",
+          "translation": "现在不怎么威风了吧"
+        },
+        {
+          "text": "Where is Gamora? ",
+          "translation": "卡魔拉呢"
+        },
+        {
+          "text": "My Gamora. ",
+          "translation": "我的卡魔拉"
+        },
+        {
+          "text": "No, bullshit! ",
+          "translation": "胡扯"
+        },
+        {
+          "text": "Where is she? ",
+          "translation": "她在哪"
+        },
+        {
+          "text": "He is in anguish. ",
+          "translation": "他很痛苦"
+        },
+        {
+          "text": "Good. ",
+          "translation": "很好"
+        },
+        {
+          "text": "He... He mourns. ",
+          "translation": "他在哀悼"
+        },
+        {
+          "text": "What does this monster have to mourn? ",
+          "translation": "这个怪物能为什么哀悼"
+        },
+        {
+          "text": "Gamora. ",
+          "translation": "卡魔拉"
+        },
+        {
+          "text": "What?",
+          "translation": "什么"
+        },
+        {
+          "text": "He took her to Vormir. ",
+          "translation": "他带她去了沃密尔星球"
+        },
+        {
+          "text": "He came back with the Soul Stone. ",
+          "translation": "然后带了灵魂宝石回来"
+        },
+        {
+          "text": "But she didn't. ",
+          "translation": "却没有她"
+        },
+        {
+          "text": "Okay, Quill, you gotta cool it right now. You understand? ",
+          "translation": "奎尔 你得冷静下来 明白吗"
+        },
+        {
+          "text": "Don't, don't. Don't engage. We almost got this off! ",
+          "translation": "别跟他打 我们快拔下来了"
+        },
+        {
+          "text": "Tell me she's lying. ",
+          "translation": "告诉我她在撒谎"
+        },
+        {
+          "text": "Asshole, tell me you didn't do it! ",
+          "translation": "混蛋 告诉我你没那么做"
+        },
+        {
+          "text": "I had to. ",
+          "translation": "我没办法"
+        },
+        {
+          "text": "No, you didn't. ",
+          "translation": "不 你没有"
+        },
+        {
+          "text": "No, you didn't.",
+          "translation": "你没有"
+        },
+        {
+          "text": "- No, you didn't! - Quill! ",
+          "translation": "-你怎么能 -奎尔"
+        },
+        {
+          "text": "Hey, stop! Hey, stop! Stop! ",
+          "translation": "住手 住手"
+        },
+        {
+          "text": "Hey, stop! Stop! ",
+          "translation": "住手"
+        },
+        {
+          "text": "It's coming, it's coming. I got it, I got it! ",
+          "translation": "下来了 下来了 我抓到了"
+        },
+        {
+          "text": "Oh, God. ",
+          "translation": "天呐"
+        },
+        {
+          "text": "Come and get some, space dogs! ",
+          "translation": "来吃瘪啊 太空狗"
+        },
+        {
+          "text": "Come on! Get some! Get some! ",
+          "translation": "来啊 叫你们好看"
+        },
+        {
+          "text": "Come on! Get some! ",
+          "translation": "来啊 尝尝我的厉害"
+        },
+        {
+          "text": "- How much for the gun? - Not for sale. ",
+          "translation": "-枪怎么卖 -不卖"
+        },
+        {
+          "text": "Okay. How much for the arm? ",
+          "translation": "好吧 那你胳膊怎么卖"
+        },
+        {
+          "text": "Oh, I'll get that arm.",
+          "translation": "那胳膊我要定了"
+        },
+        {
+          "text": "New haircut? ",
+          "translation": "新发型"
+        },
+        {
+          "text": "Noticed you've copied my beard. ",
+          "translation": "你学我留胡子了"
+        },
+        {
+          "text": "By the way, this is a friend of mine, Tree. ",
+          "translation": "对了 这是我朋友 树人"
+        },
+        {
+          "text": "I am Groot. ",
+          "translation": "我是格鲁特"
+        },
+        {
+          "text": "I am Steve Rogers. ",
+          "translation": "我是史蒂夫·罗杰斯"
+        },
+        {
+          "text": "Fall back! Fall back, now! ",
+          "translation": "撤退 马上撤退"
+        },
+        {
+          "text": "Focus that fire on the left flank, Sam. ",
+          "translation": "集中对左侧开火 山姆"
+        },
+        {
+          "text": "I'm doing it. ",
+          "translation": "我在开火呢"
+        },
+        {
+          "text": "Why was she up there all this time? ",
+          "translation": "她刚刚怎么不来"
+        },
+        {
+          "text": "She's on the field. Take it.",
+          "translation": "她下来了 去拿吧"
+        },
+        {
+          "text": "Guys, we got a Vision situation here. ",
+          "translation": "各位 幻视那边有情况"
+        },
+        {
+          "text": "Somebody get to Vision! ",
+          "translation": "谁去帮助幻视"
+        },
+        {
+          "text": "- I got him! - On my way. ",
+          "translation": "-我去 -我就去"
+        },
+        {
+          "text": "He'll die alone. As will you. ",
+          "translation": "他会孤独一人死去 你也是"
+        },
+        {
+          "text": "She's not alone. ",
+          "translation": "她不是一个人"
+        },
+        {
+          "text": "Oh, no, you don't. ",
+          "translation": "不 别想"
+        },
+        {
+          "text": "This isn't gonna be like New York, pal. ",
+          "translation": "这可不会像纽约那样"
+        },
+        {
+          "text": "This suit's already kicked the crap outta the Hulk. ",
+          "translation": "这套战甲能把绿巨人扁得求饶"
+        },
+        {
+          "text": "What? No! No! ",
+          "translation": "什么 别"
+        },
+        {
+          "text": "Guys! Vision needs backup, now!",
+          "translation": "各位 幻视需要支援 马上"
+        },
+        {
+          "text": "Hulk? Hulk, ",
+          "translation": "绿巨人 绿巨人"
+        },
+        {
+          "text": "I know you like making your entrance at the last second. ",
+          "translation": "我知道你喜欢最后时刻出场"
+        },
+        {
+          "text": "Well, this is it, man. This is the last, last second. ",
+          "translation": "时候到了 这已经是最后的最后时刻了"
+        },
+        {
+          "text": "Hulk! Hulk! ",
+          "translation": "绿巨人 绿巨人"
+        },
+        {
+          "text": "Hulk! ",
+          "translation": "绿巨人"
+        },
+        {
+          "text": "No! ",
+          "translation": "不"
+        },
+        {
+          "text": "Oh, screw you, you big, green asshole! ",
+          "translation": "去你的 你个大绿混蛋"
+        },
+        {
+          "text": "I'll do it myself! ",
+          "translation": "我自己来"
+        },
+        {
+          "text": "Come on! Yeah! ",
+          "translation": "来吧 好啊"
+        },
+        {
+          "text": "See ya! ",
+          "translation": "回见"
+        },
+        {
+          "text": "Hulk, we got a lot to figure out, pal.",
+          "translation": "绿巨人 我们有很多得谈的 哥们"
+        },
+        {
+          "text": "I thought you were formidable, machine. ",
+          "translation": "我以为你很强大呢 机器"
+        },
+        {
+          "text": "But you're dying, like any man. ",
+          "translation": "但你要死了 与常人无异"
+        },
+        {
+          "text": "Get outta here! ",
+          "translation": "快走"
+        },
+        {
+          "text": "Go! ",
+          "translation": "走啊"
+        },
+        {
+          "text": "That was really gross. ",
+          "translation": "恶心死了"
+        },
+        {
+          "text": "I thought I told you to go. ",
+          "translation": "我不是叫你走吗"
+        },
+        {
+          "text": "We don't trade lives, Captain. ",
+          "translation": "我们不以命换命 队长"
+        },
+        {
+          "text": "I got you. I got you. ",
+          "translation": "接住你了 接住你了"
+        },
+        {
+          "text": "I'm sorry I can't remember anybody's names. ",
+          "translation": "抱歉我不记得大家的名字"
+        },
+        {
+          "text": "You're full of tricks, wizard.",
+          "translation": "你挺会变戏法 巫师"
+        },
+        {
+          "text": "Yet you never once used your greatest weapon. ",
+          "translation": "但你没用过你最强大的武器"
+        },
+        {
+          "text": "A fake. ",
+          "translation": "假的"
+        },
+        {
+          "text": "You throw another moon at me, and I'm gonna lose it. ",
+          "translation": "你再拿卫星砸我 我就要失控了"
+        },
+        {
+          "text": "Stark. ",
+          "translation": "斯塔克"
+        },
+        {
+          "text": "You know me? ",
+          "translation": "你认识我"
+        },
+        {
+          "text": "I do. ",
+          "translation": "是的"
+        },
+        {
+          "text": "You're not the only one cursed with knowledge. ",
+          "translation": "你不是唯一背负知识诅咒的人"
+        },
+        {
+          "text": "My only curse is you. ",
+          "translation": "我唯一的诅咒就是你"
+        },
+        {
+          "text": "Come on! ",
+          "translation": "来啊"
+        },
+        {
+          "text": "All that for a drop of blood. ",
+          "translation": "费这么大事 就让我留了一滴血"
+        },
+        {
+          "text": "You have my respect, Stark.",
+          "translation": "我尊重你 斯塔克"
+        },
+        {
+          "text": "When I'm done, half of humanity will still be alive. ",
+          "translation": "等我完事 还有一半人类能存活下来"
+        },
+        {
+          "text": "I hope they remember you. ",
+          "translation": "希望他们会记得你"
+        },
+        {
+          "text": "Stop. ",
+          "translation": "住手"
+        },
+        {
+          "text": "Spare his life... ",
+          "translation": "饶他一命"
+        },
+        {
+          "text": "and I will give you the stone. ",
+          "translation": "我就把宝石给你"
+        },
+        {
+          "text": "No tricks. ",
+          "translation": "不许耍花招"
+        },
+        {
+          "text": "Don't. ",
+          "translation": "别"
+        },
+        {
+          "text": "One to go. ",
+          "translation": "还剩一个"
+        },
+        {
+          "text": "Where is he? ",
+          "translation": "他在哪"
+        },
+        {
+          "text": "Did we just lose? ",
+          "translation": "我们刚刚输了吗"
+        },
+        {
+          "text": "Why would you do that? ",
+          "translation": "你为什么要那么做"
+        },
+        {
+          "text": "We're in the endgame now.",
+          "translation": "这是终局了"
+        },
+        {
+          "text": "Are you okay? ",
+          "translation": "你没事吧"
+        },
+        {
+          "text": "What? What is it? ",
+          "translation": "什么 怎么了"
+        },
+        {
+          "text": "He's here. ",
+          "translation": "他来了"
+        },
+        {
+          "text": "Everyone, on my position. We have incoming. ",
+          "translation": "各位 到我这里 来敌人了"
+        },
+        {
+          "text": "What the hell? ",
+          "translation": "怎么回事"
+        },
+        {
+          "text": "Cap. ",
+          "translation": "队长"
+        },
+        {
+          "text": "That's him. ",
+          "translation": "就是他"
+        },
+        {
+          "text": "Eyes up. Stay sharp. ",
+          "translation": "注意 精神点"
+        },
+        {
+          "text": "Wanda. ",
+          "translation": "旺达"
+        },
+        {
+          "text": "It's time. ",
+          "translation": "是时候了"
+        },
+        {
+          "text": "No. ",
+          "translation": "不"
+        },
+        {
+          "text": "They can't stop him, Wanda, but we can.",
+          "translation": "他们无法阻止他 旺达 但我们能"
+        },
+        {
+          "text": "Look at me. ",
+          "translation": "看着我"
+        },
+        {
+          "text": "You have the power to destroy the stone. ",
+          "translation": "你有能力摧毁宝石"
+        },
+        {
+          "text": "- Don't. - You must do it. Wanda, please. ",
+          "translation": "-别 -你必须这么做 旺达 求你"
+        },
+        {
+          "text": "We are out of time. ",
+          "translation": "我们没时间了"
+        },
+        {
+          "text": "I can't. ",
+          "translation": "我不能"
+        },
+        {
+          "text": "Yes, you can. ",
+          "translation": "你可以的"
+        },
+        {
+          "text": "You can. ",
+          "translation": "你可以的"
+        },
+        {
+          "text": "If he gets the stone, half the universe dies. ",
+          "translation": "如果他拿到宝石 半个宇宙都会死"
+        },
+        {
+          "text": "It's not fair. ",
+          "translation": "这不公平"
+        },
+        {
+          "text": "It shouldn't be you, but it is. ",
+          "translation": "不该由你来 但就是这样"
+        },
+        {
+          "text": "It's all right. ",
+          "translation": "没事的"
+        },
+        {
+          "text": "You could never hurt me.",
+          "translation": "你不会伤害我的"
+        },
+        {
+          "text": "I just feel you. ",
+          "translation": "我只感觉到你"
+        },
+        {
+          "text": "It's all right. ",
+          "translation": "没事的"
+        },
+        {
+          "text": "It's all right. ",
+          "translation": "没事的"
+        },
+        {
+          "text": "I love you. ",
+          "translation": "我爱你"
+        },
+        {
+          "text": "I understand, my child. ",
+          "translation": "我理解 孩子"
+        },
+        {
+          "text": "Better than anyone. ",
+          "translation": "比任何人都能理解"
+        },
+        {
+          "text": "You could never. ",
+          "translation": "你才不会懂呢"
+        },
+        {
+          "text": "Today, I lost more than you can know. ",
+          "translation": "今天 我失去的远超你的想象"
+        },
+        {
+          "text": "But now is no time to mourn. ",
+          "translation": "但现在不是哀悼的时候"
+        },
+        {
+          "text": "Now is no time at all. ",
+          "translation": "现在 时间不存在了"
+        },
+        {
+          "text": "No! ",
+          "translation": "不"
+        },
+        {
+          "text": "I told you...",
+          "translation": "我说过"
+        },
+        {
+          "text": "you'd die for that. ",
+          "translation": "我会要你偿命的"
+        },
+        {
+          "text": "You should have... ",
+          "translation": "你该"
+        },
+        {
+          "text": "You should... ",
+          "translation": "你该"
+        },
+        {
+          "text": "You should have gone for the head. ",
+          "translation": "你该砍头的"
+        },
+        {
+          "text": "No! ",
+          "translation": "不"
+        },
+        {
+          "text": "Daughter? ",
+          "translation": "女儿"
+        },
+        {
+          "text": "Did you do it? ",
+          "translation": "你做到了吗"
+        },
+        {
+          "text": "Yes. ",
+          "translation": "是的"
+        },
+        {
+          "text": "What did it cost? ",
+          "translation": "代价是什么"
+        },
+        {
+          "text": "Everything. ",
+          "translation": "一切"
+        },
+        {
+          "text": "What did you do? ",
+          "translation": "你做了什么"
+        },
+        {
+          "text": "What'd you do?",
+          "translation": "你做了什么"
+        },
+        {
+          "text": "Where'd he go? ",
+          "translation": "他去哪了"
+        },
+        {
+          "text": "Thor. ",
+          "translation": "托尔"
+        },
+        {
+          "text": "Where'd he go? ",
+          "translation": "他去哪了"
+        },
+        {
+          "text": "Steve? ",
+          "translation": "史蒂夫"
+        },
+        {
+          "text": "Up, General. Up! ",
+          "translation": "起来 将军 起来"
+        },
+        {
+          "text": "This is no place to die. ",
+          "translation": "我们不能死在这里"
+        },
+        {
+          "text": "I am Groot. ",
+          "translation": "我是格鲁特"
+        },
+        {
+          "text": "No, no, no! ",
+          "translation": "不不不"
+        },
+        {
+          "text": "Groot! No. ",
+          "translation": "格鲁特 不要"
+        },
+        {
+          "text": "Sam! ",
+          "translation": "山姆"
+        },
+        {
+          "text": "Sam, where you at? ",
+          "translation": "山姆 你在哪"
+        },
+        {
+          "text": "Something's happening.",
+          "translation": "出事了"
+        },
+        {
+          "text": "Quill? ",
+          "translation": "奎尔"
+        },
+        {
+          "text": "Steady, Quill. ",
+          "translation": "稳住 奎尔"
+        },
+        {
+          "text": "Oh, man. ",
+          "translation": "天呐"
+        },
+        {
+          "text": "Tony. ",
+          "translation": "托尼"
+        },
+        {
+          "text": "There was no other way. ",
+          "translation": "这是唯一的办法"
+        },
+        {
+          "text": "Mr. Stark? ",
+          "translation": "斯塔克先生"
+        },
+        {
+          "text": "I don't feel so good. ",
+          "translation": "我感觉不太好"
+        },
+        {
+          "text": "You're all right. ",
+          "translation": "你没事的"
+        },
+        {
+          "text": "I don't... I don't know what's happening. ",
+          "translation": "我不...知道是怎么回事"
+        },
+        {
+          "text": "I don't know... ",
+          "translation": "我不知道"
+        },
+        {
+          "text": "I don't want to go. ",
+          "translation": "我不想走"
+        },
+        {
+          "text": "I don't want to go, sir. Please.",
+          "translation": "我不想走 先生 求你"
+        },
+        {
+          "text": "Please, I don't want to go. I don't want to go. ",
+          "translation": "求你 我不想走 我不想走"
+        },
+        {
+          "text": "I'm sorry. ",
+          "translation": "对不起"
+        },
+        {
+          "text": "He did it. ",
+          "translation": "他做到了"
+        },
+        {
+          "text": "What is this? What the hell is happening? ",
+          "translation": "怎么回事 这是怎么回事"
+        },
+        {
+          "text": "Oh, God. ",
+          "translation": "天呐"
+        },
+        {
+          "text": "Still no word from Stark? ",
+          "translation": "斯塔克还没有消息吗"
+        },
+        {
+          "text": "No, not yet. ",
+          "translation": "还没有"
+        },
+        {
+          "text": "We're watching every satellite ",
+          "translation": "我们在监控两个半球的"
+        },
+        {
+          "text": "on both hemispheres, but still nothing. ",
+          "translation": "每一颗人造卫星 毫无发现"
+        },
+        {
+          "text": "What is it? ",
+          "translation": "怎么了"
+        },
+        {
+          "text": "Multiple bogeys over Wakanda.",
+          "translation": "瓦坎达上空多个不明物体"
+        },
+        {
+          "text": "Same energy signature as New York? ",
+          "translation": "跟纽约的能量信号一样吗"
+        },
+        {
+          "text": "Ten times bigger. ",
+          "translation": "大10倍"
+        },
+        {
+          "text": "Tell Klein we'll meet him at... ",
+          "translation": "告诉克莱恩我们去..."
+        },
+        {
+          "text": "Nick! Nick! ",
+          "translation": "尼克 尼克"
+        },
+        {
+          "text": "They okay? ",
+          "translation": "他们没事吧"
+        },
+        {
+          "text": "There's no one here. ",
+          "translation": "里面没人"
+        },
+        {
+          "text": "Call Control. ",
+          "translation": "呼叫控制中心"
+        },
+        {
+          "text": "Code red. ",
+          "translation": "红色警报"
+        },
+        {
+          "text": "Nick. ",
+          "translation": "尼克"
+        },
+        {
+          "text": "Hill. ",
+          "translation": "希尔"
+        },
+        {
+          "text": "Oh, no. ",
+          "translation": "不"
+        },
+        {
+          "text": "Mother...",
+          "translation": "妈了个..."
+        }
+      ]
+    }
+  ]
+}

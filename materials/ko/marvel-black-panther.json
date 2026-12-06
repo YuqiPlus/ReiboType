@@ -1,0 +1,5663 @@
+{
+  "language": "ko",
+  "category": "漫威",
+  "items": [
+    {
+      "title": "黑豹",
+      "lines": [
+        {
+          "text": "아빠 ",
+          "translation": "爸爸..."
+        },
+        {
+          "text": "응, 아들 ",
+          "translation": "是,我的儿子"
+        },
+        {
+          "text": "얘기해줘요 ",
+          "translation": "告诉我一个故事"
+        },
+        {
+          "text": "무슨 얘기? ",
+          "translation": "哪一个?"
+        },
+        {
+          "text": "고향 얘기요 ",
+          "translation": "家的故事"
+        },
+        {
+          "text": "수백만 년 전 ",
+          "translation": "几百万年前..."
+        },
+        {
+          "text": "우주에서 제일 단단한 물질인 ",
+          "translation": "一颗吸音钢陨石..."
+        },
+        {
+          "text": "비브라늄으로 된 운석이 ",
+          "translation": "宇宙最强物质..."
+        },
+        {
+          "text": "아프리카에 떨어졌고 ",
+          "translation": "击中非洲大陆..."
+        },
+        {
+          "text": "주변의 식물 생태계가 변했어 ",
+          "translation": "影响着周边生长的植物"
+        },
+        {
+          "text": "훗날 인류가 생긴 후 ",
+          "translation": "当人类出现时..."
+        },
+        {
+          "text": "5개 부족이 그곳에 정착했고 와칸다라 불렀지",
+          "translation": "五个部落在此定居并称它为瓦干达"
+        },
+        {
+          "text": "부족들은 끝없이 싸웠는데 ",
+          "translation": "这些部落长年争战..."
+        },
+        {
+          "text": "어느 날 한 전사 주술사가 ",
+          "translation": "直到一名灵媒武士..."
+        },
+        {
+          "text": "표범의 여신 바스트의 계시로 ",
+          "translation": "获得黑豹女神的启示..."
+        },
+        {
+          "text": "심장 모양의 허브를 먹고 ",
+          "translation": "带领他找到心型药草..."
+        },
+        {
+          "text": "초인적인 힘과 스피드, 본능을 얻었단다 ",
+          "translation": "一种赋予他超越人类力量 速度和本能的植物"
+        },
+        {
+          "text": "그는 왕위에 올랐고 ",
+          "translation": "武士成为国王..."
+        },
+        {
+          "text": "최초의 블랙 팬서가 됐지 ",
+          "translation": "和第一代黑豹..."
+        },
+        {
+          "text": "와칸다의 수호신 말이야 ",
+          "translation": "瓦干达的守护者"
+        },
+        {
+          "text": "4개 부족은 왕을 따랐지만 ",
+          "translation": "四个部落同意国王的统治..."
+        },
+        {
+          "text": "자바리 부족은 산으로 올라가 버렸어 ",
+          "translation": "但是扎巴里部落把自己隔绝在山上"
+        },
+        {
+          "text": "와칸다는 비브라늄을 이용해 ",
+          "translation": "瓦干达利用吸音钢研发的科技..."
+        },
+        {
+          "text": "어느 나라보다도 과학을 발전시켰고",
+          "translation": "比任何国家都先进"
+        },
+        {
+          "text": "날로 번창했지만 세상은 점점 혼란스러워졌지 ",
+          "translation": "但是在瓦干达兴旺的同时... 周边的国家却陷入更混乱的局面"
+        },
+        {
+          "text": "비브라늄을 지키려고 ",
+          "translation": "为了保护吸音钢的安全..."
+        },
+        {
+          "text": "와칸다인은 숨어 살았고 ",
+          "translation": "瓦干达宣誓与世隔绝..."
+        },
+        {
+          "text": "자신들 힘의 비밀을 바깥 세상에 숨겼어 ",
+          "translation": "不让外界知道他们的力量的真相"
+        },
+        {
+          "text": "지금도 숨어 살아요? ",
+          "translation": "爸爸,我们还在躲藏吗?"
+        },
+        {
+          "text": "그래 ",
+          "translation": "是的"
+        },
+        {
+          "text": "왜요? ",
+          "translation": "为什么?"
+        },
+        {
+          "text": "“1992년 캘리포니아 주, 오클랜드” ",
+          "translation": "1992年 加州奥克兰"
+        },
+        {
+          "text": "-운 좋았네 -실력이야 ",
+          "translation": "-幸运吧了! -那不是幸运!"
+        },
+        {
+          "text": "웃기지 마 ",
+          "translation": "随便!滚开!"
+        },
+        {
+          "text": "받아 ",
+          "translation": "接球"
+        },
+        {
+          "text": "하나씩 맡아",
+          "translation": "加紧防守!他没人看守"
+        },
+        {
+          "text": "어딨어? ",
+          "translation": "你在哪里?"
+        },
+        {
+          "text": "빨리, 빨리 ",
+          "translation": "快,快,快"
+        },
+        {
+          "text": "패스해 ",
+          "translation": "传球!"
+        },
+        {
+          "text": "-받아 -에릭, 빨리 ",
+          "translation": "-守住你了,E -E,快点!"
+        },
+        {
+          "text": "잘 봐 ",
+          "translation": "看我这招"
+        },
+        {
+          "text": "이래도 까불래? ",
+          "translation": "提姆哈达威招式.就是这招,宝贝"
+        },
+        {
+          "text": "돌겠네 ",
+          "translation": "来吧"
+        },
+        {
+          "text": "쨉도 안 되면서! ",
+          "translation": "你有什么本事?你一无是处"
+        },
+        {
+          "text": "재빨리 치고 빠지는 거야 ",
+          "translation": "听好,如果我们进退快速绝对没事"
+        },
+        {
+          "text": "차에 있다가 ",
+          "translation": "你开着货车从西进来"
+        },
+        {
+          "text": "모퉁이 돌아서 여기로 와 ",
+          "translation": "转角进来.在这里停"
+        },
+        {
+          "text": "나랑 쌍둥인 여기로 갈게",
+          "translation": "我和双胞胎在这里停"
+        },
+        {
+          "text": "차는 그냥 버리고... ",
+          "translation": "我们留下这辆车,明白吗?我们从..."
+        },
+        {
+          "text": "총 숨겨 ",
+          "translation": "把枪藏起来"
+        },
+        {
+          "text": "왜, 경찰이야? ",
+          "translation": "喂,是警察吗?"
+        },
+        {
+          "text": "아니 ",
+          "translation": "不是"
+        },
+        {
+          "text": "특이한 옷을 입은 여자 둘인데 ",
+          "translation": "是两个像格蕾丝琼斯的女孩"
+        },
+        {
+          "text": "창을 들었어 ",
+          "translation": "她们拿着矛"
+        },
+        {
+          "text": "열어줘 ",
+          "translation": "开门"
+        },
+        {
+          "text": "진짜? ",
+          "translation": "你说真的吗?"
+        },
+        {
+          "text": "또 노크하진 않을 거야 ",
+          "translation": "她们不会在敲门"
+        },
+        {
+          "text": "넌 누구지? ",
+          "translation": "你是谁?"
+        },
+        {
+          "text": "아주리의 아들 은조부 왕자다 ",
+          "translation": "佐布王子,阿祖利之子"
+        },
+        {
+          "text": "우리 동족인 걸 증명해라",
+          "translation": "证明给我们看你是我们一份子"
+        },
+        {
+          "text": "폐하 ",
+          "translation": "陛下"
+        },
+        {
+          "text": "넌 나가라 ",
+          "translation": "你离开"
+        },
+        {
+          "text": "제임스인데 제 목숨도 걸 친구예요 ",
+          "translation": "这是詹姆斯 我绝对信任他.让他留下..."
+        },
+        {
+          "text": "허락해주십시오, 티차카 폐하 ",
+          "translation": "如果你允许,特查卡国王"
+        },
+        {
+          "text": "좋다 ",
+          "translation": "随你喜欢"
+        },
+        {
+          "text": "일어나 ",
+          "translation": "放松"
+        },
+        {
+          "text": "이리 와, 동생아 ",
+          "translation": "过来,弟弟"
+        },
+        {
+          "text": "잘 지냈어? ",
+          "translation": "让我看看你好不好"
+        },
+        {
+          "text": "좋아 보이네 ",
+          "translation": "你看来很强壮"
+        },
+        {
+          "text": "바스트 여신 덕분이야 고향은 어때? ",
+          "translation": "上天保佑,我很健康.家乡好吗?"
+        },
+        {
+          "text": "별로 안 좋아 ",
+          "translation": "不大好"
+        },
+        {
+          "text": "동생아",
+          "translation": "弟弟"
+        },
+        {
+          "text": "공격을 받았다 ",
+          "translation": "家乡被人袭击"
+        },
+        {
+          "text": "이 자야 ",
+          "translation": "这个男人..."
+        },
+        {
+          "text": "율리시스 클로 ",
+          "translation": "尤利西斯克劳..."
+        },
+        {
+          "text": "우리 비브라늄을 훔쳐 ",
+          "translation": "偷了我们四份之一吨的吸音钢..."
+        },
+        {
+          "text": "도주하면서 폭탄을 터뜨렸고 ",
+          "translation": "并在边界引爆炸弹逃走"
+        },
+        {
+          "text": "많은 사람이 죽었지 ",
+          "translation": "牺牲了很多人"
+        },
+        {
+          "text": "비브라늄이 숨겨진 곳을 ",
+          "translation": "他知道我们的吸音钢藏处..."
+        },
+        {
+          "text": "알고 있었던 게 ",
+          "translation": "和如何袭击"
+        },
+        {
+          "text": "내부자가 도운 거야 ",
+          "translation": "他有线人在里面"
+        },
+        {
+          "text": "여긴 왜 왔어? ",
+          "translation": "为何你在这里?"
+        },
+        {
+          "text": "내 눈을 똑바로 봐 ",
+          "translation": "因为我要你看着我的眼睛..."
+        },
+        {
+          "text": "왜 와칸다를 배신했지?",
+          "translation": "告诉我为何你背叛瓦干达"
+        },
+        {
+          "text": "난 그런 적 없어 ",
+          "translation": "我没这样做"
+        },
+        {
+          "text": "네가 누군지 말해줘 ",
+          "translation": "告诉他你是谁"
+        },
+        {
+          "text": "주리입니다 바두의 아들이죠 ",
+          "translation": "祖利,巴度之子..."
+        },
+        {
+          "text": "뭐? ",
+          "translation": "什么?"
+        },
+        {
+          "text": "제임스, 날 속였어? ",
+          "translation": "詹姆斯.詹姆斯,你欺骗我?"
+        },
+        {
+          "text": "놔줘 ",
+          "translation": "不关他的事"
+        },
+        {
+          "text": "너 와칸다인이야? ",
+          "translation": "你一直都是瓦干达人?"
+        },
+        {
+          "text": "-배신자! -네가 어떻게... ",
+          "translation": "-你背叛了瓦干达! -你怎么能这样欺骗我..."
+        },
+        {
+          "text": "그만! 떨어져 ",
+          "translation": "冷静"
+        },
+        {
+          "text": "우리가 여기 보낸 스파이가 너뿐인 줄 알았어? ",
+          "translation": "你以为你是我们 唯一派来这里的间谍吗?"
+        },
+        {
+          "text": "은조부 왕자 ",
+          "translation": "佐布王子..."
+        },
+        {
+          "text": "당장 고향으로 돌아가서",
+          "translation": "你必须马上回家..."
+        },
+        {
+          "text": "원로들한테 ",
+          "translation": "你将面对长老..."
+        },
+        {
+          "text": "네 죄를 낱낱이 고해라 ",
+          "translation": "告诉他们你的罪行"
+        },
+        {
+          "text": "받아 ",
+          "translation": "接球!"
+        },
+        {
+          "text": "하나씩 맡아 ",
+          "translation": "守住你的人,守住你的人!"
+        },
+        {
+          "text": "야! ",
+          "translation": "喂"
+        },
+        {
+          "text": "“현재” ",
+          "translation": "现今"
+        },
+        {
+          "text": "티차카 왕의 사망에 와칸다 전체가 슬픔에 잠겼습니다 ",
+          "translation": "瓦干达这个小国 哀悼它的君主特查卡国王"
+        },
+        {
+          "text": "일주일 전 발생한 UN 테러의 ",
+          "translation": "备受爱戴的统治者 被证实是其中一名..."
+        },
+        {
+          "text": "희생자들 중 한 명이죠 ",
+          "translation": "一周前在联合国恐怖袭击中 丧生的死者"
+        },
+        {
+          "text": "용의자는 체포됐습니다 ",
+          "translation": "嫌犯已被逮捕"
+        },
+        {
+          "text": "세계 최빈국인 와칸다는 ",
+          "translation": "虽然它是世上最穷国家之一..."
+        },
+        {
+          "text": "험준한 산과",
+          "translation": "被群山环抱..."
+        },
+        {
+          "text": "열대우림으로 뒤덮여 ",
+          "translation": "和无法贯穿的雨林..."
+        },
+        {
+          "text": "국제 교역이 전무하며 원조도 받지 않습니다 ",
+          "translation": "瓦干达不参与国际贸易或接受援助"
+        },
+        {
+          "text": "왕위 후계자는 ",
+          "translation": "王位的继承人预料是..."
+        },
+        {
+          "text": "왕의 두 자녀 중 장남인 ",
+          "translation": "国王两名孩子的长子..."
+        },
+        {
+          "text": "티찰라 왕자입니다 ",
+          "translation": "特查拉王子"
+        },
+        {
+          "text": "왕자님 ",
+          "translation": "殿下..."
+        },
+        {
+          "text": "다 왔습니다 ",
+          "translation": "追踪到他们了"
+        },
+        {
+          "text": "“나이지리아, 삼비사 숲” ",
+          "translation": "尼日利亚桑比萨森林"
+        },
+        {
+          "text": "됐어, 오코예 나 혼자서 충분해 ",
+          "translation": "不需要,奥柯耶.我可以一个人搞定"
+        },
+        {
+          "text": "나키아만 빼내서 금방 올게 ",
+          "translation": "我会尽快救出娜基娅"
+        },
+        {
+          "text": "그녀를 만나면 긴장하지 마세요 ",
+          "translation": "看到她时别僵住"
+        },
+        {
+          "text": "무슨 소리야?",
+          "translation": "你在说什么?"
+        },
+        {
+          "text": "긴장은 무슨! ",
+          "translation": "我从来不会僵住"
+        },
+        {
+          "text": "뭐야? ",
+          "translation": "发生什么事?"
+        },
+        {
+          "text": "차가 갑자기 퍼졌어 시동 안 걸려 ",
+          "translation": "车子的问题.失去了动力.开不动"
+        },
+        {
+          "text": "시동이 안 걸려 ",
+          "translation": "车子开不动"
+        },
+        {
+          "text": "뭔데? ",
+          "translation": "发生什么事?"
+        },
+        {
+          "text": "엔진이 나갔어 ",
+          "translation": "引擎故障了"
+        },
+        {
+          "text": "우리 차도 ",
+          "translation": "我们的也是"
+        },
+        {
+          "text": "뭐예요, 대장? ",
+          "translation": "这是什么,队长?"
+        },
+        {
+          "text": "방어 태세 갖춰 ",
+          "translation": "防卫状态"
+        },
+        {
+          "text": "방어 태세! ",
+          "translation": "防卫状态"
+        },
+        {
+          "text": "적입니까? ",
+          "translation": "我们被攻击吗?"
+        },
+        {
+          "text": "방어 태세",
+          "translation": "防卫状态"
+        },
+        {
+          "text": "측면 지켜 ",
+          "translation": "绕去旁边"
+        },
+        {
+          "text": "방어 태세 ",
+          "translation": "防卫状态"
+        },
+        {
+          "text": "이봐, 방어 태세야 ",
+          "translation": "嘿.防卫状态!"
+        },
+        {
+          "text": "허튼짓 마 ",
+          "translation": "别想逃走"
+        },
+        {
+          "text": "뭐가 보여? ",
+          "translation": "你看到什么?"
+        },
+        {
+          "text": "응답해 ",
+          "translation": "回答.回答"
+        },
+        {
+          "text": "저쪽이다 ",
+          "translation": "那里!看后面!"
+        },
+        {
+          "text": "조심해 ",
+          "translation": "小心!"
+        },
+        {
+          "text": "티찰라, 안 돼요! ",
+          "translation": "特查拉,不!"
+        },
+        {
+          "text": "얜 아직 꼬마예요 ",
+          "translation": "这个还是个孩子"
+        },
+        {
+          "text": "납치된 거고요 ",
+          "translation": "他也是被绑架的"
+        },
+        {
+          "text": "나키아",
+          "translation": "娜基娅..."
+        },
+        {
+          "text": "난... ",
+          "translation": "我..."
+        },
+        {
+          "text": "난 그저... ",
+          "translation": "-我要... -嘿!"
+        },
+        {
+          "text": "꼼짝 마 움직이면 여잘 쏘겠다 ",
+          "translation": "她在我手中!别动!我会开枪!"
+        },
+        {
+          "text": "진짜 쏠 거야 ",
+          "translation": "我会马上射她"
+        },
+        {
+          "text": "얼어붙으셨네요 ",
+          "translation": "你僵住了"
+        },
+        {
+          "text": "왜 왔죠? 내 임무를 망쳤잖아요 ",
+          "translation": "为何你在这里?你搞砸了我的任务"
+        },
+        {
+          "text": "아버지가 돌아가셨어, 나키아 ",
+          "translation": "我爸爸死了,娜基娅"
+        },
+        {
+          "text": "내일이 내 즉위식인데 ",
+          "translation": "明天我将成为国王"
+        },
+        {
+          "text": "네가 와줬으면 해 ",
+          "translation": "我希望你能在现场"
+        },
+        {
+          "text": "모두 집으로 가세요 ",
+          "translation": "你们马上回家"
+        },
+        {
+          "text": "고마워요 ",
+          "translation": "谢谢你"
+        },
+        {
+          "text": "얠 고향에 데려다주고요",
+          "translation": "还有带这男孩走 带他去找他的族人"
+        },
+        {
+          "text": "고마워요 ",
+          "translation": "非常感激你"
+        },
+        {
+          "text": "오늘 일을 발설하지 마라 ",
+          "translation": "今天的事绝不能说出去"
+        },
+        {
+          "text": "네 ",
+          "translation": "知道"
+        },
+        {
+          "text": "고맙습니다 ",
+          "translation": "谢谢"
+        },
+        {
+          "text": "고마워요 ",
+          "translation": "谢谢"
+        },
+        {
+          "text": "나키아 ",
+          "translation": "娜基娅姐姐..."
+        },
+        {
+          "text": "왕자님 ",
+          "translation": "殿下..."
+        },
+        {
+          "text": "도착했습니다 ",
+          "translation": "我们到家了"
+        },
+        {
+          "text": "“와칸다” ",
+          "translation": "瓦干达"
+        },
+        {
+          "text": "매번 봐도 새로워 ",
+          "translation": "百看不厌"
+        },
+        {
+          "text": "왕대비님 ",
+          "translation": "皇母..."
+        },
+        {
+          "text": "공주님",
+          "translation": "公主..."
+        },
+        {
+          "text": "조의를 표합니다 ",
+          "translation": "节哀顺变"
+        },
+        {
+          "text": "고맙다, 나키아 ",
+          "translation": "谢谢你,娜基娅"
+        },
+        {
+          "text": "돌아와서 기쁘구나 ",
+          "translation": "很高兴你回到我们身边"
+        },
+        {
+          "text": "리버 지역에 데려가서 즉위식 준비해 ",
+          "translation": "带她去河省为她准备迎接庆典"
+        },
+        {
+          "text": "네, 장군님 ",
+          "translation": "遵命将军"
+        },
+        {
+          "text": "얼어붙었어요? ",
+          "translation": "他僵住了吗?"
+        },
+        {
+          "text": "불빛에 놀란 사슴처럼요 ",
+          "translation": "像被大灯照住的羚羊"
+        },
+        {
+          "text": "끝났으면 가지? ",
+          "translation": "你说完了吗?"
+        },
+        {
+          "text": "뜻밖인걸? 오빠 축하해주러 나오고 ",
+          "translation": "很惊讶我的妹妹 在我们的大日子前来看我"
+        },
+        {
+          "text": "아니거든? ",
+          "translation": "你想得美!"
+        },
+        {
+          "text": "EMP 비즈를 업그레이드 해주러 왔어 ",
+          "translation": "我是为了电磁脉冲珠而来 我研发了一个更新"
+        },
+        {
+          "text": "뭘, 지금도 완벽한데",
+          "translation": "更新?不.它操作良好"
+        },
+        {
+          "text": "아직도 멀었네 ",
+          "translation": "要我教你多少遍?"
+        },
+        {
+          "text": "잘 작동한다고 완벽한 건 아니거든? ",
+          "translation": "东西能操作不代表不能改良"
+        },
+        {
+          "text": "뭘 안다고 날 가르치려 들어? ",
+          "translation": "你在教训我吗?你懂得什么?"
+        },
+        {
+          "text": "오빠보다 많이 알지 ",
+          "translation": "多过你"
+        },
+        {
+          "text": "내 즉위식에 입을 네 옷이나 ",
+          "translation": "我很心急看你的..."
+        },
+        {
+          "text": "잘 업그레이드 해봐 ",
+          "translation": "庆典礼服更新"
+        },
+        {
+          "text": "슈리 ",
+          "translation": "苏莉!"
+        },
+        {
+          "text": "죄송해요, 어머니 ",
+          "translation": "对不起,妈妈!"
+        },
+        {
+          "text": "좀 어떠세요? ",
+          "translation": "妈妈,今天你好吗?"
+        },
+        {
+          "text": "자랑스럽다 ",
+          "translation": "骄傲"
+        },
+        {
+          "text": "아버지와 늘 이 날을 얘기했었지 ",
+          "translation": "你爸和我时常提起这一天"
+        },
+        {
+          "text": "아버지는 우리와 계신다",
+          "translation": "他与我们同在..."
+        },
+        {
+          "text": "이젠 네 시대가 열리는 거야 ",
+          "translation": "现在轮到你当国王"
+        },
+        {
+          "text": "“영국, 런던” ",
+          "translation": "英国伦敦"
+        },
+        {
+          "text": "“대영박물관” ",
+          "translation": "大英博物馆"
+        },
+        {
+          "text": "안녕하세요 ",
+          "translation": "早安"
+        },
+        {
+          "text": "도움 필요하세요? ",
+          "translation": "我可以帮你吗?"
+        },
+        {
+          "text": "이 유물들, 당신이 전문가라죠? ",
+          "translation": "我在看这些文物.他们说你是专家"
+        },
+        {
+          "text": "그런 셈이죠 ",
+          "translation": "可以这样说"
+        },
+        {
+          "text": "멋지네요 ",
+          "translation": "它们很美丽"
+        },
+        {
+          "text": "어디 거죠? ",
+          "translation": "这个从哪里来?"
+        },
+        {
+          "text": "보보 아샨티 부족 ",
+          "translation": "波波阿善蒂部落..."
+        },
+        {
+          "text": "오늘날의 가나고 ",
+          "translation": "现在的加纳..."
+        },
+        {
+          "text": "19세기 유물이죠",
+          "translation": "十九世纪"
+        },
+        {
+          "text": "그래요? ",
+          "translation": "真的吗?"
+        },
+        {
+          "text": "그럼 이건? ",
+          "translation": "这个呢?"
+        },
+        {
+          "text": "베냉 왕국이고 ",
+          "translation": "那个是来自柏宁的伊多人..."
+        },
+        {
+          "text": "16세기요 ",
+          "translation": "十六世纪"
+        },
+        {
+          "text": "그럼... 이건? ",
+          "translation": "现在告诉我这个"
+        },
+        {
+          "text": "역시 베냉 왕국이고 7세기인데 ",
+          "translation": "也是来自柏宁,十七世纪"
+        },
+        {
+          "text": "풀라 부족일 거예요 ",
+          "translation": "我猜是弗拉部落"
+        },
+        {
+          "text": "틀렸어 ",
+          "translation": "不"
+        },
+        {
+          "text": "네? ",
+          "translation": "你说什么?"
+        },
+        {
+          "text": "영국군이 베냉서 훔친 와칸다 물건이지 ",
+          "translation": "它在柏宁被英国士兵拿走 但是它来自瓦干达"
+        },
+        {
+          "text": "비브라늄으로 만들어졌고 ",
+          "translation": "它还是由泛合金铸造的"
+        },
+        {
+          "text": "걱정 마 내가 가져갈 거니까",
+          "translation": "别担心.我会从你手中拿走"
+        },
+        {
+          "text": "파는 물건이 아녜요 ",
+          "translation": "这些东西是不卖的"
+        },
+        {
+          "text": "당신 조상들이 이걸 ",
+          "translation": "你认为你的先辈 是如何获得这些东西的?"
+        },
+        {
+          "text": "돈 주고 샀을까? ",
+          "translation": "你认为他们付了合理的价钱吗?"
+        },
+        {
+          "text": "아님 다른 것들처럼 훔쳤을까? ",
+          "translation": "还是他们像抢其他东西那样 抢回来的?"
+        },
+        {
+          "text": "선생님, 나가주세요 ",
+          "translation": "先生,我必须请你离开"
+        },
+        {
+          "text": "감시카메라로 날 계속 지켜봐 놓고 ",
+          "translation": "你从我进来那一刻就叫保安监视我"
+        },
+        {
+          "text": "자기가 뭘 마시는진 확인 안 했군 ",
+          "translation": "却没留意你喝进身体的东西"
+        },
+        {
+          "text": "갑시다, 이제 나가요 ",
+          "translation": "好了,朋友,够了.是时候走了"
+        },
+        {
+          "text": "속이 안 좋나 봐 ",
+          "translation": "她可能不舒服"
+        },
+        {
+          "text": "와서 좀 도와줘 ",
+          "translation": "叫人来帮忙!过来!"
+        },
+        {
+          "text": "의사 불러 도와줘 ",
+          "translation": "请叫医生!拜托,来人啊,来帮忙!"
+        },
+        {
+          "text": "서아프리카 전시실로 구급요원 보내",
+          "translation": "马上叫急救队来西非展览厅 请马上来"
+        },
+        {
+          "text": "조심해요 ",
+          "translation": "小心"
+        },
+        {
+          "text": "좀 비켜주세요 고맙습니다 ",
+          "translation": "退后一点,请退后一点 谢谢"
+        },
+        {
+          "text": "지나갈게요 앞에 비켜주세요 ",
+          "translation": "从那边过来 急救队来了"
+        },
+        {
+          "text": "잠깐 쉴게요 ",
+          "translation": "我要去休息一会"
+        },
+        {
+          "text": "다들 떨어져요 ",
+          "translation": "请腾出空间给这位女士"
+        },
+        {
+          "text": "좀 떨어져요, 어서요 ",
+          "translation": "请退后,先生.请退后"
+        },
+        {
+          "text": "이리 와 ",
+          "translation": "嘿,过来"
+        },
+        {
+          "text": "오라니까 쫄지 마 ",
+          "translation": "过来.没事"
+        },
+        {
+          "text": "넌 보내줄게 대신 입 다물어, 알았지? ",
+          "translation": "你可以走 但是别告诉任何人,知道吗?"
+        },
+        {
+          "text": "여기서 쏘지, 왜? ",
+          "translation": "兄弟,为何你不在这里射他?"
+        },
+        {
+          "text": "시체를 사방에 널려놔야 ",
+          "translation": "因为分散罪案现场比较好"
+        },
+        {
+          "text": "초짜 짓으로 보여",
+          "translation": "令我们看起来像业余的"
+        },
+        {
+          "text": "“감시카메라 통과” ",
+          "translation": "拦截摄像机"
+        },
+        {
+          "text": "좋아 네 정보가 맞는지 보자고 ",
+          "translation": "现在让我们看你说的是否真的"
+        },
+        {
+          "text": "이건 그냥 맛보기야 ",
+          "translation": "那只是一丁点"
+        },
+        {
+          "text": "-너 떼부자 됐어 -빨리 팔아 ",
+          "translation": "-你将成为有钱人 -你最好赶快卖了它"
+        },
+        {
+          "text": "벌써 팔렸어 ",
+          "translation": "已经卖了"
+        },
+        {
+          "text": "와칸다 놈들이 나타날 거야 ",
+          "translation": "不管你尝试什么 瓦干达人可能到了"
+        },
+        {
+          "text": "그럼 좋지 일타 쌍피일 테니까 ",
+          "translation": "那么今天我走运了 我可以一石二鸟"
+        },
+        {
+          "text": "그것도 비브라늄? ",
+          "translation": "你别告诉我那也是泛合金吧?"
+        },
+        {
+          "text": "아니, 맘에 들어서 ",
+          "translation": "不,我只是在感受它"
+        },
+        {
+          "text": "앞으로! ",
+          "translation": "前进!"
+        },
+        {
+          "text": "앞으로! ",
+          "translation": "前进!"
+        },
+        {
+          "text": "난 주리다",
+          "translation": "我,祖利..."
+        },
+        {
+          "text": "바두의 아들이지 ",
+          "translation": "巴度之子..."
+        },
+        {
+          "text": "소개하겠다 ",
+          "translation": "带给你们..."
+        },
+        {
+          "text": "티찰라 왕자님이시다 ",
+          "translation": "特查拉王子..."
+        },
+        {
+          "text": "블랙 팬서지 ",
+          "translation": "黑豹!"
+        },
+        {
+          "text": "이걸 마시면 왕자님이 가진 블랙 팬서의 힘이 ",
+          "translation": "王子... 现在将把黑豹的力量..."
+        },
+        {
+          "text": "사라질 것이다 ",
+          "translation": "取走"
+        },
+        {
+          "text": "위대한 선조시여 ",
+          "translation": "赞美先祖"
+        },
+        {
+          "text": "위대한 선조시여 ",
+          "translation": "赞美先祖"
+        },
+        {
+          "text": "오늘 결투의 승자는 ",
+          "translation": "定夺挑战仪式的胜利..."
+        },
+        {
+          "text": "항복이나 죽음으로 정해진다 ",
+          "translation": "是投降或死亡"
+        },
+        {
+          "text": "도전할 부족이 있다면 지금이 ",
+          "translation": "如果哪个部落想派一位武士出来... 我现在提供..."
+        },
+        {
+          "text": "왕위를 차지할 기회다",
+          "translation": "一条登基的路径"
+        },
+        {
+          "text": "우리 머천트 부족은 도전 않겠다 ",
+          "translation": "商人部落今天不会挑战"
+        },
+        {
+          "text": "우리 보더 부족은 도전 않겠다 ",
+          "translation": "边界部落今天不会挑战"
+        },
+        {
+          "text": "리버 부족은 도전 않겠다 ",
+          "translation": "河流部落今天不会挑战"
+        },
+        {
+          "text": "마이닝 부족은 도전 않겠다 ",
+          "translation": "采矿部落今天不会挑战"
+        },
+        {
+          "text": "그렇다면 왕족 중에 ",
+          "translation": "有没有皇室成员..."
+        },
+        {
+          "text": "왕위에 도전할 자가 있는가? ",
+          "translation": "谁想要挑战宝座?"
+        },
+        {
+          "text": "옷이 너무 불편한데 ",
+          "translation": "这紧身衣很不舒服..."
+        },
+        {
+          "text": "대충 끝내고 돌아가죠? ",
+          "translation": "我们可以快点结束然后回家吗?"
+        },
+        {
+          "text": "어머니! ",
+          "translation": "妈!"
+        },
+        {
+          "text": "-자바리 부족이에요? -그래 ",
+          "translation": "-他们是贾巴里吗? -是"
+        },
+        {
+          "text": "음바쿠, 여긴 왜 왔지? ",
+          "translation": "莫巴古,你在这里做什么?"
+        },
+        {
+          "text": "도전하겠다",
+          "translation": "今天是挑战日"
+        },
+        {
+          "text": "산속에 살면서 ",
+          "translation": "我们从山上看到"
+        },
+        {
+          "text": "쭉 지켜봤는데 어이가 없더군 ",
+          "translation": "和听到! 我们厌恶地看着..."
+        },
+        {
+          "text": "과학처럼 중요한 일을 이런 꼬맹이에게 맡기다니! ",
+          "translation": "你们的科技进步由一个小孩主导!"
+        },
+        {
+          "text": "전통도 비웃고! ",
+          "translation": "一个嘲笑传统的小孩!"
+        },
+        {
+          "text": "게다가 이 왕자한테 나라를 넘기겠다? ",
+          "translation": "现在你们要把这国家 交给这个王子..."
+        },
+        {
+          "text": "자기 아버지도 안전하게 못 지켰잖아 ",
+          "translation": "一个连自己父亲都保不住的人"
+        },
+        {
+          "text": "인정 못 해 ",
+          "translation": "我们不能接受"
+        },
+        {
+          "text": "우리의 왕으로 인정 못 한다 ",
+          "translation": "我说我们不能接受"
+        },
+        {
+          "text": "나, 음바쿠는 ",
+          "translation": "我,莫巴古"
+        },
+        {
+          "text": "자바리 족장으로서... ",
+          "translation": "贾巴里的族长..."
+        },
+        {
+          "text": "도전을 받아주겠다 음바쿠 ",
+          "translation": "我接受你的挑战,莫巴古"
+        },
+        {
+          "text": "하누만 신에게 영광을!",
+          "translation": "猴神的荣耀"
+        },
+        {
+          "text": "자바리 ",
+          "translation": "扎巴里!"
+        },
+        {
+          "text": "도라 밀라제 ",
+          "translation": "朵拉米拉耶!"
+        },
+        {
+          "text": "앞으로! ",
+          "translation": "上前来!"
+        },
+        {
+          "text": "결투를 시작하겠다 ",
+          "translation": "比武开始!"
+        },
+        {
+          "text": "일어나 ",
+          "translation": "起来!"
+        },
+        {
+          "text": "덤벼 ",
+          "translation": "来吧!"
+        },
+        {
+          "text": "왕자님! ",
+          "translation": "特查拉!"
+        },
+        {
+          "text": "너희 신은 어딨지? ",
+          "translation": "你的神现在在哪里?"
+        },
+        {
+          "text": "초인적인 힘 ",
+          "translation": "没有力量"
+        },
+        {
+          "text": "강력한 발톱 ",
+          "translation": "没有爪"
+        },
+        {
+          "text": "수트가 없으면 넌 그저 꼬마야 지도자감이 아니지 ",
+          "translation": "没有特别装甲,噢! 只是一个小毛头不配领导"
+        },
+        {
+          "text": "네가 누군지 보여줘!",
+          "translation": "告诉他你是谁"
+        },
+        {
+          "text": "난 티찰라 왕자다 ",
+          "translation": "我是特查拉王子"
+        },
+        {
+          "text": "티차카 왕의 아들! ",
+          "translation": "特查卡之子!"
+        },
+        {
+          "text": "꼭 이겨, 오빠 ",
+          "translation": "你可以的, 特查拉!"
+        },
+        {
+          "text": "힘내요 ",
+          "translation": "加油!"
+        },
+        {
+          "text": "항복해 널 죽이긴 싫다 ",
+          "translation": "不要逼我杀你"
+        },
+        {
+          "text": "항복하느니 죽겠다 ",
+          "translation": "我宁愿死!"
+        },
+        {
+          "text": "티찰라 ",
+          "translation": "特查拉!"
+        },
+        {
+          "text": "티찰라 ",
+          "translation": "特查拉!"
+        },
+        {
+          "text": "명예롭게 싸웠으니 ",
+          "translation": "你已经为荣誉而战!"
+        },
+        {
+          "text": "이제 항복해라 네 부족을 생각해 ",
+          "translation": "现在投降吧! 你的人民需要你"
+        },
+        {
+          "text": "항복하라고! ",
+          "translation": "投降吧!"
+        },
+        {
+          "text": "자, 맞이하라",
+          "translation": "现在我带给你们..."
+        },
+        {
+          "text": "티찰라 왕이시다 ",
+          "translation": "特查拉国王..."
+        },
+        {
+          "text": "블랙 팬서! ",
+          "translation": "黑豹"
+        },
+        {
+          "text": "주리 ",
+          "translation": "祖利"
+        },
+        {
+          "text": "폐하 ",
+          "translation": "我的国王"
+        },
+        {
+          "text": "와칸다여 영원하라 ",
+          "translation": "永远的瓦干达"
+        },
+        {
+          "text": "와칸다여 영원하라 ",
+          "translation": "瓦干达万岁!"
+        },
+        {
+          "text": "심장 모양의 허브가 ",
+          "translation": "让心形药草..."
+        },
+        {
+          "text": "블랙 팬서의 힘을 복원하고 ",
+          "translation": "赐你黑豹的力量..."
+        },
+        {
+          "text": "선조들의 세상으로 인도하리라 ",
+          "translation": "带领你去见先辈"
+        },
+        {
+          "text": "티차카 ",
+          "translation": "特查卡..."
+        },
+        {
+          "text": "간청하오니 ",
+          "translation": "我们呼唤你"
+        },
+        {
+          "text": "아드님께 들어오십시오",
+          "translation": "来你儿子这里"
+        },
+        {
+          "text": "위대한 선조시여 ",
+          "translation": "赞美先祖"
+        },
+        {
+          "text": "아버지 ",
+          "translation": "爸爸"
+        },
+        {
+          "text": "아들아 ",
+          "translation": "我的儿子"
+        },
+        {
+          "text": "죄송합니다 ",
+          "translation": "对不起"
+        },
+        {
+          "text": "어서 일어나 ",
+          "translation": "站起来"
+        },
+        {
+          "text": "넌 왕이다 ",
+          "translation": "你是国王"
+        },
+        {
+          "text": "왜 그러니, 아들아? ",
+          "translation": "什么问题,儿子?"
+        },
+        {
+          "text": "전 준비가 안 됐어요 ",
+          "translation": "我还没准备好"
+        },
+        {
+          "text": "평생을 왕으로 살 ",
+          "translation": "你这辈子"
+        },
+        {
+          "text": "마음의 준비가 안 됐다? ",
+          "translation": "不是已做好成为国王的准备了吗?"
+        },
+        {
+          "text": "내 곁에서 수련하고 ",
+          "translation": "你不是一直在训练和念书"
+        },
+        {
+          "text": "공부해 왔잖아?",
+          "translation": "在我身边吗?"
+        },
+        {
+          "text": "그런 뜻이 아닙니다 ",
+          "translation": "我不是这个意思"
+        },
+        {
+          "text": "아버질 보내드릴 준비가 안 됐어요 ",
+          "translation": "我没准备好失去你"
+        },
+        {
+          "text": "자식에게 자기 죽음을 준비 못 시킨 사내는 ",
+          "translation": "一个没为他孩子准备 面对他死亡的男人..."
+        },
+        {
+          "text": "아비로서 실패한 거지 ",
+          "translation": "是一个失职的父亲"
+        },
+        {
+          "text": "내가 실패한 거냐? ",
+          "translation": "我曾令你失望过吗?"
+        },
+        {
+          "text": "아뇨 ",
+          "translation": "没有"
+        },
+        {
+          "text": "와칸다를 어떻게 지킬지 가르쳐주세요 ",
+          "translation": "告诉我如何保护瓦坎达"
+        },
+        {
+          "text": "위대한 왕이 되고 싶습니다 ",
+          "translation": "我要成为一位伟大的国王,爸爸"
+        },
+        {
+          "text": "아버지처럼요 ",
+          "translation": "像你一样"
+        },
+        {
+          "text": "쉽진 않을 거다 ",
+          "translation": "你将会挣扎求存"
+        },
+        {
+          "text": "믿을 수 있는 사람들을 곁에 두렴 ",
+          "translation": "所以你需要有你信任的人在身边"
+        },
+        {
+          "text": "넌 따뜻한 심성의 착한 사내지만",
+          "translation": "你是一个好心肠的好人"
+        },
+        {
+          "text": "착하기만 해선 왕이 될 수 없다 ",
+          "translation": "好人很难成为国王"
+        },
+        {
+          "text": "숨 쉬세요 ",
+          "translation": "呼吸"
+        },
+        {
+          "text": "티찰라, 숨 쉬어요 ",
+          "translation": "特查拉,呼吸"
+        },
+        {
+          "text": "숨 쉬세요 ",
+          "translation": "呼吸"
+        },
+        {
+          "text": "거기 계셨어요 ",
+          "translation": "他在那里"
+        },
+        {
+          "text": "거기서 아버지를 만났어요 ",
+          "translation": "他在那里.我爸爸"
+        },
+        {
+          "text": "하나요? ",
+          "translation": "一个人?"
+        },
+        {
+          "text": "돌아와, 나키아 ",
+          "translation": "回家吧,娜基娅"
+        },
+        {
+          "text": "왔잖아요 ",
+          "translation": "我就在这里"
+        },
+        {
+          "text": "떠나지 말라고 ",
+          "translation": "留下"
+        },
+        {
+          "text": "선왕께 애도를 표하고 폐하 즉위식도 봤으니 ",
+          "translation": "我来支持你并向你父亲致敬..."
+        },
+        {
+          "text": "떠날 거예요",
+          "translation": "但是我不能留"
+        },
+        {
+          "text": "내 소명을 찾았거든요 ",
+          "translation": "我在外头找到了我的使命"
+        },
+        {
+          "text": "모른 척하기엔 너무 많은 걸 봤죠 ",
+          "translation": "我看到太多人需要帮助 不能坐视不理"
+        },
+        {
+          "text": "그들은 고통받는데 ",
+          "translation": "我在这里不会快乐..."
+        },
+        {
+          "text": "나만 여기서 행복할 순 없어요 ",
+          "translation": "当我知道外面很多人一无所有"
+        },
+        {
+          "text": "와칸다가 뭘 할 수 있지? ",
+          "translation": "你要瓦坎达做些什么?"
+        },
+        {
+          "text": "가진 걸 나눠요 ",
+          "translation": "分享我们所拥有的"
+        },
+        {
+          "text": "원조해주고 ",
+          "translation": "我们可以提供援助..."
+        },
+        {
+          "text": "기술을 공유하고 난민을 받아들여요 ",
+          "translation": "和分享科技还有庇护那些需要的人"
+        },
+        {
+          "text": "다른 나라보다 잘할 수 있다고요 ",
+          "translation": "别的国家都这样做 我们能做得更好."
+        },
+        {
+          "text": "우린 다른 나라와 달라 ",
+          "translation": "我们不像其他的国家,娜基娅"
+        },
+        {
+          "text": "우리가 누군지 ",
+          "translation": "如果世界发现我们真正的身份..."
+        },
+        {
+          "text": "뭘 가졌는지 알려지면 지금처럼 못 살아",
+          "translation": "我们所拥有... 我们可能会失去我们的生活方式"
+        },
+        {
+          "text": "와칸다는 남을 돕고 자신을 지킬 만큼 강해요 ",
+          "translation": "瓦坎达的强盛 足以同时助人和保护自己"
+        },
+        {
+          "text": "고집만 안 세면 훌륭한 왕비감인데 ",
+          "translation": "如果你不是那固执 你会是一位伟大的皇后"
+        },
+        {
+          "text": "고집이 세니 훌륭한 왕비감이죠 ",
+          "translation": "我会是一位伟大的皇后 因为我很固执"
+        },
+        {
+          "text": "-알긴 아네 -말이 그렇단 거예요 ",
+          "translation": "-看,你也同意! -如果那是我想要的"
+        },
+        {
+          "text": "이 녀석이야? ",
+          "translation": "那是他吗?"
+        },
+        {
+          "text": "엄청 크네 아직도 자라고 있어? ",
+          "translation": "上天保佑, 它还在长大吗?"
+        },
+        {
+          "text": "네 ",
+          "translation": "当然"
+        },
+        {
+          "text": "나키아가 돌아왔던데 ",
+          "translation": "我看到娜基娅回来了"
+        },
+        {
+          "text": "다시 만나세요? ",
+          "translation": "你们会解决之间的问题吗?"
+        },
+        {
+          "text": "티찰라 ",
+          "translation": "特查拉..."
+        },
+        {
+          "text": "왜 그래요? ",
+          "translation": "有什么问题吗?"
+        },
+        {
+          "text": "나키아는 우리가 나서야 한대",
+          "translation": "娜基娅认为我们应该做得更多"
+        },
+        {
+          "text": "뭘요? ",
+          "translation": "更多,比如?"
+        },
+        {
+          "text": "외국 원조, 난민 지원 ",
+          "translation": "外援,难民方案"
+        },
+        {
+          "text": "난민을 들이면 문제를 가져올 테고 ",
+          "translation": "你让难民进来 他们会带着他们的问题进来"
+        },
+        {
+          "text": "그럼 와칸다도 다른 나라처럼 돼요 ",
+          "translation": "然后瓦坎达就像其他地方一样"
+        },
+        {
+          "text": "언제든 명령만 하세요 ",
+          "translation": "如果你说现在你要我和我的人..."
+        },
+        {
+          "text": "당장이라도 가서 세상을 청소하죠 ",
+          "translation": "出去外面整顿世界,我会全力以赴"
+        },
+        {
+          "text": "폭력은 우리 방식이 아냐 ",
+          "translation": "但是对其他国家发动战争 不是我们的所为"
+        },
+        {
+          "text": "너도? ",
+          "translation": "你也是?"
+        },
+        {
+          "text": "급한 일인가 봐요 ",
+          "translation": "天啊!我们遇上了麻烦"
+        },
+        {
+          "text": "폐하 ",
+          "translation": "陛下"
+        },
+        {
+          "text": "내 사랑 ",
+          "translation": "亲爱的"
+        },
+        {
+          "text": "레이더에 놀랄만한 게 잡혔어요",
+          "translation": "你绝对想不到 谁出现在我们的雷达上"
+        },
+        {
+          "text": "어제 와칸다 유물이 ",
+          "translation": "一个被误认为瓦坎达的文物..."
+        },
+        {
+          "text": "영국의 한 박물관에서 도난됐는데 ",
+          "translation": "昨天从大英博物馆被盗"
+        },
+        {
+          "text": "알아낸 바로는 율리시스 클로가 ",
+          "translation": "我们打听到尤利西斯克劳..."
+        },
+        {
+          "text": "미국인에게 비브라늄을 판답니다 ",
+          "translation": "准备出售吸音钢给一位美国买家..."
+        },
+        {
+          "text": "거래 장소는 한국 ",
+          "translation": "地点在南韩..."
+        },
+        {
+          "text": "내일 밤이죠 ",
+          "translation": "明晚"
+        },
+        {
+          "text": "클로는 30년간 우릴 피해 도망다녔어요 ",
+          "translation": "克劳逃避我们的追捕快三十年了"
+        },
+        {
+          "text": "아버지는 그를 못 잡은 걸 늘 후회하셨죠 ",
+          "translation": "没捉到他可能是我爸爸最大的遗憾"
+        },
+        {
+          "text": "클로를 잡아 와 죗값을 묻겠습니다 ",
+          "translation": "我希望能捉克劳回来受审"
+        },
+        {
+          "text": "지금 와칸다에 필요한 건 전사가 아니라 ",
+          "translation": "瓦坎达现在不需要战士"
+        },
+        {
+          "text": "왕이에요 ",
+          "translation": "我们需要国王"
+        },
+        {
+          "text": "전 그자에게 부모님을 잃었어요",
+          "translation": "我父母在他袭击时遇害"
+        },
+        {
+          "text": "단 하루도 그자가 우리에게 한 짓을 ",
+          "translation": "我每天都想到克劳夺走我们的一切"
+        },
+        {
+          "text": "잊은 적이 없죠 ",
+          "translation": "从我身上"
+        },
+        {
+          "text": "절호의 기회입니다 ",
+          "translation": "这是大好机会不容错过"
+        },
+        {
+          "text": "나도 데려가요 함께 놈을 잡는 겁니다 ",
+          "translation": "带我去.我们一起拿下他"
+        },
+        {
+          "text": "넌 여기서 국경을 지켜야지 ",
+          "translation": "我要你留在这里保卫边界"
+        },
+        {
+          "text": "그렇다면 발견 즉시 사살하든가 ",
+          "translation": "那我请求你... 你当场杀了他..."
+        },
+        {
+          "text": "생포해서 데려와요 ",
+          "translation": "或带他回来给我们"
+        },
+        {
+          "text": "약속하지 ",
+          "translation": "我答应你"
+        },
+        {
+          "text": "반드시 잡아 오겠어 ",
+          "translation": "我会带他回来"
+        },
+        {
+          "text": "계획대로 진행하겠습니다 ",
+          "translation": "我们将进行我们的任务"
+        },
+        {
+          "text": "폐하 ",
+          "translation": "陛下!"
+        },
+        {
+          "text": "됐어, 관둬",
+          "translation": "够了.够了"
+        },
+        {
+          "text": "부산에 차를 보내놨어 ",
+          "translation": "我已经在釜山准备一辆车子给你"
+        },
+        {
+          "text": "누굴 데려갈 거야? ",
+          "translation": "你会带谁去韩国呢?"
+        },
+        {
+          "text": "오코예 ",
+          "translation": "奥康伊"
+        },
+        {
+          "text": "나키아도 ",
+          "translation": "和娜基娅"
+        },
+        {
+          "text": "옛 여친을 데려가는 게 좋은 생각일까? ",
+          "translation": "你觉得带前女友 去执行任务是好主意吗?"
+        },
+        {
+          "text": "응 ",
+          "translation": "是"
+        },
+        {
+          "text": "걱정 마 지원 필요하면 연락할게 ",
+          "translation": "我们没事的 况且我们需要支援时有你候命"
+        },
+        {
+          "text": "신난다! ",
+          "translation": "太好了!"
+        },
+        {
+          "text": "보여줄 게 많아, 오빠 ",
+          "translation": "哥哥,我有超酷的东西给你给看"
+        },
+        {
+          "text": "이건 한국서 쓸 통신 장비 ",
+          "translation": "这是你在韩国的通讯设备"
+        },
+        {
+          "text": "거리 제한 없고 도청 장치도 장착됐어 ",
+          "translation": "无限的范围 还装备了音频监控系统"
+        },
+        {
+          "text": "이건",
+          "translation": "看看这些"
+        },
+        {
+          "text": "원격 접속 키모요 비즈 ",
+          "translation": "遥控基莫由珠子"
+        },
+        {
+          "text": "내 샌드테이블에 바로 연결돼 ",
+          "translation": "更新至可以直接连接我的沙盘"
+        },
+        {
+          "text": "이건 뭐야? ",
+          "translation": "然后这些是什么?"
+        },
+        {
+          "text": "그것보단, 왜 그딴 걸 신었어? ",
+          "translation": "真正的问题是这些是什么?"
+        },
+        {
+          "text": "발가락이 다 나왔잖아 ",
+          "translation": "为什么你在我的实验室露脚趾?"
+        },
+        {
+          "text": "왜, 별로야? ",
+          "translation": "什么,你不喜欢我的皇家凉鞋吗?"
+        },
+        {
+          "text": "첫날이라 복고풍으로 신어봤지 ",
+          "translation": "我想在第一天回归传统"
+        },
+        {
+          "text": "원로들은 좋아했겠네 ",
+          "translation": "我肯定先辈会喜欢它们"
+        },
+        {
+          "text": "이걸 신어봐 ",
+          "translation": "试一试它们"
+        },
+        {
+          "text": "자동이야 ",
+          "translation": "全自动"
+        },
+        {
+          "text": "‘빽 투 더 퓨쳐’에 나왔던 신발처럼 ",
+          "translation": "像爸爸看的那部旧美国电影"
+        },
+        {
+          "text": "소리도 전혀 안 나고",
+          "translation": "我令它们完全消音"
+        },
+        {
+          "text": "신기하네 ",
+          "translation": "有趣"
+        },
+        {
+          "text": "이름이 뭐게? ",
+          "translation": "你猜我给它们取了什么名字"
+        },
+        {
+          "text": "스니커즈 ",
+          "translation": "偷偷摸摸鞋"
+        },
+        {
+          "text": "몰래 다니니까... ",
+          "translation": "因为你..."
+        },
+        {
+          "text": "관두자 ",
+          "translation": "算了吧"
+        },
+        {
+          "text": "클로랑 붙으려면 최첨단 수트가 필요할 거야 ",
+          "translation": "如果你要对付克劳... 你需要最好的设计团队提供配备"
+        },
+        {
+          "text": "1번 디자인 ",
+          "translation": "A展品"
+        },
+        {
+          "text": "-내 취향이네 -구식이야 ",
+          "translation": "-我的设计 -旧科技"
+        },
+        {
+          "text": "-구식? -실용적이지만 ",
+          "translation": "-旧? -实用但旧了"
+        },
+        {
+          "text": "총알 빗발치는데 헬멧 쓸 시간이 어딨어? ",
+          "translation": "\"嘿,有人要射我 等一下,让我戴上头盔\""
+        },
+        {
+          "text": "그만해라 ",
+          "translation": "够了"
+        },
+        {
+          "text": "이것들을 봐",
+          "translation": "现在,看这些"
+        },
+        {
+          "text": "그게 맘에 들어? ",
+          "translation": "你喜欢这个吗?"
+        },
+        {
+          "text": "끌리네 ",
+          "translation": "很诱人"
+        },
+        {
+          "text": "근데 너무 튀어 ",
+          "translation": "但是重点是不要被发现"
+        },
+        {
+          "text": "이거 ",
+          "translation": "这一套"
+        },
+        {
+          "text": "작동시켜 봐 ",
+          "translation": "叫它启动"
+        },
+        {
+          "text": "목걸이 안에 수트가 들었지 ",
+          "translation": "整套盔甲收藏在项链的牙齿内"
+        },
+        {
+          "text": "한번 쳐봐 ",
+          "translation": "把它打倒"
+        },
+        {
+          "text": "아무 데나? ",
+          "translation": "任何部位?"
+        },
+        {
+          "text": "그렇게 세게 말고! ",
+          "translation": "天才,不要那么大力!"
+        },
+        {
+          "text": "살살 치라곤 안 했잖아 ",
+          "translation": "你叫我打倒它.你没说多大力"
+        },
+        {
+          "text": "내 연구소를 난장판 만들 셈이야? ",
+          "translation": "我邀请你来我的实验室 你却乱踢东西?"
+        },
+        {
+          "text": "더 튼튼하게 만들던가",
+          "translation": "你应该让它更坚固"
+        },
+        {
+          "text": "잠깐만 ",
+          "translation": "等一下"
+        },
+        {
+          "text": "운동에너지를 흡수해서 ",
+          "translation": "纳米石吸收动能..."
+        },
+        {
+          "text": "축척된 힘을 다시 발산해 ",
+          "translation": "并保持在原位重新分布"
+        },
+        {
+          "text": "끝내주네 ",
+          "translation": "很好"
+        },
+        {
+          "text": "같은 곳을 다시 쳐봐 ",
+          "translation": "再打同一个地方"
+        },
+        {
+          "text": "녹화해? ",
+          "translation": "你在录影吗?"
+        },
+        {
+          "text": "연구 목적이야 ",
+          "translation": "作为研究用途"
+        },
+        {
+          "text": "찍은 거 지워! ",
+          "translation": "删除那视频"
+        },
+        {
+          "text": "“대한민국, 부산” ",
+          "translation": "南韩釜山"
+        },
+        {
+          "text": "이쪽이에요 ",
+          "translation": "这里"
+        },
+        {
+          "text": "빨리 끝내고 ",
+          "translation": "祈求上天这事情快点结束..."
+        },
+        {
+          "text": "이 바보 같은 가발을 벗고 싶네요",
+          "translation": "好让我拿下头上搞笑的东西"
+        },
+        {
+          "text": "잘 어울려요 찰랑찰랑 흔들어봐요 ",
+          "translation": "很好看.摇前摇后就行了"
+        },
+        {
+          "text": "뭐? 창피해 죽겠어 ",
+          "translation": "什么?这太不雅观了"
+        },
+        {
+          "text": "흩어져서 찾아 ",
+          "translation": "分头行事"
+        },
+        {
+          "text": "바이어가 와 있을 거야 ",
+          "translation": "买家很可能到了"
+        },
+        {
+          "text": "아까 그 아줌마 ",
+          "translation": "外面那位女士"
+        },
+        {
+          "text": "무슨 사고를 말한 거야? ",
+          "translation": "她所指的麻烦是什么?"
+        },
+        {
+          "text": "상아 밀수꾼 놈들과 말다툼하다가 ",
+          "translation": "我跟一些象牙贩子意见不合"
+        },
+        {
+          "text": "한바탕했죠 ",
+          "translation": "制造了一点混乱"
+        },
+        {
+          "text": "오늘 밤에도 사고칠 거야, 케냐 마나님? ",
+          "translation": "那么今晚会有麻烦吗 肯亚女继承人?"
+        },
+        {
+          "text": "그야 ",
+          "translation": "那要看..."
+        },
+        {
+          "text": "얼마나 빨리 끝내는지에 달렸죠 ",
+          "translation": "我们可以多快完成任务"
+        },
+        {
+          "text": "집중 좀 하시죠?",
+          "translation": "我们可以专心点吗?"
+        },
+        {
+          "text": "고마워요 ",
+          "translation": "谢谢"
+        },
+        {
+          "text": "떴어요 미국인들 ",
+          "translation": "留意.美国人"
+        },
+        {
+          "text": "셋이에요 ",
+          "translation": "我算到三个"
+        },
+        {
+          "text": "다섯 ",
+          "translation": "五个"
+        },
+        {
+          "text": "뒤에 왁스 떡칠한 놈을 빼먹었잖아 ",
+          "translation": "你怎么会漏了你后面的油脂仔?"
+        },
+        {
+          "text": "여섯 ",
+          "translation": "六个"
+        },
+        {
+          "text": "잘 아는 CIA 요원이야 ",
+          "translation": "刚看到一个替中情局工作的老朋友"
+        },
+        {
+          "text": "좀 복잡해졌네 ",
+          "translation": "事情越来越复杂了"
+        },
+        {
+          "text": "로스 요원 ",
+          "translation": "罗斯特工"
+        },
+        {
+          "text": "폐하 ",
+          "translation": "陛下"
+        },
+        {
+          "text": "당신이 클로의 바이어군요 ",
+          "translation": "你要和克劳交易"
+        },
+        {
+          "text": "내가 뭘 하든 안 하든",
+          "translation": "我替美国政府..."
+        },
+        {
+          "text": "미국 정부의 일이니 신경 끊어요 ",
+          "translation": "所做的或不做的都不关你的事"
+        },
+        {
+          "text": "왜 왔는진 몰라도 ",
+          "translation": "听好,不管你打什么鬼主意..."
+        },
+        {
+          "text": "부탁인데 빠져줘요 ",
+          "translation": "帮帮忙,不要插手我的事"
+        },
+        {
+          "text": "제모를 잡게 해줬잖아요 ",
+          "translation": "我提供你泽莫的线索"
+        },
+        {
+          "text": "제3세계의 왕이 ",
+          "translation": "我不是保守了..."
+        },
+        {
+          "text": "방탄 표범 수트 입는 걸 비밀로 해줬으니 ",
+          "translation": "一个穿着防弹猫服的 第三世界国王的秘密吗?"
+        },
+        {
+          "text": "비긴 걸로 칩시다 ",
+          "translation": "我说我们扯平了"
+        },
+        {
+          "text": "당장 여기서 나가요 ",
+          "translation": "你必须马上离开"
+        },
+        {
+          "text": "클로는 내가 데려갈 거요 ",
+          "translation": "克劳和我将从那扇门一起离开"
+        },
+        {
+          "text": "경고했어요 ",
+          "translation": "你已被警告了"
+        },
+        {
+          "text": "3입니다 ",
+          "translation": "三号,庄家输了"
+        },
+        {
+          "text": "당신이 땄어요",
+          "translation": "嘿,你赢了!"
+        },
+        {
+          "text": "이럽시다 ",
+          "translation": "你知道吗?"
+        },
+        {
+          "text": "내가 이 칩들을 ",
+          "translation": "我想我把这些筹码..."
+        },
+        {
+          "text": "이쪽에 놓고 잘 보관하리다 ",
+          "translation": "拿来这里替他保管"
+        },
+        {
+          "text": "잘 들어 와칸다 왕이 여기 있다 ",
+          "translation": "好,注意.瓦坎达国王在这里"
+        },
+        {
+          "text": "클로를 뺏겨선 안 돼 ",
+          "translation": "他不能带克劳离开"
+        },
+        {
+          "text": "좋아요 ",
+          "translation": "好"
+        },
+        {
+          "text": "소코비아 공격에 쓰인 ",
+          "translation": "来自索科维亚袭击的吸音钢 关联到一个人..."
+        },
+        {
+          "text": "비브라늄을 팔려는 자를 ",
+          "translation": "我不是说我是来跟他交易..."
+        },
+        {
+          "text": "만날 건데 끼어들지 말아요 ",
+          "translation": "但是这场交易不能取消"
+        },
+        {
+          "text": "끝나고 나서 나랑 협상을 합시다 ",
+          "translation": "当尘埃落定,我们可以商量"
+        },
+        {
+          "text": "난 협상하러 온 게 아니오 ",
+          "translation": "我不是来谈条件的"
+        },
+        {
+          "text": "클로예요 똘마니는 여덟",
+          "translation": "克劳,加上八个人!"
+        },
+        {
+          "text": "장군? ",
+          "translation": "将军"
+        },
+        {
+          "text": "입구 쪽에 있어요 ",
+          "translation": "去确定我们的出口安全"
+        },
+        {
+          "text": "비브라늄은? ",
+          "translation": "吸音钢呢?"
+        },
+        {
+          "text": "안 보여요 ",
+          "translation": "我还没看到"
+        },
+        {
+          "text": "무기 가지고 못 들어온다더니? ",
+          "translation": "我以为这里不能带武器进来"
+        },
+        {
+          "text": "규정은 그래요 ",
+          "translation": "是不应该"
+        },
+        {
+          "text": "누구한텐 안 통하네 ",
+          "translation": "有人没收到通知"
+        },
+        {
+          "text": "무장했어요 ",
+          "translation": "肯定有武器"
+        },
+        {
+          "text": "화려하게 등장하네 ",
+          "translation": "粉丝蛮多的"
+        },
+        {
+          "text": "랩 음반이라도 내? ",
+          "translation": "你即将推出精选特辑吗?"
+        },
+        {
+          "text": "그래, 곧 나와 ",
+          "translation": "是的.其实有一张"
+        },
+        {
+          "text": "링크 보내줄게",
+          "translation": "我会把云端音乐的链接发给你 如果你喜欢"
+        },
+        {
+          "text": "이봐, 링크 주소를... ",
+          "translation": "嘿,戴夫,能找出专辑的链接吗?"
+        },
+        {
+          "text": "음악 얘기가 아냐 ",
+          "translation": "拜托,不要逼我听你的音乐"
+        },
+        {
+          "text": "애들을 많이 달고 왔다고 ",
+          "translation": "我的意思是你有很多人在你身边"
+        },
+        {
+          "text": "당신 때문 같아? ",
+          "translation": "你认为他们是对付你的吗?"
+        },
+        {
+          "text": "걱정 마 ",
+          "translation": "不要担心"
+        },
+        {
+          "text": "당신쯤은 나 혼자서도 주무를 수 있어 ",
+          "translation": "我一个人就可以跟你交易,谢谢你"
+        },
+        {
+          "text": "여섯이 더 왔어요 함정이에요 ",
+          "translation": "还有六个.这是个陷阱."
+        },
+        {
+          "text": "다이아몬드는? ",
+          "translation": "你带了钻石来吗?"
+        },
+        {
+          "text": "가져와, 손 치워 ",
+          "translation": "好.够了"
+        },
+        {
+          "text": "-덮쳐야 해요 -기다려 ",
+          "translation": "-我们必须马上制服克劳 -冷静"
+        },
+        {
+          "text": "총격전은 안 돼 ",
+          "translation": "我们不能发动枪战"
+        },
+        {
+          "text": "비브라늄은?",
+          "translation": "吸音钢呢?"
+        },
+        {
+          "text": "“파손 주의” ",
+          "translation": "易碎物品"
+        },
+        {
+          "text": "가방 하나 살까 하다가 ",
+          "translation": "我本想去买一个漂亮的手提箱..."
+        },
+        {
+          "text": "돈이 좀 아까워서 말야 ",
+          "translation": "但是我觉得还是把钱省下给自己"
+        },
+        {
+          "text": "지금 아님 놓쳐요 ",
+          "translation": "机不可失"
+        },
+        {
+          "text": "가만 있어! ",
+          "translation": "冷静!"
+        },
+        {
+          "text": "이봐 ",
+          "translation": "嘿!"
+        },
+        {
+          "text": "들켰어 ",
+          "translation": "我被发现了"
+        },
+        {
+          "text": "와칸다 놈들이다! ",
+          "translation": "瓦坎达人!他们在这里!"
+        },
+        {
+          "text": "-빠져나가요 -다 죽여! ",
+          "translation": "-离开这里! -干掉他们!"
+        },
+        {
+          "text": "다이아몬드 챙겨! ",
+          "translation": "钻石,快去!"
+        },
+        {
+          "text": "살인자! ",
+          "translation": "杀人凶手!"
+        },
+        {
+          "text": "네 꼰대를 똑 닮았네",
+          "translation": "你知道吗,你很像你爸爸"
+        },
+        {
+          "text": "돈 비가 내려! ",
+          "translation": "我造了钱雨!"
+        },
+        {
+          "text": "가십시오, 보스 ",
+          "translation": "我们快离开这里,老大!"
+        },
+        {
+          "text": "대박이야 완전 대박! ",
+          "translation": "太棒了!太棒了!"
+        },
+        {
+          "text": "가자, 밟아 ",
+          "translation": "快走!快快快!"
+        },
+        {
+          "text": "-폐하는요? -따라오실 거야 ",
+          "translation": "-我们丢下他吗? -他会追上来的"
+        },
+        {
+          "text": "슈리 ",
+          "translation": "苏莉!"
+        },
+        {
+          "text": "신난다! ",
+          "translation": "是!"
+        },
+        {
+          "text": "원격 조종 시스템 가동 ",
+          "translation": "遥控驾驶系统启动了"
+        },
+        {
+          "text": "-여긴 어느 쪽으로 다녀? -상관없어 ",
+          "translation": "-等一等!马路是哪一边? -天啊!"
+        },
+        {
+          "text": "-빨리 출발해 -알았어 ",
+          "translation": "-快开车! -好,冷静!"
+        },
+        {
+          "text": "가자! ",
+          "translation": "我们走!"
+        },
+        {
+          "text": "신나는 노래 좀 틀어 장례식 가냐?",
+          "translation": "播点音乐.你以为这是葬礼吗?"
+        },
+        {
+          "text": "어떤 차죠? ",
+          "translation": "他现在在哪一辆车?"
+        },
+        {
+          "text": "찢어져 ",
+          "translation": "嘿,分开!"
+        },
+        {
+          "text": "-교란하는 거야 -오른쪽 맡죠 ",
+          "translation": "-他们想甩掉我们 -我去追右边那辆"
+        },
+        {
+          "text": "나머지 둘은 우리가! 지름길로 가죠 ",
+          "translation": "我们追其他两辆!我看到捷径"
+        },
+        {
+          "text": "통과 못 하겠어 ",
+          "translation": "我们来不及了!"
+        },
+        {
+          "text": "계속 가 ",
+          "translation": "继续走!"
+        },
+        {
+          "text": "오빠 최고! ",
+          "translation": "哥哥!"
+        },
+        {
+          "text": "뭐였어? ",
+          "translation": "嘿,那是什么?"
+        },
+        {
+          "text": "별거 아냐 너 운전 진짜 잘해 ",
+          "translation": "别担心.你做得很好"
+        },
+        {
+          "text": "총이라니 ",
+          "translation": "枪"
+        },
+        {
+          "text": "미개한 놈들 ",
+          "translation": "真落后!"
+        },
+        {
+          "text": "비브라늄 차체라 쏴봐야 소용없어",
+          "translation": "那是吸音钢车,白痴!子弹打不穿!"
+        },
+        {
+          "text": "어쩌려고요? ",
+          "translation": "你做什么?"
+        },
+        {
+          "text": "운전이나 잘해 ",
+          "translation": "你只管开车"
+        },
+        {
+          "text": "빌어먹을 ",
+          "translation": "糟了!"
+        },
+        {
+          "text": "오빠 수트 ",
+          "translation": "嘿,看你的盔甲"
+        },
+        {
+          "text": "총알 맞아서 운동에너지가 쌓였어 ",
+          "translation": "你一直在抵受子弹 动能把它充满电了"
+        },
+        {
+          "text": "앞으로 추월해 ",
+          "translation": "绕过卡车"
+        },
+        {
+          "text": "어디 갔지? ",
+          "translation": "他去哪了?"
+        },
+        {
+          "text": "폼 잡기는! ",
+          "translation": "你在炫耀"
+        },
+        {
+          "text": "저깄어요 ",
+          "translation": "他在那里!"
+        },
+        {
+          "text": "꽉 잡아요 ",
+          "translation": "抓稳!"
+        },
+        {
+          "text": "재미 좀 볼까? ",
+          "translation": "好吧.我们来玩玩!"
+        },
+        {
+          "text": "타요",
+          "translation": "上车"
+        },
+        {
+          "text": "창은 트렁크에 넣고 ",
+          "translation": "把那矛放在后备箱里"
+        },
+        {
+          "text": "더 빨리, 슈리 ",
+          "translation": "快点,苏莉"
+        },
+        {
+          "text": "최대한 밟고 있어 ",
+          "translation": "我已经是最快了!"
+        },
+        {
+          "text": "우회전, 우회전! ",
+          "translation": "转右!转右!"
+        },
+        {
+          "text": "안 돼, 안 돼 ",
+          "translation": "不不不!"
+        },
+        {
+          "text": "오빠! ",
+          "translation": "哥哥!"
+        },
+        {
+          "text": "클로! ",
+          "translation": "克劳!"
+        },
+        {
+          "text": "네가 한 짓을 잊을 줄 알았어? ",
+          "translation": "你认为我们会忘记吗?"
+        },
+        {
+          "text": "날 봐, 살인자 ",
+          "translation": "看着我,杀人凶手!"
+        },
+        {
+          "text": "이 무기 어디서 났어? ",
+          "translation": "你从哪里获得这武器的?"
+        },
+        {
+          "text": "니들 야만인이 쓰기엔 아까워 ",
+          "translation": "你们这些野蛮人不值得拥有它"
+        },
+        {
+          "text": "자비를 베풀어, 왕 자비!",
+          "translation": "宽恕,陛下.宽恕"
+        },
+        {
+          "text": "너 같은 놈한텐 숨 쉬는 공기도 아깝다 ",
+          "translation": "你呼吸的每一口气 都是来自我的宽恕"
+        },
+        {
+          "text": "폐하! ",
+          "translation": "陛下!"
+        },
+        {
+          "text": "보는 눈이 많아요 ",
+          "translation": "全世界都在看"
+        },
+        {
+          "text": "갑시다, 어서요 ",
+          "translation": "来.大伙们.我们走吧,好吗?"
+        },
+        {
+          "text": "안녕! ",
+          "translation": "你好"
+        },
+        {
+          "text": "거기 있는 거 보여 다 보인다고 ",
+          "translation": "我能看到你!我能.我能看到你"
+        },
+        {
+          "text": "엉망이 됐네요 ",
+          "translation": "这是一个烂摊子"
+        },
+        {
+          "text": "어르고 달래보죠 겁도 좀 주고 ",
+          "translation": "我想我们可以扮演好和坏警察"
+        },
+        {
+          "text": "내가 먼저... ",
+          "translation": "我先和他谈,然后你们进来"
+        },
+        {
+          "text": "둘만 얘기하게 해선 안 돼요 ",
+          "translation": "我们不能让他和克劳单独谈"
+        },
+        {
+          "text": "징징거리지 않게 5분쯤 얘기하게 해주자고 ",
+          "translation": "让他和克劳谈五分钟 胜过在这里大闹"
+        },
+        {
+          "text": "심문 끝나면 와칸다로 데려가겠어요",
+          "translation": "你盘问他后,我们会带他会瓦坎达"
+        },
+        {
+          "text": "안 돼요 당신이 좋긴 하지만 ",
+          "translation": "什么?不行.听好,我很喜欢你"
+        },
+        {
+          "text": "내가 데리고 있을 거요 ",
+          "translation": "但是他现在是我的囚犯 他哪里都不去"
+        },
+        {
+          "text": "여기 들어오게 해준 것만도 고맙게 여겨요 ",
+          "translation": "听好 我让你们进来这里已经帮了你们"
+        },
+        {
+          "text": "또 폐하 몸에 손대면 저 책상에 대가리를 박아버리죠 ",
+          "translation": "如果他再碰你 我会把他插在这桌子上"
+        },
+        {
+          "text": "이 분, 영어 해요? ",
+          "translation": "她会说英语吗?"
+        },
+        {
+          "text": "하고 싶을 때만 ",
+          "translation": "当她想说时"
+        },
+        {
+          "text": "내가 먼저 들어갈 테니 둘은 기다려요 ",
+          "translation": "我要进去了.当我结束后,轮到你们"
+        },
+        {
+          "text": "로스 요원 ",
+          "translation": "-罗斯特工 -什么事?"
+        },
+        {
+          "text": "부산서 도와줘 고마워요 ",
+          "translation": "我很感激你在釜山的帮忙"
+        },
+        {
+          "text": "봤죠? ",
+          "translation": "你看到吗?"
+        },
+        {
+          "text": "사람이 이래야죠 ",
+          "translation": "这叫做外交"
+        },
+        {
+          "text": "고맙긴요, 뭘",
+          "translation": "不客气"
+        },
+        {
+          "text": "오코예 ",
+          "translation": "奥科耶"
+        },
+        {
+          "text": "친절하게 해 ",
+          "translation": "客气点"
+        },
+        {
+          "text": "미국인은 밥맛이야 ",
+          "translation": "美国人"
+        },
+        {
+          "text": "와칸다 놈들 믿지 마 ",
+          "translation": "你知道吗,你不应该相信瓦坎达人"
+        },
+        {
+          "text": "날 믿어야지 ",
+          "translation": "我和你是同一种族"
+        },
+        {
+          "text": "난 아무도 안 믿어 ",
+          "translation": "我这份工作不能相信任何人"
+        },
+        {
+          "text": "아무튼, 그 팔 말이야 ",
+          "translation": "但是我感兴趣的 是外面那个手臂武器"
+        },
+        {
+          "text": "어디서 났지? ",
+          "translation": "你从哪里获得?"
+        },
+        {
+          "text": "광산 장비를 개조한 건데 ",
+          "translation": "那是我改良过的旧采矿工具"
+        },
+        {
+          "text": "원하면 하나 구해줄게 ",
+          "translation": "但是我可以弄一个给你如果你喜欢"
+        },
+        {
+          "text": "공급책 이름을 대면 내가 물어볼게 ",
+          "translation": "不如你说出供应者的名字 我去问他们要"
+        },
+        {
+          "text": "밖에 있잖아",
+          "translation": "他就在外面"
+        },
+        {
+          "text": "가서 물어봐 ",
+          "translation": "你为何不亲自问他?"
+        },
+        {
+          "text": "누구, 티찰라? ",
+          "translation": "什么?特查拉?"
+        },
+        {
+          "text": "그 무기가 와칸다 물건이다? ",
+          "translation": "你说你的手臂武器来自瓦坎达?"
+        },
+        {
+          "text": "빙고 ",
+          "translation": "猜对了"
+        },
+        {
+          "text": "와칸다에 대해 뭘 알지? ",
+          "translation": "你知道瓦坎达多少事情?"
+        },
+        {
+          "text": "양치기, 섬유 산업 쿨한 패션 ",
+          "translation": "牧人,布料,漂亮服装"
+        },
+        {
+          "text": "다 속임수야 ",
+          "translation": "那全是掩饰"
+        },
+        {
+          "text": "탐험가들이 수백 년 간 찾아 헤맨 ",
+          "translation": "探险家找它找了几个世纪"
+        },
+        {
+          "text": "황금의 도시 엘도라도는 ",
+          "translation": "埃尔多拉多,黄金城"
+        },
+        {
+          "text": "남미에 있는 게 아냐 ",
+          "translation": "他们以为可以在南美找到它..."
+        },
+        {
+          "text": "처음부터 아프리카에 있었지 ",
+          "translation": "但是它一直在非洲"
+        },
+        {
+          "text": "놈들의 과학기술도",
+          "translation": "一个科技奇迹"
+        },
+        {
+          "text": "그곳에 묻힌 가장 귀중한 금속 덕분이고 ",
+          "translation": "全因它建在一冢人类所知 最有价值的金属上"
+        },
+        {
+          "text": "놈들이 ‘선물’이라고 부르는 ",
+          "translation": "他们称它为伊斯帕.礼物"
+        },
+        {
+          "text": "비브라늄 ",
+          "translation": "吸音钢"
+        },
+        {
+          "text": "그래 제일 단단한 금속이지 ",
+          "translation": "吸音钢,是的,地球最硬金属"
+        },
+        {
+          "text": "그냥 금속이 아냐 ",
+          "translation": "它不只是金属"
+        },
+        {
+          "text": "놈들은 그걸로 옷도 만드는걸 ",
+          "translation": "他们把它缝在衣服里"
+        },
+        {
+          "text": "그들의 도시, 과학기술 ",
+          "translation": "它给他们的城市,他们的科技..."
+        },
+        {
+          "text": "그들 무기의 원천이야 ",
+          "translation": "他们的武器提供能量"
+        },
+        {
+          "text": "무기? ",
+          "translation": "武器?"
+        },
+        {
+          "text": "그래 팔 대포는 장난감 수준인걸 ",
+          "translation": "对.令我的手臂炮像吹叶机"
+        },
+        {
+          "text": "헛소리 마 와칸다는 제3세계고 ",
+          "translation": "那是一个童话 瓦坎达是一个第三世界国家..."
+        },
+        {
+          "text": "그들 비브라늄을 당신이 다 훔쳤잖아",
+          "translation": "而你把他们的吸音钢全偷了"
+        },
+        {
+          "text": "내가... ",
+          "translation": "我偷了..."
+        },
+        {
+          "text": "다 훔쳤다고? ",
+          "translation": "全部?"
+        },
+        {
+          "text": "내가 훔친 건 새 발의 피야 ",
+          "translation": "我只是拿了一丁点"
+        },
+        {
+          "text": "와칸다 놈들이 ",
+          "translation": "他们拥有满满的一座山"
+        },
+        {
+          "text": "수천 년간 채굴했지만 아직도 산처럼 쌓여있어 ",
+          "translation": "他们已经开采了几千年... 都还没刮到表面"
+        },
+        {
+          "text": "그걸 목격하고 살아 돌아온 외부인은 나뿐이지 ",
+          "translation": "我是唯一看到它 和活着逃出来的外人"
+        },
+        {
+          "text": "못 믿겠으면 네 친구한테 물어봐 표범 수트와 ",
+          "translation": "如果你不信 问你的朋友他的盔甲是什么做的"
+        },
+        {
+          "text": "발톱이 뭐로 만들어졌는지 ",
+          "translation": "他的爪子是什么做的"
+        },
+        {
+          "text": "당신 아버지는 UN에서 ",
+          "translation": "你爸爸告诉联合国说..."
+        },
+        {
+          "text": "클로가 비브라늄을 다 훔쳤댔는데 ",
+          "translation": "克劳偷了你们所有的吸音钢"
+        },
+        {
+          "text": "놈의 말은 달라요 ",
+          "translation": "但是他现在说你们还有很多"
+        },
+        {
+          "text": "의자에 묶인 무기밀매상의 말을 믿는 거요?",
+          "translation": "你相信一个 被绑在椅子上的军火商?"
+        },
+        {
+          "text": "얼마나 더 숨겨놨죠? ",
+          "translation": "你还隐瞒了多少事情?"
+        },
+        {
+          "text": "뒤쪽이 수상해요 ",
+          "translation": "外面后部有些不妥"
+        },
+        {
+          "text": "엎드려! ",
+          "translation": "趴下!"
+        },
+        {
+          "text": "그대로 있어 ",
+          "translation": "别追了!"
+        },
+        {
+          "text": "피해! ",
+          "translation": "掩护!"
+        },
+        {
+          "text": "수류탄이다! ",
+          "translation": "手榴弹!"
+        },
+        {
+          "text": "좀 늦게 왔네? ",
+          "translation": "你们姗姗来迟,对吗?"
+        },
+        {
+          "text": "폐하 ",
+          "translation": "陛下!"
+        },
+        {
+          "text": "폐하 ",
+          "translation": "陛下"
+        },
+        {
+          "text": "나키아가... ",
+          "translation": "娜基娅"
+        },
+        {
+          "text": "내 앞으로 뛰어들었어요 ",
+          "translation": "他跳向我的前面"
+        },
+        {
+          "text": "척추를 맞아서 여기선 치료 못 해요",
+          "translation": "我想他不行了.子弹打中他的脊椎"
+        },
+        {
+          "text": "키모요 비즈 줘 ",
+          "translation": "给我一颗基莫由珠子"
+        },
+        {
+          "text": "이럼 당장은 괜찮을 거야 ",
+          "translation": "这将会稳定他的现况"
+        },
+        {
+          "text": "우리가 데려가죠 ",
+          "translation": "把他交给我们"
+        },
+        {
+          "text": "살려내겠어요 ",
+          "translation": "我们可以救他"
+        },
+        {
+          "text": "클로를 잡으려던 ",
+          "translation": "我们的任务是带克劳回去"
+        },
+        {
+          "text": "임무는 실패했고 ",
+          "translation": "我们失败了"
+        },
+        {
+          "text": "이 사람은 외국 정보국 요원인데 ",
+          "translation": "这个男人是外来情报人员"
+        },
+        {
+          "text": "원로들한테 뭐라고 하실 거죠? ",
+          "translation": "我们要如何解释 带他进入我们的边界?"
+        },
+        {
+          "text": "날 위해 총을 맞았어요 ",
+          "translation": "他替我挡子弹"
+        },
+        {
+          "text": "본인 선택이었지 ",
+          "translation": "那是他的选择"
+        },
+        {
+          "text": "그럼 죽게 놔둬요? ",
+          "translation": "那我们就应该让他死吗?"
+        },
+        {
+          "text": "치료해주면 자기 나라로 돌아가 보고할 텐데",
+          "translation": "让我们假设我们治愈了他 他有责任向他的国家报告"
+        },
+        {
+          "text": "와칸다를 지키는 게 폐하의 의무... ",
+          "translation": "作为国王 你的责任是保护我们的东西"
+        },
+        {
+          "text": "내 의무가 뭔진 알아 ",
+          "translation": "我很清楚我的责任,将军"
+        },
+        {
+          "text": "우리가 살릴 수 있는데 죽게 놔둘 순 없어 ",
+          "translation": "我不能让他这样死去... 当我们知道我们可以救他"
+        },
+        {
+          "text": "어디로 데려갈 거죠? ",
+          "translation": "那我们要带他去哪里?"
+        },
+        {
+          "text": "다친 백인 남자를 또 치료하게 됐네 ",
+          "translation": "很好!另一个受伤白人给我们治疗"
+        },
+        {
+          "text": "재밌겠어 ",
+          "translation": "这将很有趣"
+        },
+        {
+          "text": "회복될 거야 ",
+          "translation": "他会活下来的"
+        },
+        {
+          "text": "와카비가 왔어 ",
+          "translation": "瓦卡比来了"
+        },
+        {
+          "text": "어떻게 된 거죠? 클로는요? ",
+          "translation": "发生什么事,兄弟?克劳在哪里?"
+        },
+        {
+          "text": "여기 없어 ",
+          "translation": "他不在这里"
+        },
+        {
+          "text": "다 잡았다가 놓쳤어 ",
+          "translation": "他从我们手中溜走了"
+        },
+        {
+          "text": "놓쳤다고요?",
+          "translation": "\"溜走了\"?"
+        },
+        {
+          "text": "선왕께선 30년간 아무것도 안 하셨죠 ",
+          "translation": "三十年来 你爸爸当权却什么都没做"
+        },
+        {
+          "text": "폐하는 다를 줄 알았는데 ",
+          "translation": "现在轮到你,我以为会不一样"
+        },
+        {
+          "text": "다를 게 없네요 ",
+          "translation": "但是还是一样"
+        },
+        {
+          "text": "가시죠, 보스 ",
+          "translation": "我们继续走吧,老大"
+        },
+        {
+          "text": "늘 CIA랑 거래해? ",
+          "translation": "你总是卖给中情局?"
+        },
+        {
+          "text": "돈만 많이 주면 요하네스버그에 가면 ",
+          "translation": "我卖给出最高价的人 但是别担心.当我回到约翰内斯堡..."
+        },
+        {
+          "text": "한동안 잠수탈 거야 돈은 보내줄게 ",
+          "translation": "低调一点 我会确保你们俩会获得酬劳"
+        },
+        {
+          "text": "돈 받을 걱정은 안 해 ",
+          "translation": "我不担心钱,兄弟.我知道你信得过"
+        },
+        {
+          "text": "가는 길에 와칸다에 내려줘 ",
+          "translation": "回去途中,把我们放在瓦坎达"
+        },
+        {
+          "text": "-안 가는 게 좋아 -갈 거야 ",
+          "translation": "-你不想去那里,孩子 -我想去"
+        },
+        {
+          "text": "총 버려 ",
+          "translation": "放下!"
+        },
+        {
+          "text": "아님 네 여친은 죽어",
+          "translation": "不然今天就是你女友的忌日"
+        },
+        {
+          "text": "빨리 총 내려! ",
+          "translation": "马上把枪放下!"
+        },
+        {
+          "text": "미안해 ",
+          "translation": "对不起"
+        },
+        {
+          "text": "-미안해, 에릭 -괜찮아 ",
+          "translation": "-对不起,埃里克 -没事的"
+        },
+        {
+          "text": "와칸다에 가겠다고? ",
+          "translation": "你真的想去瓦坎达?"
+        },
+        {
+          "text": "놈들은 짐승이야 ",
+          "translation": "他们是野蛮人"
+        },
+        {
+          "text": "우리 같은 놈들한테 이렇게 하지 ",
+          "translation": "这就是他们对付我们这种人的方式"
+        },
+        {
+          "text": "그게 뭐 대수라고 ",
+          "translation": "我不担心没疤痕"
+        },
+        {
+          "text": "이걸 봐 ",
+          "translation": "看看这个"
+        },
+        {
+          "text": "죽일 때마다 하나씩 새겼지 ",
+          "translation": "每一条代表杀一个人"
+        },
+        {
+          "text": "아무리 많이 죽였어도 ",
+          "translation": "你可以把手臂划满疤痕"
+        },
+        {
+          "text": "넌 놈들한테 그저 외부인일 뿐이야 ",
+          "translation": "对他们而言,你只是外人"
+        },
+        {
+          "text": "환영받길 바라면 미친 거지",
+          "translation": "你是疯子如果你认为你可以走进去"
+        },
+        {
+          "text": "꼴통 미국놈인 줄 알았는데... ",
+          "translation": "我以为你是一个疯狂的美国人"
+        },
+        {
+          "text": "전부 나가 ",
+          "translation": "所有人出去!"
+        },
+        {
+          "text": "임무가 계획대로 안 됐군요 ",
+          "translation": "你的任务没计划中那么顺利"
+        },
+        {
+          "text": "우리 삼촌 은조부는 어떻게 됐죠? ",
+          "translation": "我的叔叔佐布出了什么事?"
+        },
+        {
+          "text": "아버지는 그가 행방불명됐댔는데 ",
+          "translation": "我爸爸说他消失了"
+        },
+        {
+          "text": "어떤 남자가 ",
+          "translation": "今天有一个男人..."
+        },
+        {
+          "text": "이거랑 똑같은 반지를 가졌더군요 ",
+          "translation": "戴着和这个一样的戒指"
+        },
+        {
+          "text": "그럴 리가 없어요 ",
+          "translation": "这不可能"
+        },
+        {
+          "text": "클로를 탈출시킨 자가 이 반지를 찼어요 ",
+          "translation": "他帮克劳逃生并戴着这个戒指!"
+        },
+        {
+          "text": "우리 할아버지 반지를! ",
+          "translation": "我爷爷的戒指!"
+        },
+        {
+          "text": "거짓말 말고 진실을 말해줘요 ",
+          "translation": "别告诉假设的事.告诉我真相!"
+        },
+        {
+          "text": "어떤 진실은",
+          "translation": "一些真相..."
+        },
+        {
+          "text": "모르는 게 낫지요, 폐하 ",
+          "translation": "是难以接受的,特查拉"
+        },
+        {
+          "text": "그건 내가 판단해요 ",
+          "translation": "这不是你的决定"
+        },
+        {
+          "text": "-삼촌은 어떻게 됐죠? -말 못 합니다 ",
+          "translation": "-他出了什么事? -我答应过先王不说出来"
+        },
+        {
+          "text": "난 당신의 왕이야! ",
+          "translation": "我现在是国王!"
+        },
+        {
+          "text": "폐하의 삼촌은 ",
+          "translation": "你的叔叔接受了一项..."
+        },
+        {
+          "text": "워독 임무를 맡아 미국에 갔는데 ",
+          "translation": "在美国的战犬突击队训练任务"
+        },
+        {
+          "text": "아버님이 ",
+          "translation": "你爸爸..."
+        },
+        {
+          "text": "절 보내서 ",
+          "translation": "安插我在那里..."
+        },
+        {
+          "text": "삼촌을 ",
+          "translation": "来观察..."
+        },
+        {
+          "text": "몰래 감시하게 했죠 ",
+          "translation": "在他不知情的情况下"
+        },
+        {
+          "text": "삼촌은 미국 여자와 사랑에 빠졌고 ",
+          "translation": "你叔叔爱上了一个美国女人"
+        },
+        {
+          "text": "아이를 낳았어요",
+          "translation": "他们生了一个孩子"
+        },
+        {
+          "text": "근데 그곳 실상을 보고 ",
+          "translation": "他在那里体验到的艰苦..."
+        },
+        {
+          "text": "급진주의자가 됐죠 ",
+          "translation": "令你的叔叔变得激进"
+        },
+        {
+          "text": "더는 못 참겠어 ",
+          "translation": "我已经尽量观察"
+        },
+        {
+          "text": "흑인 지도자들은 암살됐고 ",
+          "translation": "他们的领袖被谋杀"
+        },
+        {
+          "text": "동네엔 마약과 무기가 넘치고 ",
+          "translation": "社会充斥着毒品和武器"
+        },
+        {
+          "text": "경찰은 흑인한테 무자비해 ",
+          "translation": "他们被过度监视和钳闭"
+        },
+        {
+          "text": "전 세계의 흑인들이 ",
+          "translation": "在全世界..."
+        },
+        {
+          "text": "싸울 무기가 없어서 고통받는다고 ",
+          "translation": "我们的人受苦 因为他们没有工具反抗"
+        },
+        {
+          "text": "비브라늄 무기면 와칸다가 ",
+          "translation": "有了吸音钢武器 他们可以推翻所有国家..."
+        },
+        {
+          "text": "전 세계를 올바르게 지배할 수 있어 ",
+          "translation": "瓦坎达可以马上统治他们"
+        },
+        {
+          "text": "아버님 반대에 부딪히자 ",
+          "translation": "他知道你爸爸不会支持这想法"
+        },
+        {
+          "text": "삼촌은 우릴 배신했어요",
+          "translation": "所以你叔叔背叛了我们"
+        },
+        {
+          "text": "아뇨 ",
+          "translation": "不!"
+        },
+        {
+          "text": "클로가 비브라늄을 훔치게 도운 거죠 ",
+          "translation": "他帮克劳偷吸音钢"
+        },
+        {
+          "text": "아뇨, 아뇨 ",
+          "translation": "不不不"
+        },
+        {
+          "text": "당장 고향으로 돌아가서 ",
+          "translation": "你必须马上回去..."
+        },
+        {
+          "text": "원로들한테 ",
+          "translation": "你将面对委员会..."
+        },
+        {
+          "text": "네 죄를 낱낱이 고해라 ",
+          "translation": "并告知你的罪行"
+        },
+        {
+          "text": "삼촌이 총을 뽑아 절 겨눴죠 ",
+          "translation": "他拔出枪指着我"
+        },
+        {
+          "text": "안 돼! ",
+          "translation": "不!"
+        },
+        {
+          "text": "그래서 아버님이 친동생을 죽인 겁니다 ",
+          "translation": "你爸爸杀了他亲弟弟..."
+        },
+        {
+          "text": "하찮은 절 구하려고 ",
+          "translation": "为了救我"
+        },
+        {
+          "text": "이 일에 대해 함구해라 ",
+          "translation": "绝不能提起这件事"
+        },
+        {
+          "text": "아이는요?",
+          "translation": "小孩呢?"
+        },
+        {
+          "text": "그곳에 버렸죠 ",
+          "translation": "我们丢下他"
+        },
+        {
+          "text": "와칸다의 비밀을 ",
+          "translation": "我们必须..."
+        },
+        {
+          "text": "지키기 위해 ",
+          "translation": "守住..."
+        },
+        {
+          "text": "그런 겁니다 ",
+          "translation": "这个谎言"
+        },
+        {
+          "text": "뭐지? ",
+          "translation": "这是什么?"
+        },
+        {
+          "text": "작은 선물 ",
+          "translation": "只是一份小礼物"
+        },
+        {
+          "text": "너 누구야? ",
+          "translation": "你是谁?"
+        },
+        {
+          "text": "여기가 어디죠? ",
+          "translation": "好,我在哪里?"
+        },
+        {
+          "text": "놀래라! 인기척 좀 내고 다녀요 ",
+          "translation": "别这样吓我,殖民者"
+        },
+        {
+          "text": "난 에버렛이에요 ",
+          "translation": "什么?我的名字是埃弗雷特"
+        },
+        {
+          "text": "알아요 에버렛 로스 ",
+          "translation": "我懂.埃弗雷特罗斯..."
+        },
+        {
+          "text": "공군 파일럿 출신의 CIA 요원",
+          "translation": "前空军飞行员现在是中情局"
+        },
+        {
+          "text": "그래요 ",
+          "translation": "对"
+        },
+        {
+          "text": "여기 와칸다예요? ",
+          "translation": "好,这里是瓦坎达吗?"
+        },
+        {
+          "text": "아뇨, 캔자스요 ",
+          "translation": "不,这里是肯萨斯州"
+        },
+        {
+          "text": "한국서 언제 왔죠? ",
+          "translation": "韩国是多久的事了?"
+        },
+        {
+          "text": "어제요 ",
+          "translation": "昨天"
+        },
+        {
+          "text": "아뇨, 총상이 하룻밤에 마법처럼 낫진 않죠 ",
+          "translation": "我想不是 子弹伤不会那么神奇隔夜就好了"
+        },
+        {
+          "text": "여기선 가능해요 ",
+          "translation": "这里是"
+        },
+        {
+          "text": "마법 말고 과학으로 ",
+          "translation": "但不是靠神奇,靠科技"
+        },
+        {
+          "text": "아무것도 손대지 마요 오빠는 곧 올 거예요 ",
+          "translation": "别碰任何东西.我哥哥很快回来"
+        },
+        {
+          "text": "저 기차들... ",
+          "translation": "这些像火车的东西..."
+        },
+        {
+          "text": "자기부상인 거죠? ",
+          "translation": "那是磁悬浮,对吗?"
+        },
+        {
+          "text": "보면 몰라요?",
+          "translation": "很明显"
+        },
+        {
+          "text": "저렇게 실용화된 건 처음 봐서 ",
+          "translation": "很明显 但是我从未看过那么有效率"
+        },
+        {
+          "text": "저 광패널들은? ",
+          "translation": "那些发亮面板是什么?"
+        },
+        {
+          "text": "-소닉 스태빌라이저요 -소닉 뭐요? ",
+          "translation": "-声波稳定器 -什么声波?"
+        },
+        {
+          "text": "원석 상태인 ",
+          "translation": "在原始形态下..."
+        },
+        {
+          "text": "비브라늄을 고속으로 옮기는 건 위험해요 ",
+          "translation": "那速度来运输吸音钢太危险了..."
+        },
+        {
+          "text": "그래서 잠시 비활성화하는 장치죠 ",
+          "translation": "所以 我发明了一种暂时封闭它的方法"
+        },
+        {
+          "text": "비브라늄이 실렸어요? ",
+          "translation": "那些火车上有吸音钢?"
+        },
+        {
+          "text": "사방이 비브라늄이죠 ",
+          "translation": "我们周围都是吸音钢"
+        },
+        {
+          "text": "그게 당신을 살렸고요 ",
+          "translation": "那就是治好你的东西"
+        },
+        {
+          "text": "폐하는 어디 계시죠? ",
+          "translation": "特查拉在哪里?"
+        },
+        {
+          "text": "키모요 비즈가 꺼져있어요 ",
+          "translation": "他的基莫由珠子关掉了"
+        },
+        {
+          "text": "난들 아나요, 오코예",
+          "translation": "我们不是连体人,奥克耶"
+        },
+        {
+          "text": "클로를 죽였다는 남자가 나타나서 ",
+          "translation": "一个男人出现在边界说他杀了克劳"
+        },
+        {
+          "text": "네? ",
+          "translation": "什么?"
+        },
+        {
+          "text": "와카비가 궁으로 데려가고 있어요 ",
+          "translation": "瓦卡比正在带他来皇宫"
+        },
+        {
+          "text": "빨리 폐하를 찾아야 해요 ",
+          "translation": "我们必须找到你哥哥!"
+        },
+        {
+          "text": "외부인요? ",
+          "translation": "一个外人?"
+        },
+        {
+          "text": "아뇨, 와칸다인요 ",
+          "translation": "不,是瓦坎达人"
+        },
+        {
+          "text": "와칸다인이 아녜요 ",
+          "translation": "他不是瓦坎达人"
+        },
+        {
+          "text": "미국 요원이죠 ",
+          "translation": "他是我们一份子"
+        },
+        {
+          "text": "아버지는 친동생을 죽이고 ",
+          "translation": "他杀了他亲弟弟..."
+        },
+        {
+          "text": "그의 어린 아들을 ",
+          "translation": "丢下一个孩子..."
+        },
+        {
+          "text": "버렸어 ",
+          "translation": "什么都没留给他"
+        },
+        {
+          "text": "어떻게 왕이...",
+          "translation": "那是什么国王..."
+        },
+        {
+          "text": "어떻게 사람이 그럴 수 있지? ",
+          "translation": "什么人会这样做?"
+        },
+        {
+          "text": "완벽한 사람은 없어요 ",
+          "translation": "没有人是完美的"
+        },
+        {
+          "text": "폐하의 아버님도... ",
+          "translation": "就算是你爸爸"
+        },
+        {
+          "text": "삼촌을 제대로 묻어주지도 않았어 ",
+          "translation": "他甚至没好好埋葬他"
+        },
+        {
+          "text": "아버지는 우릴 배신한 삼촌보다 ",
+          "translation": "我的叔叔佐布背叛我们 但是我爸爸..."
+        },
+        {
+          "text": "더 나쁜 짓을 한 거야 ",
+          "translation": "他可能做了一些更糟糕的事"
+        },
+        {
+          "text": "날 봐요 ",
+          "translation": "看着我"
+        },
+        {
+          "text": "아버님이 저지른 잘못을 자책 말아요 ",
+          "translation": "你不能让你爸爸造成的错误影响你"
+        },
+        {
+          "text": "어떤 왕이 될지는 폐하 스스로 결정하는 거죠 ",
+          "translation": "你可以决定你要成为什么样的国王"
+        },
+        {
+          "text": "오빠, 빨리 좀 와 ",
+          "translation": "哥哥,你必须马上过来!"
+        },
+        {
+          "text": "에릭 스티븐스 ",
+          "translation": "埃里克斯蒂文斯"
+        },
+        {
+          "text": "19살에 해사 졸업",
+          "translation": "十九岁安纳波利斯海军学院毕业..."
+        },
+        {
+          "text": "MIT 대학원을 거쳐 ",
+          "translation": "麻省理工毕业"
+        },
+        {
+          "text": "해군 특수부대에 입대 후 아프간에서 ",
+          "translation": "加入海豹突击队 和直接被派去阿富汗..."
+        },
+        {
+          "text": "게임하듯 적을 죽였고 ",
+          "translation": "他在那里像打电玩那样杀人"
+        },
+        {
+          "text": "‘킬몽거’라는 별명을 얻었죠 ",
+          "translation": "开始自称\"杀人贩\""
+        },
+        {
+          "text": "이후 합동특수작전사령부 합류 ",
+          "translation": "他加入了JSOC秘密组织 他们很危险"
+        },
+        {
+          "text": "비밀 작전을 수행하며 ",
+          "translation": "他们可以销声匿迹..."
+        },
+        {
+          "text": "암살을 자행하고 국가를 전복시켰어요 ",
+          "translation": "好让他们可以进行刺杀和推翻政府"
+        },
+        {
+          "text": "자신의 뿌리에 대해 말한 건 없어? ",
+          "translation": "他有没有说他身份的事?"
+        },
+        {
+          "text": "워독 문신을 했는데 우리한텐 기록이 없어 ",
+          "translation": "他有一个战犬刺青... 但是我们没有他的记录"
+        },
+        {
+          "text": "그자가 와칸다인이요? ",
+          "translation": "那么他到底是不是瓦坎达人?"
+        },
+        {
+          "text": "사실대로 말해줘요 ",
+          "translation": "告诉我们这是怎么回事"
+        },
+        {
+          "text": "말해라",
+          "translation": "说"
+        },
+        {
+          "text": "말해 ",
+          "translation": "说"
+        },
+        {
+          "text": "비브라늄을 훔치고 ",
+          "translation": "我站在你的地方..."
+        },
+        {
+          "text": "너희 동족을 죽인 자를 내가 처단했다 ",
+          "translation": "把偷吸音钢和杀你子民的人正法了"
+        },
+        {
+          "text": "너희 왕이 못한 일이지 ",
+          "translation": "一个你们的国王无法伸张的正义"
+        },
+        {
+          "text": "클로를 데려와서가 아니라 ",
+          "translation": "我不在乎你带克劳来"
+        },
+        {
+          "text": "네가 누군지 알기에 살려두는 거다 ",
+          "translation": "我不杀你的唯一原因 是因为我懂你的身份"
+        },
+        {
+          "text": "원하는 게 뭐지? ",
+          "translation": "你到底想要什么?"
+        },
+        {
+          "text": "내게 왕위를 넘겨 ",
+          "translation": "我要王位"
+        },
+        {
+          "text": "완전히 미쳤군 ",
+          "translation": "我的天"
+        },
+        {
+          "text": "다들 신수가 훤하네 ",
+          "translation": "你们舒服地坐在上面"
+        },
+        {
+          "text": "참 좋겠어 ",
+          "translation": "感觉一定很好"
+        },
+        {
+          "text": "전 세계에 우리처럼 생긴 20억 명이",
+          "translation": "这是关于全世界二十亿 像我们一样的人"
+        },
+        {
+          "text": "힘겹게 사는데 ",
+          "translation": "但是他们的生活艰苦多了"
+        },
+        {
+          "text": "와칸다엔 그들을 해방할 도구가 있지 ",
+          "translation": "瓦坎达拥有解放他们的工具"
+        },
+        {
+          "text": "무슨 도구? ",
+          "translation": "什么工具?"
+        },
+        {
+          "text": "비브라늄 너희 무기 ",
+          "translation": "吸音钢.你的武器"
+        },
+        {
+          "text": "우리 무기는 전쟁용이 아니고 ",
+          "translation": "我们的武器 不是用来对世界发动战争"
+        },
+        {
+          "text": "동족이 아닌데 심판하고 처단하는 건 ",
+          "translation": "我们不会成为不是我们子民的..."
+        },
+        {
+          "text": "우리 방식이 아니다 ",
+          "translation": "法官,陪审员和刽子手"
+        },
+        {
+          "text": "동족이 아냐? ",
+          "translation": "不是你的子民?"
+        },
+        {
+          "text": "이 땅에서 인류가 생겼으니 ",
+          "translation": "但是生命 不是从这大陆这里开始的吗?"
+        },
+        {
+          "text": "다 동족인 거잖아? ",
+          "translation": "所以所有人不都是你的子民吗?"
+        },
+        {
+          "text": "난 그들의 왕이 아닌 와칸다의 왕이다 ",
+          "translation": "我不是所有人的国王 我是瓦坎达的国王"
+        },
+        {
+          "text": "동족을 안전히 지키고 너 같은 놈에게서",
+          "translation": "我的责任 是确保我们的子民安全和..."
+        },
+        {
+          "text": "비브라늄을 지키는 게 나의 의무지 ",
+          "translation": "吸音钢不会落入像你这种人的手中"
+        },
+        {
+          "text": "아들아 ",
+          "translation": "孩子"
+        },
+        {
+          "text": "길게 설명할 거 없다 요청을 거절해 ",
+          "translation": "我们应酬这骗子很久了 拒绝他的要求"
+        },
+        {
+          "text": "요청하는 게 아냐 ",
+          "translation": "噢,我不要求任何东西"
+        },
+        {
+          "text": "-내가 누군지 물어봐 -에릭 스티븐스 ",
+          "translation": "-问我是谁 -你是埃里克斯蒂文斯"
+        },
+        {
+          "text": "미국 비밀요원 ",
+          "translation": "一个美国秘密特工"
+        },
+        {
+          "text": "킬몽거라 불리는 용병이지 ",
+          "translation": "一个外号叫杀人贩子的雇佣兵 这就是你"
+        },
+        {
+          "text": "그게 아냐, 공주 ",
+          "translation": "那不是我的名字,公主"
+        },
+        {
+          "text": "네가 물어봐, 왕 ",
+          "translation": "问我,陛下"
+        },
+        {
+          "text": "아니 ",
+          "translation": "不"
+        },
+        {
+          "text": "물어보라고 ",
+          "translation": "问我"
+        },
+        {
+          "text": "데려가",
+          "translation": "带他走"
+        },
+        {
+          "text": "넌 누구냐? ",
+          "translation": "你是谁?"
+        },
+        {
+          "text": "난 은자다카다 은조부 왕자의 아들 ",
+          "translation": "我是扎达卡,佐布王子的儿子"
+        },
+        {
+          "text": "은조부의 아들? ",
+          "translation": "佐布的儿子?"
+        },
+        {
+          "text": "팬서의 발톱이 우리 아버질 죽였지 ",
+          "translation": "我发现我爸爸的胸口有黑豹的爪!"
+        },
+        {
+          "text": "넌 왕이 아닌 살인자의 아들이야 ",
+          "translation": "你不是国王的儿子 你是杀人凶手的儿子"
+        },
+        {
+          "text": "거짓말 마! ",
+          "translation": "你说谎!"
+        },
+        {
+          "text": "-거짓말이야 -아닙니다, 왕대비님 ",
+          "translation": "-谎言! -我恐怕不是,皇太后"
+        },
+        {
+          "text": "은조부의 아들이야 ",
+          "translation": "佐布的后裔"
+        },
+        {
+          "text": "안녕, 숙모 ",
+          "translation": "嘿,伯母"
+        },
+        {
+          "text": "난 왕족의 자격으로 왕에게 도전해 ",
+          "translation": "我使用我的血缘权利来挑战王位..."
+        },
+        {
+          "text": "블랙 팬서가 되겠다 ",
+          "translation": "和黑豹"
+        },
+        {
+          "text": "하지 마라, 티찰라",
+          "translation": "不要接受,特查拉"
+        },
+        {
+          "text": "은조부 왕자의 아들이니 자격 있어요 ",
+          "translation": "身为佐布王子的儿子,他有权利"
+        },
+        {
+          "text": "없어요! ",
+          "translation": "他在这里没有权利!"
+        },
+        {
+          "text": "결투를 준비하는 데 몇 주는 걸려 ",
+          "translation": "挑战需要几星期准备"
+        },
+        {
+          "text": "몇 주씩은 필요 없어 ",
+          "translation": "几星期?我不需要几星期"
+        },
+        {
+          "text": "구경꾼은 됐고 왕만 있으면 돼 ",
+          "translation": "不需要全国在那里.我只需要他"
+        },
+        {
+          "text": "이 족쇄를 풀어줘 ",
+          "translation": "还有叫人松开这些铁链"
+        },
+        {
+          "text": "티찰라, 넌 알고 있었니? ",
+          "translation": "特查拉,你知道这件事吗?"
+        },
+        {
+          "text": "도전을 받아주겠다 ",
+          "translation": "我接受你的挑战"
+        },
+        {
+          "text": "해보나 마나죠 ",
+          "translation": "他绝对赢不了特查拉"
+        },
+        {
+          "text": "오빠가 이길 테니까 걱정 마세요 ",
+          "translation": "他应该过不了第一关挑战"
+        },
+        {
+          "text": "왕이 가진 블랙 팬서의 힘이 사라질 것이다 ",
+          "translation": "国王的黑豹力量将被取走"
+        },
+        {
+          "text": "로스 요원은?",
+          "translation": "罗斯特工在哪里?"
+        },
+        {
+          "text": "방에 잘 가둬놨어요 ",
+          "translation": "我把他关在办公室里 他哪里都不能去"
+        },
+        {
+          "text": "마지막 기회다 ",
+          "translation": "这是你最后机会"
+        },
+        {
+          "text": "무기를 내려놔 함께 해결책을 찾아보자 ",
+          "translation": "放下你的武器 我们可以以别的方式解决"
+        },
+        {
+          "text": "평생 이 순간만을 기다려왔다 ",
+          "translation": "我这辈子就是等着这一刻"
+        },
+        {
+          "text": "훈련하고 거짓말하고 죽이면서 ",
+          "translation": "我训练,我说谎,我杀人..."
+        },
+        {
+          "text": "여기까지 왔지 ",
+          "translation": "只为了来到这里"
+        },
+        {
+          "text": "미국과 아프간에서 죽였고 ",
+          "translation": "我杀过美国人,阿富汗人..."
+        },
+        {
+          "text": "이라크는 물론 ",
+          "translation": "伊拉克人"
+        },
+        {
+          "text": "이 땅의 형제자매도 죽였다 ",
+          "translation": "我在这大陆这里 夺走我的兄弟姐妹的性命"
+        },
+        {
+          "text": "그 모든 살생이 ",
+          "translation": "这一切牺牲..."
+        },
+        {
+          "text": "너 하날 죽이기 위해서였지 ",
+          "translation": "只为了杀你"
+        },
+        {
+          "text": "결투를 시작하겠다",
+          "translation": "挑战开始"
+        },
+        {
+          "text": "항복해! ",
+          "translation": "投降!"
+        },
+        {
+          "text": "힘내, 오빠! ",
+          "translation": "加油,特查拉!"
+        },
+        {
+          "text": "일어나요 ",
+          "translation": "拜托,起来"
+        },
+        {
+          "text": "이리 와 ",
+          "translation": "过来"
+        },
+        {
+          "text": "아버지의 복수다 ",
+          "translation": "这是给我爸爸的"
+        },
+        {
+          "text": "에릭! ",
+          "translation": "埃里克!"
+        },
+        {
+          "text": "-주리, 안 돼요 -그만해 ",
+          "translation": "-祖利,不 -住手!"
+        },
+        {
+          "text": "주리, 그만둬요 ",
+          "translation": "-祖利! -祖利,不要!"
+        },
+        {
+          "text": "네 아버지는 나 때문에 죽었다 ",
+          "translation": "我是害死你爸爸的人"
+        },
+        {
+          "text": "폐하껜 잘못 없어 ",
+          "translation": "不是他"
+        },
+        {
+          "text": "그러니 날 죽여 ",
+          "translation": "杀我"
+        },
+        {
+          "text": "둘 다 죽여주죠, 제임스 삼촌",
+          "translation": "我会杀了你们俩,詹姆斯叔叔"
+        },
+        {
+          "text": "안 돼! ",
+          "translation": "不!"
+        },
+        {
+          "text": "주리 ",
+          "translation": "不!祖利,不!"
+        },
+        {
+          "text": "안 돼! ",
+          "translation": "不!"
+        },
+        {
+          "text": "안 돼, 안 돼 주리! ",
+          "translation": "不!不!不!祖利!祖利!"
+        },
+        {
+          "text": "안 돼! ",
+          "translation": "不!不!"
+        },
+        {
+          "text": "이게 너희 왕이냐? ",
+          "translation": "他是你们的国王吗?"
+        },
+        {
+          "text": "이게 너희 왕이야? ",
+          "translation": "他是你们的国王吗?"
+        },
+        {
+          "text": "너희를 미래로 이끌 블랙 팬서? ",
+          "translation": "那个带领你们迈入未来的黑豹?"
+        },
+        {
+          "text": "일어나, 오빠 ",
+          "translation": "加油,哥哥!"
+        },
+        {
+          "text": "우리가 나설까요? ",
+          "translation": "难道什么都不能做吗?"
+        },
+        {
+          "text": "이런 놈이 ",
+          "translation": "他?"
+        },
+        {
+          "text": "너희를 지켜줘?",
+          "translation": "他应该保护你们吗?"
+        },
+        {
+          "text": "안 돼... ",
+          "translation": "-不 -不!"
+        },
+        {
+          "text": "이젠 내가 너희의 왕이다 ",
+          "translation": "现在我是你们的国王"
+        },
+        {
+          "text": "가세요 ",
+          "translation": "-不!不! -我们现在必须离开!"
+        },
+        {
+          "text": "왕대비님, 어서요 ",
+          "translation": "皇太后,我们走吧!"
+        },
+        {
+          "text": "왕대비님과 슈리는 안전해? ",
+          "translation": "皇太后和苏莉,她们安全吗?"
+        },
+        {
+          "text": "네 ",
+          "translation": "是的"
+        },
+        {
+          "text": "다행이야 ",
+          "translation": "谢谢你"
+        },
+        {
+          "text": "빨리 그분들께 가요 ",
+          "translation": "我们应该马上去见她们"
+        },
+        {
+          "text": "난 못 가 ",
+          "translation": "我不能"
+        },
+        {
+          "text": "네? ",
+          "translation": "什么?"
+        },
+        {
+          "text": "마음만 함께 할게 ",
+          "translation": "虽然我和你一样很想"
+        },
+        {
+          "text": "겨우 몇 시간 전에 나타난 자에게 나라를 넘길 거예요?",
+          "translation": "我们不能把国家 交给一个刚来这里几小时的人"
+        },
+        {
+          "text": "왕족이잖아 ",
+          "translation": "他是皇室成员"
+        },
+        {
+          "text": "-티찰라를 죽였어요 -결투였지 ",
+          "translation": "-他杀了特查拉! -在战斗仪式里"
+        },
+        {
+          "text": "그건 안 중요해요! ",
+          "translation": "那有关系吗?"
+        },
+        {
+          "text": "와칸다 최고의 전사잖아요 ",
+          "translation": "你是瓦坎达最伟大的战士"
+        },
+        {
+          "text": "늦기 전에 그를 몰아내게 도와줘요 ",
+          "translation": "在他变得太强之前帮我推翻他"
+        },
+        {
+          "text": "몰아내? ",
+          "translation": "推翻?"
+        },
+        {
+          "text": "나키아 ",
+          "translation": "娜基娅!"
+        },
+        {
+          "text": "난 너처럼 자유로운 스파이가 아냐 ",
+          "translation": "我不是他们所选择 可以来去自如的间谍!"
+        },
+        {
+          "text": "누가 앉든 저 왕좌에만 충성하지 ",
+          "translation": "我忠于国王,不管是谁做"
+        },
+        {
+          "text": "넌 뭐에 충성해? ",
+          "translation": "你忠于什么?"
+        },
+        {
+          "text": "난 그분을 사랑했어요 ",
+          "translation": "我爱他"
+        },
+        {
+          "text": "이 나라도 사랑했죠",
+          "translation": "我也爱我的国家"
+        },
+        {
+          "text": "그럼 조국을 섬겨 ",
+          "translation": "那么你就为你的国家效力"
+        },
+        {
+          "text": "아뇨, 난 조국을 구하겠어요 ",
+          "translation": "不.我拯救我的国家"
+        },
+        {
+          "text": "왜 그래요? ",
+          "translation": "怎么了?"
+        },
+        {
+          "text": "폐하가 죽었어요 ",
+          "translation": "国王死了"
+        },
+        {
+          "text": "죽기 싫으면 따라와요 ",
+          "translation": "跟我来,除非你要加入他"
+        },
+        {
+          "text": "아버지에 이어 ",
+          "translation": "首先是爸爸"
+        },
+        {
+          "text": "오빠까지 잃었어요 ",
+          "translation": "现在轮到我哥哥"
+        },
+        {
+          "text": "오빠를 묻어주지도 못했어 ",
+          "translation": "妈妈,我们甚至无法埋葬他"
+        },
+        {
+          "text": "-저예요 -나키아, 이 사람 누구야? ",
+          "translation": "-是我 -娜基娅.这个男人是谁?"
+        },
+        {
+          "text": "폐하의 친구인데 절 구해줬어요 ",
+          "translation": "他是特查拉的朋友.他救过我"
+        },
+        {
+          "text": "오코예는? ",
+          "translation": "奥克耶在哪里?"
+        },
+        {
+          "text": "안 와요",
+          "translation": "奥克耶不来了"
+        },
+        {
+          "text": "새 왕을 섬길 거예요 ",
+          "translation": "她和朵拉米拉泽将效忠新国王"
+        },
+        {
+          "text": "여기 계세요 ",
+          "translation": "在这里等"
+        },
+        {
+          "text": "어쩌다 와칸다가 이렇게 됐지? ",
+          "translation": "我们的瓦坎达发生了什么事?"
+        },
+        {
+          "text": "심장 모양의 허브가 ",
+          "translation": "让心形药草..."
+        },
+        {
+          "text": "블랙 팬서의 힘을 주고 ",
+          "translation": "赐你黑豹的力量..."
+        },
+        {
+          "text": "선조들의 세상으로 인도하리라 ",
+          "translation": "带你去见先辈"
+        },
+        {
+          "text": "아빠 물건에 손대지 말랬잖아? ",
+          "translation": "我不是叫你别翻我的东西吗?"
+        },
+        {
+          "text": "뭘 찾았니? ",
+          "translation": "你找到什么?"
+        },
+        {
+          "text": "아빠 고향이요 ",
+          "translation": "你的家乡"
+        },
+        {
+          "text": "언젠간 네가 가길 바라며 표식을 해뒀지 ",
+          "translation": "我留下线索给你希望你有天会发现"
+        },
+        {
+          "text": "그래 어디보다도 노을이 아름다운 곳이지만 ",
+          "translation": "是的"
+        },
+        {
+          "text": "그들은 널 환영하지 않을 거다",
+          "translation": "但是我还是担心你不被接受"
+        },
+        {
+          "text": "왜요? ",
+          "translation": "为什么?"
+        },
+        {
+          "text": "존재를 부정할 테지 ",
+          "translation": "他们会说你迷失了"
+        },
+        {
+          "text": "전 여기 있는걸요 ",
+          "translation": "但是我就在这里"
+        },
+        {
+          "text": "아빠가 죽었는데 안 우네? ",
+          "translation": "不为我流泪?"
+        },
+        {
+          "text": "누구나 죽잖아요 ",
+          "translation": "所有人都会死"
+        },
+        {
+          "text": "그게 여기 삶이죠 ",
+          "translation": "这就是人生"
+        },
+        {
+          "text": "다 내 잘못이다 ",
+          "translation": "看我对你做了什么"
+        },
+        {
+          "text": "진작 널 데려갔어야 했는데 ",
+          "translation": "我应该在很早以前带你回去"
+        },
+        {
+          "text": "우리 둘 다 여기 버려지고 말았어 ",
+          "translation": "但是我们俩却被遗弃在这里"
+        },
+        {
+          "text": "버려진 건 아버지 고향이죠 ",
+          "translation": "也许迷失的是你的家乡"
+        },
+        {
+          "text": "그래서 우릴 못 찾고요 ",
+          "translation": "所以他们找不到我们"
+        },
+        {
+          "text": "숨 쉬세요, 폐하",
+          "translation": "呼吸!呼吸,陛下,呼吸"
+        },
+        {
+          "text": "숨 쉬세요 ",
+          "translation": "呼吸.呼吸.呼吸"
+        },
+        {
+          "text": "허브가 환영을 보여준 건가? ",
+          "translation": "心形药草造成的?"
+        },
+        {
+          "text": "저게 다야? ",
+          "translation": "这就是所有的药草?"
+        },
+        {
+          "text": "네, 훗날 다른 왕을 위해 준비해놓는 거죠 ",
+          "translation": "是.当轮到下一位国王 我们将会准备好"
+        },
+        {
+          "text": "다른 왕? ",
+          "translation": "下一位国王?"
+        },
+        {
+          "text": "전부 불태워버려 ",
+          "translation": "好,把它们烧光"
+        },
+        {
+          "text": "안 됩니다, 폐하 전통이... ",
+          "translation": "必须,我们不能这样做 这是我们的传统..."
+        },
+        {
+          "text": "시키면 시키는 대로 해 ",
+          "translation": "当我命令你,我是很认真的"
+        },
+        {
+          "text": "다 불태워! ",
+          "translation": "把它们烧光!"
+        },
+        {
+          "text": "내가 자란 곳에선 ",
+          "translation": "你们知道吗,我来自的地方..."
+        },
+        {
+          "text": "흑인이 혁명을 일으켰지만 압제자들에 맞설 ",
+          "translation": "当黑人发动革命 他们永远没有武器..."
+        },
+        {
+          "text": "무기가 없었다",
+          "translation": "或资源来对抗压迫者"
+        },
+        {
+          "text": "와칸다는 뭘 했지? ",
+          "translation": "瓦坎达在哪里?"
+        },
+        {
+          "text": "오늘부로 달라질 것이야 ",
+          "translation": "这一切将在今天结束"
+        },
+        {
+          "text": "전 세계에 우리 스파이가 ",
+          "translation": "我们安插了间谍在全球每个国家里"
+        },
+        {
+          "text": "심어져 있잖아? ",
+          "translation": "已经就绪了"
+        },
+        {
+          "text": "그들이 했던 대로 ",
+          "translation": "我知道殖民者的想法"
+        },
+        {
+          "text": "되갚아주는 거지 ",
+          "translation": "所以我们要用他们的策略对付他们"
+        },
+        {
+          "text": "비브라늄 무기를 워독들에게 보내 ",
+          "translation": "我们将把吸音钢武器 送给我们的战犬突击队"
+        },
+        {
+          "text": "탄압받는 형제들을 무장시키고 ",
+          "translation": "他们将武装全世界受压迫的人..."
+        },
+        {
+          "text": "권력자들을 모조리 죽이는 거야 ",
+          "translation": "让他们终于可以崛起除掉当权的人"
+        },
+        {
+          "text": "그들 자식과 권력의 부역자들 전부! ",
+          "translation": "他们的孩子.任何支持他们的人"
+        },
+        {
+          "text": "우리의 힘을 보여줄 때다 ",
+          "translation": "是时候让他们知道真正的我们!"
+        },
+        {
+          "text": "우린 전사다",
+          "translation": "我们是战士!"
+        },
+        {
+          "text": "우리가 세상을 바꾸고 지배할 테니 ",
+          "translation": "世界将重新洗牌,这次我们是老大"
+        },
+        {
+          "text": "와칸다 제국엔 해가 지지 않을 거다 ",
+          "translation": "瓦坎达帝国将如日中天"
+        },
+        {
+          "text": "와칸다가 지금까지 무사한 건 ",
+          "translation": "瓦坎达能生存那么久..."
+        },
+        {
+          "text": "꼭 필요할 때만 싸웠기 때문입니다 ",
+          "translation": "全因只在必要时出手"
+        },
+        {
+          "text": "네, 지금까지 그래왔죠 ",
+          "translation": "这是瓦坎达以前的生存方式"
+        },
+        {
+          "text": "하지만 세상이 변하고 있어, 장군 ",
+          "translation": "但是世界正在改变"
+        },
+        {
+          "text": "원로님들, 세상은 점점 작아지고 ",
+          "translation": "长老们,世界越来越小了"
+        },
+        {
+          "text": "다른 나라들이 우릴 따라잡는데 ",
+          "translation": "外面的世界正在追上来..."
+        },
+        {
+          "text": "정복하지 못하면 정복당할 겁니다 ",
+          "translation": "很快地你将是征服者或被征服"
+        },
+        {
+          "text": "전 전자가 되겠어요 ",
+          "translation": "我宁愿成为前者"
+        },
+        {
+          "text": "다 들었지? 시작해 ",
+          "translation": "你们听到命令了.马上去做"
+        },
+        {
+          "text": "어딜 간다고요?",
+          "translation": "我们要去哪里了?"
+        },
+        {
+          "text": "자바리 부족에 허브를 가져가는 거예요 ",
+          "translation": "我们要带心形药草去扎巴里国"
+        },
+        {
+          "text": "무슨 허브요? ",
+          "translation": "心形药草?那是什么?"
+        },
+        {
+          "text": "그걸 먹으면 능력이 강화돼요 ",
+          "translation": "它增强服用者的能力"
+        },
+        {
+          "text": "그래서 티찰라가 강했던 거죠 ",
+          "translation": "就是它令特查拉那么强"
+        },
+        {
+          "text": "나키아 ",
+          "translation": "娜基娅"
+        },
+        {
+          "text": "난 내키질 않아 ",
+          "translation": "我不喜欢这个主意"
+        },
+        {
+          "text": "우리 허브를 ",
+          "translation": "药草属于我们的"
+        },
+        {
+          "text": "음바쿠에게 줬다가 더한 괴물이 되면? ",
+          "translation": "我们可能会把莫巴古 变成更可怕的怪兽"
+        },
+        {
+          "text": "나키아 네가 먹으렴 ",
+          "translation": "娜基娅,你应该服了它"
+        },
+        {
+          "text": "전 일개 스파이고 군대도 없어서 ",
+          "translation": "我是一个没有军队的间谍"
+        },
+        {
+          "text": "역부족이에요 ",
+          "translation": "我根本没机会"
+        },
+        {
+          "text": "그럼 가자",
+          "translation": "那我们去吧"
+        },
+        {
+          "text": "맙소사 ",
+          "translation": "天啊"
+        },
+        {
+          "text": "젠장 ",
+          "translation": "糟了"
+        },
+        {
+          "text": "눈을 깔고 침착해요 ",
+          "translation": "看下面.保持冷静"
+        },
+        {
+          "text": "슈리 ",
+          "translation": "苏莉"
+        },
+        {
+          "text": "아래를 봐 ",
+          "translation": "看下面"
+        },
+        {
+          "text": "내 아들이 ",
+          "translation": "我的儿子..."
+        },
+        {
+          "text": "결투에서 살해됐다 ",
+          "translation": "在战斗仪式里被杀了"
+        },
+        {
+          "text": "-공정한 결투였나? -네 ",
+          "translation": "-机会平等吗? -是,但是..."
+        },
+        {
+          "text": "그럼 살해된 게 아니라 진 거네 ",
+          "translation": "那是被打败不是谋杀"
+        },
+        {
+          "text": "-그렇다 해도... -조용! ",
+          "translation": "-别落井下石! -安静!"
+        },
+        {
+          "text": "여기 대장은 나야 ",
+          "translation": "这里我说了算,小女孩"
+        },
+        {
+          "text": "족장님 새 왕은 미국의...",
+          "translation": "听好,陛下,新国王是美国的..."
+        },
+        {
+          "text": "새 왕은... ",
+          "translation": "新国王..."
+        },
+        {
+          "text": "넌 입 다물고 있어 ",
+          "translation": "你不能说话!"
+        },
+        {
+          "text": "또 입을 열면 내 자식들에게 먹이겠다 ",
+          "translation": "再说一句就把你喂我的孩子们"
+        },
+        {
+          "text": "뻥이야 우린 채소만 먹어 ",
+          "translation": "我开玩笑.我们是素食者"
+        },
+        {
+          "text": "위대한 고릴라 음바쿠 ",
+          "translation": "伟大的莫巴古猩猩..."
+        },
+        {
+          "text": "이걸 가져왔습니다 ",
+          "translation": "这是我们来这里的原因"
+        },
+        {
+          "text": "드리겠어요 ",
+          "translation": "把这个送给你"
+        },
+        {
+          "text": "외부인이 우리 왕좌를 차지했고 ",
+          "translation": "一名外人坐在我们的王位上"
+        },
+        {
+          "text": "오직 족장님만이 막을 수 있죠 ",
+          "translation": "只有你可以帮我们阻止他"
+        },
+        {
+          "text": "따라와 ",
+          "translation": "跟我来"
+        },
+        {
+          "text": "말도 안 돼 ",
+          "translation": "不可能!"
+        },
+        {
+          "text": "숨 쉬어요?",
+          "translation": "他还活着吗?"
+        },
+        {
+          "text": "의식은 없지만 숨은 붙어있어 ",
+          "translation": "他在昏迷中.命在旦夕"
+        },
+        {
+          "text": "어부가 강에서 발견해 ",
+          "translation": "我们的一名渔夫在河流边界发现他"
+        },
+        {
+          "text": "내게 데려왔지 ",
+          "translation": "他送他来我这里"
+        },
+        {
+          "text": "왜 눈에 눕혀놨죠? ",
+          "translation": "为何把他埋在雪里?"
+        },
+        {
+          "text": "안 그럼 조상 곁으로 갈 테니까 ",
+          "translation": "这是唯一阻止他去见先辈的方法"
+        },
+        {
+          "text": "제 연구소로 데려가면 살릴 수 있어요 ",
+          "translation": "我们必须送他去我的实验室 我可以在那里治好他"
+        },
+        {
+          "text": "죽이고 싶으면 옮겨 ",
+          "translation": "他一离开马上死"
+        },
+        {
+          "text": "나키아, 허브 줘 ",
+          "translation": "娜基娅,药草"
+        },
+        {
+          "text": "선조들과 ",
+          "translation": "我呼唤先辈"
+        },
+        {
+          "text": "바스트 여신께 간청하오니 ",
+          "translation": "我呼唤神灵"
+        },
+        {
+          "text": "제 아들 티찰라를 ",
+          "translation": "我和我的儿子特查拉一起"
+        },
+        {
+          "text": "치유해주십시오",
+          "translation": "治好他"
+        },
+        {
+          "text": "눈으로 덮어, 빨리! ",
+          "translation": "我们必须埋了他.盖住他.盖住他!"
+        },
+        {
+          "text": "네 ",
+          "translation": "好"
+        },
+        {
+          "text": "위대한 선조시여 ",
+          "translation": "赞美先祖"
+        },
+        {
+          "text": "위대한 선조시여 ",
+          "translation": "赞美先祖"
+        },
+        {
+          "text": "위대한 선조시여 ",
+          "translation": "赞美先祖"
+        },
+        {
+          "text": "위대한 선조시여 ",
+          "translation": "赞美先祖"
+        },
+        {
+          "text": "깨어나요, 티찰라 ",
+          "translation": "起来,特查拉"
+        },
+        {
+          "text": "깨어나요 ",
+          "translation": "起来"
+        },
+        {
+          "text": "아들아 ",
+          "translation": "我的儿子"
+        },
+        {
+          "text": "이제 집으로 오렴 ",
+          "translation": "你是时候回家..."
+        },
+        {
+          "text": "이 아비 곁으로 와 ",
+          "translation": "并和我团聚"
+        },
+        {
+          "text": "왜죠?",
+          "translation": "为什么?"
+        },
+        {
+          "text": "왜 아이를 안 데려오셨어요? ",
+          "translation": "为何你不把小孩带回家?"
+        },
+        {
+          "text": "왜요, 아버지? ",
+          "translation": "为什么,爸爸?"
+        },
+        {
+          "text": "난 그 일이 알려지길 원치 않았다 ",
+          "translation": "他是我选择忽略的真相"
+        },
+        {
+          "text": "그 아이를 버린 건 잘못이에요 ",
+          "translation": "你抛弃他是错的"
+        },
+        {
+          "text": "난 우리 동족을 ",
+          "translation": "我选择了我的人民"
+        },
+        {
+          "text": "와칸다를 선택한 거야 ",
+          "translation": "我选择了瓦坎达"
+        },
+        {
+          "text": "우리 미래가... ",
+          "translation": "我们的未来靠..."
+        },
+        {
+          "text": "잘못한 거예요 ",
+          "translation": "你错了!"
+        },
+        {
+          "text": "당신들 모두가! ",
+          "translation": "你们全都错了!"
+        },
+        {
+          "text": "세상에 등을 돌리고 ",
+          "translation": "对全世界不闻不问!"
+        },
+        {
+          "text": "우리 실체가 탄로날까 봐 방관만 했죠 ",
+          "translation": "我们被发现的恐惧 阻止了我们做正确的事!"
+        },
+        {
+          "text": "더는 안 됩니다",
+          "translation": "不再是!"
+        },
+        {
+          "text": "전 여기 있을 수 없어요 ",
+          "translation": "我不能留下来陪你"
+        },
+        {
+          "text": "그가 왕위에 앉은 한 쉴 수가 없죠 ",
+          "translation": "他还在王位上我不能安息"
+        },
+        {
+          "text": "그는 우리가 만들어낸 괴물이에요 ",
+          "translation": "他是我们创造出来的怪兽"
+        },
+        {
+          "text": "왕좌를 되찾겠습니다 반드시! ",
+          "translation": "我必须夺回我的王位.我必须!"
+        },
+        {
+          "text": "다 바로잡겠어요 ",
+          "translation": "我不想纠正这些错误"
+        },
+        {
+          "text": "담요 있어? ",
+          "translation": "你有毛毯吗?"
+        },
+        {
+          "text": "킬몽거가 군대를 등에 업었고 ",
+          "translation": "戈尔蒙格获得我们军队的全力支持"
+        },
+        {
+          "text": "심장 모양의 허브도 모두 불태웠어요 ",
+          "translation": "他还烧了心形药草园"
+        },
+        {
+          "text": "당연한 거죠 그렇게 훈련받았으니까 ",
+          "translation": "他当然会这样做 这是他被训练的目的"
+        },
+        {
+          "text": "그의 부대가 CIA와 함께 외국 정부를 전복할 때 ",
+          "translation": "他的部队以前和中情局合作 破坏别的国家和平"
+        },
+        {
+          "text": "늘 어수선한 틈을 노렸어요 ",
+          "translation": "他们通常会在政权转换时出手..."
+        },
+        {
+          "text": "선거철이나 군주가 사망했을 때",
+          "translation": "例如选举年或君主去世后"
+        },
+        {
+          "text": "정부와 군대를 장악하면... ",
+          "translation": "你就可以控制政府,军队..."
+        },
+        {
+          "text": "-우리 자원 -그래요 ",
+          "translation": "-我们的资源 -对"
+        },
+        {
+          "text": "위대한 산 ",
+          "translation": "大冢"
+        },
+        {
+          "text": "비브라늄, 우리 기술 ",
+          "translation": "我们的吸音钢,我所有的设计"
+        },
+        {
+          "text": "우리 무기를 전 세계로 보낼 거야 ",
+          "translation": "他会把我们的武器送去全世界"
+        },
+        {
+          "text": "둘을 와칸다 밖으로 피신시켜 ",
+          "translation": "你必须把她们安全带离瓦坎达"
+        },
+        {
+          "text": "-뭐라고? -오빠는? ",
+          "translation": "-什么? -那你呢?"
+        },
+        {
+          "text": "놈과 끝을 봐야지 ",
+          "translation": "挑战必须继续下去"
+        },
+        {
+          "text": "티찰라 우린 안 떠난다 ",
+          "translation": "特查拉,我们不会离开瓦坎达"
+        },
+        {
+          "text": "어머닐 지키는 건 제 의무예요 ",
+          "translation": "保护你们的安全是我的责任"
+        },
+        {
+          "text": "그가 우리 기술을 장악하면 안전한 곳은 없어 ",
+          "translation": "如果他控制了我们的科技 就没有安全的地方了"
+        },
+        {
+          "text": "블랙 팬서는 살아있고",
+          "translation": "黑豹复活了"
+        },
+        {
+          "text": "그가 와칸다의 운명을 위해 싸울 때 ",
+          "translation": "当他为瓦坎达的命运战斗时..."
+        },
+        {
+          "text": "난 그의 곁을 지키겠어 ",
+          "translation": "我将在他身边"
+        },
+        {
+          "text": "저도요 ",
+          "translation": "我也是"
+        },
+        {
+          "text": "마찬가지요 ",
+          "translation": "我也加入"
+        },
+        {
+          "text": "가려가며 도움받을 때 아니잖아요? ",
+          "translation": "什么?你将需要所有的援助"
+        },
+        {
+          "text": "끝났어? ",
+          "translation": "你说完了吗?"
+        },
+        {
+          "text": "다 끝난 거야? ",
+          "translation": "你说完了吗?"
+        },
+        {
+          "text": "다들 자리 좀 비켜줘 ",
+          "translation": "可以让我和莫巴古大王 单独一会吗?"
+        },
+        {
+          "text": "고맙다 ",
+          "translation": "谢谢你"
+        },
+        {
+          "text": "신세 갚은 거야 ",
+          "translation": "我欠一个很大的人情"
+        },
+        {
+          "text": "내 목숨을 ",
+          "translation": "一命还一命"
+        },
+        {
+          "text": "빚졌었잖아",
+          "translation": "当作扯平了"
+        },
+        {
+          "text": "우리 어머니가 여기 있게 해줘 ",
+          "translation": "请允许我妈妈留在这里"
+        },
+        {
+          "text": "안전하실 거야 약속하지 ",
+          "translation": "她绝不会受到伤害.我向你保证"
+        },
+        {
+          "text": "그리고 군대가 필요해 ",
+          "translation": "我也可能需要到一支军队"
+        },
+        {
+          "text": "그렇겠지 ",
+          "translation": "我肯定你需要到"
+        },
+        {
+          "text": "하지만 안 돼 ",
+          "translation": "但是不行"
+        },
+        {
+          "text": "당신을 위해 부족을 희생시킬 순 없어 ",
+          "translation": "我不会让扎巴利人为你的事业牺牲"
+        },
+        {
+          "text": "내가 아니라 ",
+          "translation": "这是我们的事业"
+        },
+        {
+          "text": "-우리 모두를 위해서야 -‘우리’? ",
+          "translation": "-这是为了我们全部 -我们?"
+        },
+        {
+          "text": "수백 년 만에 우리 땅을 찾은 왕이 ",
+          "translation": "我们?你是几个世纪以来 首位来这里的国王..."
+        },
+        {
+          "text": "염치없게 ‘우리’를 들먹여? ",
+          "translation": "现在你说\"我们\"?"
+        },
+        {
+          "text": "옛날 왕들이 어쨌는진 몰라도 ",
+          "translation": "我不能代先王说话"
+        },
+        {
+          "text": "적이 왕좌에 앉아있다",
+          "translation": "但是现在有一个敌人坐在王位上"
+        },
+        {
+          "text": "비브라늄의 힘을 알잖아 ",
+          "translation": "我们俩都晓得吸音钢的力量"
+        },
+        {
+          "text": "그가 장악하면 다음 타깃은 누구겠어? ",
+          "translation": "如果戈尔蒙格控制了它 你认为下一个谁遭殃?"
+        },
+        {
+          "text": "우리 도움은 ",
+          "translation": "我们的帮助……"
+        },
+        {
+          "text": "기대하지 마 ",
+          "translation": "别抱太大希望。"
+        },
+        {
+          "text": "다 예정대롭니다 ",
+          "translation": "一切就绪了"
+        },
+        {
+          "text": "스파이들한테 알렸나? ",
+          "translation": "通知所有间谍了吗?"
+        },
+        {
+          "text": "네, 일부는 반발하지만 ",
+          "translation": "是.我们的新任务出现一些阻力"
+        },
+        {
+          "text": "런던, 뉴욕, 홍콩의 워독은 대기 중이죠 ",
+          "translation": "但是伦敦,纽约和香港的 战犬突击队准备好了"
+        },
+        {
+          "text": "거기부터 친다 ",
+          "translation": "我们先袭击那里"
+        },
+        {
+          "text": "다른 놈들도 합류할 거야 ",
+          "translation": "其他人会逐步加入"
+        },
+        {
+          "text": "이걸 봐 ",
+          "translation": "看这个"
+        },
+        {
+          "text": "탱크도 날리는 휴대용 소닉 캐논",
+          "translation": "手握声波炮,足以阻挡一辆坦克..."
+        },
+        {
+          "text": "금속탐지기에도 안 걸리지 ",
+          "translation": "金属探测器无法探测到"
+        },
+        {
+          "text": "이런 게 수천 개야 ",
+          "translation": "我们拥有成千上万个"
+        },
+        {
+          "text": "우리가 누군지 온 세상이 알게 될 거다 ",
+          "translation": "世界将晓得真正的我们"
+        },
+        {
+          "text": "살아계셨어! ",
+          "translation": "他还活着"
+        },
+        {
+          "text": "은자다카 ",
+          "translation": "扎达卡!"
+        },
+        {
+          "text": "어서 와 ",
+          "translation": "你好吗?"
+        },
+        {
+          "text": "난 항복하지 않았고 ",
+          "translation": "我从没投降!"
+        },
+        {
+          "text": "보다시피 죽지도 않았다 ",
+          "translation": "正如你看到,我没死!"
+        },
+        {
+          "text": "결투는 끝났어 이젠 내가 왕이야 ",
+          "translation": "挑战结束了!现在我是国王!"
+        },
+        {
+          "text": "수송기 띄워 임무를 수행해라 ",
+          "translation": "命令那些飞机出发!继续任务!"
+        },
+        {
+          "text": "-슈리, 지금이야 -알았어 ",
+          "translation": "-苏莉,现在 -收到"
+        },
+        {
+          "text": "서둘러요 빨리 와요, 로스",
+          "translation": "快来!来,罗斯!"
+        },
+        {
+          "text": "와카비, 저 광대를 죽여 ",
+          "translation": "瓦卡比,杀了这小丑"
+        },
+        {
+          "text": "와카비 결투는 안 끝났어 ",
+          "translation": "瓦卡比,挑战还没结束"
+        },
+        {
+          "text": "어떡하죠? ",
+          "translation": "我们怎么办?"
+        },
+        {
+          "text": "보더 부족! ",
+          "translation": "边界部落!"
+        },
+        {
+          "text": "당신 심장은 ",
+          "translation": "你!"
+        },
+        {
+          "text": "증오로 가득 차 있어서 ",
+          "translation": "你的心充满仇恨..."
+        },
+        {
+          "text": "왕이 될 자격이 없어 ",
+          "translation": "你不是很成为国王!"
+        },
+        {
+          "text": "덤벼 ",
+          "translation": "来吧!"
+        },
+        {
+          "text": "아요, 폐하를 도와 ",
+          "translation": "阿尤,去帮国王!"
+        },
+        {
+          "text": "방패! ",
+          "translation": "盾!"
+        },
+        {
+          "text": "와카비, 그만둬 ",
+          "translation": "瓦卡比,停止!"
+        },
+        {
+          "text": "당장 그만둬",
+          "translation": "马上停止!"
+        },
+        {
+          "text": "안 돼! ",
+          "translation": "不!"
+        },
+        {
+          "text": "이걸로 오빠 비행기를 접수할 거예요 ",
+          "translation": "娜基娅和我会利用这个 来获取皇爪飞船的控制"
+        },
+        {
+          "text": "난 뭘 하죠? ",
+          "translation": "那我做什么?"
+        },
+        {
+          "text": "조종해요 ",
+          "translation": "你必须驾驶它"
+        },
+        {
+          "text": "-뭐라고요? -파일럿이었잖아요 ",
+          "translation": "-什么? -你曾经是出色的飞行员"
+        },
+        {
+          "text": "제가 알려줄 테니 걱정 마요 ",
+          "translation": "别担心,我会指导你"
+        },
+        {
+          "text": "호버바이크 타는 거랑 똑같죠 ",
+          "translation": "就像骑悬浮电单车"
+        },
+        {
+          "text": "호버바이크가 있어요? ",
+          "translation": "什么?你们有悬浮电单车"
+        },
+        {
+          "text": "나키아, 그거 챙겨요 ",
+          "translation": "嘿,娜基娅,拿这个"
+        },
+        {
+          "text": "-난 경호대가 아녜요 -전투복 입어요! ",
+          "translation": "-我不是朵拉 -快穿上它,这是盔甲!"
+        },
+        {
+          "text": "빨리 와요 ",
+          "translation": "来!"
+        },
+        {
+          "text": "잘해요, 로스 요원",
+          "translation": "祝你好运,罗斯特工!"
+        },
+        {
+          "text": "-어떡하라는 건지... -믿을게요 ",
+          "translation": "-好,我不知道要怎么做 -我们靠你了"
+        },
+        {
+          "text": "와칸다여 영원하라 ",
+          "translation": "瓦坎达万岁"
+        },
+        {
+          "text": "공격해! ",
+          "translation": "来吧!"
+        },
+        {
+          "text": "가요 ",
+          "translation": "快走!"
+        },
+        {
+          "text": "원격 조종 시스템 가동 ",
+          "translation": "遥控驾驶系统启动了"
+        },
+        {
+          "text": "맙소사 ",
+          "translation": "我的天"
+        },
+        {
+          "text": "미국 전투기랑 똑같이 만들어놨어요 ",
+          "translation": "看,我替你把它换成了美国式.进去"
+        },
+        {
+          "text": "좋아 ",
+          "translation": "很好"
+        },
+        {
+          "text": "됐어! ",
+          "translation": "好!"
+        },
+        {
+          "text": "서둘러요 무기 수송기를 막아요 ",
+          "translation": "走!我们不能让那些武器 离开瓦坎达"
+        },
+        {
+          "text": "내게 맡겨요 ",
+          "translation": "好,看我的"
+        },
+        {
+          "text": "조여!",
+          "translation": "锁住!"
+        },
+        {
+          "text": "꿇려! ",
+          "translation": "趴下!"
+        },
+        {
+          "text": "목걸이를 빼! ",
+          "translation": "拿项链!"
+        },
+        {
+          "text": "목걸이 빼! ",
+          "translation": "拿项链!"
+        },
+        {
+          "text": "와칸다여 영원하라 ",
+          "translation": "瓦坎达万岁!"
+        },
+        {
+          "text": "슈리, 이제 어떡하죠? ",
+          "translation": "好,苏莉,我看到它们了 我要怎么做?"
+        },
+        {
+          "text": "격추시켜야죠! ",
+          "translation": "把它们打下来,天才!"
+        },
+        {
+          "text": "좋아 ",
+          "translation": "好了"
+        },
+        {
+          "text": "해보는 거야 ",
+          "translation": "好.豁出去了"
+        },
+        {
+          "text": "잡았어 ",
+          "translation": "好,打中它们了"
+        },
+        {
+          "text": "젠장 ",
+          "translation": "糟了"
+        },
+        {
+          "text": "젠장, 젠장, 젠장 ",
+          "translation": "糟了,糟了"
+        },
+        {
+          "text": "좋았어",
+          "translation": "很好!"
+        },
+        {
+          "text": "슈리! ",
+          "translation": "苏莉!"
+        },
+        {
+          "text": "안녕, 공주 ",
+          "translation": "你好吗,公主?"
+        },
+        {
+          "text": "넌 진정한 왕이 못 돼 ",
+          "translation": "你永远不会成为真正的国王"
+        },
+        {
+          "text": "오빠! ",
+          "translation": "哥哥!"
+        },
+        {
+          "text": "슈리 ",
+          "translation": "苏莉!"
+        },
+        {
+          "text": "오빠 ",
+          "translation": "哥哥!"
+        },
+        {
+          "text": "맨 아래쪽 기차 작동해 ",
+          "translation": "启动底部轨道的火车"
+        },
+        {
+          "text": "그랬다간 스태빌라이저 땜에 ",
+          "translation": "稳定器会关闭你的盔甲!"
+        },
+        {
+          "text": "힘을 잃게 돼 ",
+          "translation": "你没有东西保护你!"
+        },
+        {
+          "text": "킬몽거도 그렇지 ",
+          "translation": "他也没有"
+        },
+        {
+          "text": "알았어 ",
+          "translation": "好!"
+        },
+        {
+          "text": "널 죽이는데 수트는 필요 없어",
+          "translation": "我不需要盔甲来杀你"
+        },
+        {
+          "text": "네 시대는 끝났다 ",
+          "translation": "你的王朝结束了!"
+        },
+        {
+          "text": "지금껏 안락하게 살았지 ",
+          "translation": "你安全舒适地高高在上"
+        },
+        {
+          "text": "넌 네가 증오하는 자들처럼 돼가고 있어 ",
+          "translation": "你要看到我们成为你憎恨的人"
+        },
+        {
+          "text": "갈라놓고 정복하고! ",
+          "translation": "像他们那样分割和占领土地!"
+        },
+        {
+          "text": "아니, 놈들과 똑같이 해주는 거지 ",
+          "translation": "不,我向敌人学习.让他们自食其果"
+        },
+        {
+          "text": "네 말처럼 했다간 ",
+          "translation": "你变成他们了!"
+        },
+        {
+          "text": "와칸다는 물론 온 세상이 파멸해 ",
+          "translation": "你所说的将毁灭世界,包括瓦坎达!"
+        },
+        {
+          "text": "세상은 내게서 모든 걸 뺏어갔어 ",
+          "translation": "世界夺走我的一切!"
+        },
+        {
+          "text": "내가 사랑한 모든 걸! ",
+          "translation": "我所爱的一切!"
+        },
+        {
+          "text": "되갚아줄 거야 ",
+          "translation": "但是我要确定我们扯平"
+        },
+        {
+          "text": "네게 충성하는 놈들을 모조리 찾아내서 ",
+          "translation": "我甚至会找出每一个 想忠于你的人!"
+        },
+        {
+          "text": "주리 옆에 묻어버리겠어",
+          "translation": "我会把他们埋在祖利旁边!"
+        },
+        {
+          "text": "나키아 ",
+          "translation": "娜基娅!"
+        },
+        {
+          "text": "-괜찮아요? -네, 공주님도? ",
+          "translation": "-你没事吧? -我没事.你呢?"
+        },
+        {
+          "text": "네 ",
+          "translation": "没事"
+        },
+        {
+          "text": "가요 ",
+          "translation": "我们走吧"
+        },
+        {
+          "text": "슈리, 둘이 뒤에 붙었어요 ",
+          "translation": "苏莉,我甩掉一架但是两架追着我"
+        },
+        {
+          "text": "젠장, 뭐지? ",
+          "translation": "那是什么?"
+        },
+        {
+          "text": "연구소가 공격받습니다 ",
+          "translation": "实验室被袭击"
+        },
+        {
+          "text": "뭐? 어디? ",
+          "translation": "什么?哪里?"
+        },
+        {
+          "text": "홀로그램을 중단합니다 ",
+          "translation": "取消全息图"
+        },
+        {
+          "text": "로스, 거기서 빠져나와요! ",
+          "translation": "罗斯,你必须马上离开那里!"
+        },
+        {
+          "text": "남은 시간은? ",
+          "translation": "我有多少时间?"
+        },
+        {
+          "text": "유리 방어막 성능 50%",
+          "translation": "玻璃完整性50%"
+        },
+        {
+          "text": "다시 연결해 ",
+          "translation": "把我放回里面"
+        },
+        {
+          "text": "로스! ",
+          "translation": "罗斯!罗斯!"
+        },
+        {
+          "text": "항복해! ",
+          "translation": "马上投降!"
+        },
+        {
+          "text": "3초 주겠다 무기를 버려 ",
+          "translation": "你们有三秒来放下武器!"
+        },
+        {
+          "text": "하나 ",
+          "translation": "一!"
+        },
+        {
+          "text": "둘 ",
+          "translation": "二!"
+        },
+        {
+          "text": "위대한 자바리 부족의 힘을 보여주마! ",
+          "translation": "亲眼见证扎巴里的力量!"
+        },
+        {
+          "text": "유리 방어막 성능 15% ",
+          "translation": "玻璃完整性15%"
+        },
+        {
+          "text": "-무기 시스템 고장 -젠장 ",
+          "translation": "-主要武器故障 -糟了!"
+        },
+        {
+          "text": "슈리, 마지막 화물선이 거의 국경인데 ",
+          "translation": "嘿,苏莉! 最后一艘货船快到边界了..."
+        },
+        {
+          "text": "케이블에 묶였어요 ",
+          "translation": "但是他们用某种绳索拉住了我"
+        },
+        {
+          "text": "팔로 X를 만들어요",
+          "translation": "交叉你的手!"
+        },
+        {
+          "text": "소닉 과부하 가동 ",
+          "translation": "启动声波超负荷"
+        },
+        {
+          "text": "이제 팔 내려요 ",
+          "translation": "现在放手!"
+        },
+        {
+          "text": "시스템 리부팅 5초 전 ",
+          "translation": "系统重启倒数五..."
+        },
+        {
+          "text": "4, 3 ",
+          "translation": "四,三..."
+        },
+        {
+          "text": "2, 1 ",
+          "translation": "二,一"
+        },
+        {
+          "text": "리부팅 완료 ",
+          "translation": "系统已重启"
+        },
+        {
+          "text": "됐어, 해냈어요! ",
+          "translation": "好!我们成功了!"
+        },
+        {
+          "text": "잘했어요 이제 나와요! ",
+          "translation": "很好!现在马上离开那里!"
+        },
+        {
+          "text": "달려! ",
+          "translation": "冲!"
+        },
+        {
+          "text": "무기 버려 ",
+          "translation": "放下武器!"
+        },
+        {
+          "text": "날 사랑하면서 죽일 수 있어? ",
+          "translation": "你会杀我吗,亲爱的?"
+        },
+        {
+          "text": "와칸다를 위해서?",
+          "translation": "为了瓦坎达?"
+        },
+        {
+          "text": "주저 없이! ",
+          "translation": "毫无疑问!"
+        },
+        {
+          "text": "넌 끝났어, 사촌 ",
+          "translation": "这是给你的,堂哥"
+        },
+        {
+          "text": "기발했어 ",
+          "translation": "好一个动作!"
+        },
+        {
+          "text": "아버지는 와칸다가 세상에서 제일 아름답댔어 ",
+          "translation": "我爸说瓦坎达是 他看过最美丽的东西"
+        },
+        {
+          "text": "언젠간 날 데려가겠다고 했지 ",
+          "translation": "他答应有一天会带我去看"
+        },
+        {
+          "text": "믿어져? ",
+          "translation": "你相信吗?"
+        },
+        {
+          "text": "난 그저 동화 같은 얘기에 들뜬 꼬맹이었어 ",
+          "translation": "来自奥克兰的小孩 四处乱窜相信童话"
+        },
+        {
+          "text": "아름다워 ",
+          "translation": "真美丽"
+        },
+        {
+          "text": "널 치료할 수 있을 거야 ",
+          "translation": "也许我们还能治好你"
+        },
+        {
+          "text": "뭐하러? ",
+          "translation": "为什么?"
+        },
+        {
+          "text": "그러곤 가두게? ",
+          "translation": "好让你关住我?"
+        },
+        {
+          "text": "아니",
+          "translation": "不"
+        },
+        {
+          "text": "바다에 수장해줘 ",
+          "translation": "把我葬在海洋里..."
+        },
+        {
+          "text": "노예가 되기보단 죽음을 택해 ",
+          "translation": "伴随那些跳船的老祖宗"
+        },
+        {
+          "text": "배에서 뛰어내린 우리 선조들처럼 ",
+          "translation": "因为他们知道死亡好过枷锁"
+        },
+        {
+          "text": "고마워 ",
+          "translation": "谢谢你"
+        },
+        {
+          "text": "네가 날 구했어 ",
+          "translation": "你救了我"
+        },
+        {
+          "text": "우리 가족을 ",
+          "translation": "你救了我的家人"
+        },
+        {
+          "text": "우리나라를 구했지 ",
+          "translation": "我们的国家"
+        },
+        {
+          "text": "고마울 거 없어요 ",
+          "translation": "不必谢我"
+        },
+        {
+          "text": "난 의무를... ",
+          "translation": "这是我们的责任..."
+        },
+        {
+          "text": "사랑하는 남자를 위해 싸운 거니까요 ",
+          "translation": "这是我的责任就是为我所爱的而战"
+        },
+        {
+          "text": "내가... ",
+          "translation": "我应该..."
+        },
+        {
+          "text": "화내지 마 나 죽다 살아왔잖아",
+          "translation": "你不能怪我,我几乎死了"
+        },
+        {
+          "text": "가지 마 ",
+          "translation": "留下"
+        },
+        {
+          "text": "네 소명을 이룰 방법이 있어 ",
+          "translation": "我想我知道一个办法 来满足你的使命"
+        },
+        {
+          "text": "제발 가지 마 ",
+          "translation": "请留下"
+        },
+        {
+          "text": "좀 하는걸! ",
+          "translation": "噢,他动了!他动了!"
+        },
+        {
+          "text": "-저 사람 누구야? -골인! ",
+          "translation": "-那个人谁守? -进了!"
+        },
+        {
+          "text": "쨉이 안 돼 ",
+          "translation": "容易"
+        },
+        {
+          "text": "처음 캘리포니아에 데려간대서 ",
+          "translation": "当你说你要首次带我来加州..."
+        },
+        {
+          "text": "뮤직 페스티벌에 갈 줄 알았어 ",
+          "translation": "我以为你要带我去科切拉..."
+        },
+        {
+          "text": "디즈니랜드나 ",
+          "translation": "或迪斯尼"
+        },
+        {
+          "text": "왜 여길 왔어? ",
+          "translation": "为何是这里?"
+        },
+        {
+          "text": "아버지가 여기서 삼촌을 죽였어 ",
+          "translation": "这里就是我们的爸爸杀叔叔的地方"
+        },
+        {
+          "text": "“경고 - 접근 금지”",
+          "translation": "警告-这建筑废置了 禁止进入"
+        },
+        {
+          "text": "철거하나 봐 ",
+          "translation": "他们要推倒它"
+        },
+        {
+          "text": "잘됐네 ",
+          "translation": "好"
+        },
+        {
+          "text": "철거하는 게 아냐 ",
+          "translation": "他们不会推倒它"
+        },
+        {
+          "text": "내가 샀어 ",
+          "translation": "我买下了这建筑"
+        },
+        {
+          "text": "저 건물도 ",
+          "translation": "还有那栋建筑"
+        },
+        {
+          "text": "저기 저 건물도 ",
+          "translation": "还有那边那栋"
+        },
+        {
+          "text": "와칸다 최초의 국제구호센터가 될 거야 ",
+          "translation": "这里将是首个瓦坎达国际外联中心"
+        },
+        {
+          "text": "나키아가 사회협력지원부를 ",
+          "translation": "娜基娅将监督社会外联"
+        },
+        {
+          "text": "네가 과학부와 정보부를 맡아 ",
+          "translation": "而你则带领科学与资讯交换"
+        },
+        {
+          "text": "거짓말! ",
+          "translation": "你开玩笑吗?"
+        },
+        {
+          "text": "봐, 저게 뭐지? ",
+          "translation": "嘿,大伙们,那是什么?"
+        },
+        {
+          "text": "우주선처럼 생겼어",
+          "translation": "它像布加迪太空船!"
+        },
+        {
+          "text": "갑자기 나타났어 봤어? ",
+          "translation": "兄弟,它无端端出现.你们看到吗?"
+        },
+        {
+          "text": "뭐지? ",
+          "translation": "什么?"
+        },
+        {
+          "text": "죽이네 ",
+          "translation": "你们看,兄弟"
+        },
+        {
+          "text": "집에 끌고 가자 ",
+          "translation": "我们可以把它带回家"
+        },
+        {
+          "text": "부품 빼서 팔면 대박이겠어 ",
+          "translation": "开着它上学.我们可以拆散它卖钱"
+        },
+        {
+          "text": "-이베이에서 팔자 -떼돈 버는 거지 ",
+          "translation": "-在电子湾上拍卖 -每人可分得一百万"
+        },
+        {
+          "text": "그러면 안 돼 ",
+          "translation": "我是你们就不会那样做"
+        },
+        {
+          "text": "-어디서 왔어요? -와칸다 ",
+          "translation": "-你来自哪里? -瓦坎达"
+        },
+        {
+          "text": "그게 어디죠? ",
+          "translation": "什么是瓦坎达?"
+        },
+        {
+          "text": "아저씨 ",
+          "translation": "嘿,你好!"
+        },
+        {
+          "text": "아저씨 거예요? ",
+          "translation": "这是你的吗?"
+        },
+        {
+          "text": "누구세요?",
+          "translation": "你是谁?"
+        },
+        {
+          "text": "“블랙 팬서” ",
+          "translation": "黑豹"
+        },
+        {
+          "text": "오스트리아, 비엔나” ",
+          "translation": "联合国 奥地利维也纳"
+        },
+        {
+          "text": "저는 티찰라 왕입니다 ",
+          "translation": "我的名字是特查拉国王..."
+        },
+        {
+          "text": "티차카 왕의 아들로 ",
+          "translation": "特查卡国王的儿子"
+        },
+        {
+          "text": "와칸다의 합법적인 통치자죠 ",
+          "translation": "我是瓦坎达国的最高统治者"
+        },
+        {
+          "text": "우리나라 역사상 최초로 ",
+          "translation": "这是我们史上首次..."
+        },
+        {
+          "text": "우리의 지식과 자원을 ",
+          "translation": "分享我们的知识和资源..."
+        },
+        {
+          "text": "바깥 세상과 나누겠습니다 ",
+          "translation": "给外面的世界"
+        },
+        {
+          "text": "와칸다는 이제 방관만 하지 않을 것입니다 ",
+          "translation": "瓦坎达不再躲在影子下"
+        },
+        {
+          "text": "그럴 수도 없고 ",
+          "translation": "我们不能"
+        },
+        {
+          "text": "그래서도 안 되죠 ",
+          "translation": "我们不应该"
+        },
+        {
+          "text": "우린 이 땅의 형제자매가",
+          "translation": "我们将努力展示我们..."
+        },
+        {
+          "text": "서로를 어떻게 도와야 하는지 ",
+          "translation": "该如何对待..."
+        },
+        {
+          "text": "본보기가 될 것입니다 ",
+          "translation": "这地球上的兄弟姐妹"
+        },
+        {
+          "text": "지금, 그 어느 때보다 ",
+          "translation": "现在,比以往更严重..."
+        },
+        {
+          "text": "우리는 서로 갈등하고 분열됐습니다 ",
+          "translation": "分裂的幻想威胁着我们的存在"
+        },
+        {
+          "text": "잘 알다시피 진실은 ",
+          "translation": "我们全都知道真相"
+        },
+        {
+          "text": "우릴 갈라놓기 보다는 하나로 만들지요 ",
+          "translation": "知道更多令我们团结 而不是分裂我们"
+        },
+        {
+          "text": "위기의 시대에 ",
+          "translation": "但是在危机时刻..."
+        },
+        {
+          "text": "현명한 자는 다리를 만들고 ",
+          "translation": "聪明人建桥..."
+        },
+        {
+          "text": "어리석은 자는 벽을 세우지요 ",
+          "translation": "笨人则建壁垒"
+        },
+        {
+          "text": "서로를 아끼고 ",
+          "translation": "我们必须寻找一个办法..."
+        },
+        {
+          "text": "지킬 방법을 찾읍시다 ",
+          "translation": "互相照顾..."
+        },
+        {
+          "text": "마치 우리가 한 부족인 것처럼 말이죠",
+          "translation": "犹如我们是同一个部落"
+        },
+        {
+          "text": "송구스러운 말씀이지만 ",
+          "translation": "不是冒犯,特查拉国王..."
+        },
+        {
+          "text": "세계 최빈국이 뭘 할 수 있겠습니까? ",
+          "translation": "一个农业国能提供什么给全世界?"
+        },
+        {
+          "text": "또 아저씨 근처서 놀아? ",
+          "translation": "你们又和那个男人玩吗?"
+        },
+        {
+          "text": "-아뇨 -또 놀렸지? ",
+          "translation": "-不 -你又取笑他了"
+        },
+        {
+          "text": "-아저씨 깨우지 마 -아녜요 ",
+          "translation": "-别叫醒他.他必须休息 -不,我没有"
+        },
+        {
+          "text": "난 안 그랬어요 ",
+          "translation": "我没有"
+        },
+        {
+          "text": "타보, 다 알아 ",
+          "translation": "萨波,你正在做"
+        },
+        {
+          "text": "맞아요 얘가 그랬대요 ",
+          "translation": "是他做的.他说谎"
+        },
+        {
+          "text": "쉬고 계시잖아 ",
+          "translation": "不,他在休息"
+        },
+        {
+          "text": "가, 어서 ",
+          "translation": "快,快!"
+        },
+        {
+          "text": "하얀 늑대다! ",
+          "translation": "白狼!"
+        },
+        {
+          "text": "그러지 마",
+          "translation": "住手!"
+        },
+        {
+          "text": "하얀 늑대다! ",
+          "translation": "白狼!"
+        },
+        {
+          "text": "잘 잤어요, 반즈 병장? ",
+          "translation": "早安,巴恩斯中士"
+        },
+        {
+          "text": "버키라고 불러요 ",
+          "translation": "巴基"
+        },
+        {
+          "text": "좀 어때요? ",
+          "translation": "你觉得如何?"
+        },
+        {
+          "text": "좋아요 ",
+          "translation": "很好"
+        },
+        {
+          "text": "고마워요 ",
+          "translation": "谢谢你"
+        },
+        {
+          "text": "따라와요 ",
+          "translation": "来"
+        },
+        {
+          "text": "아직 배워야할 게 많아요 ",
+          "translation": "你还有很东西要学"
+        },
+        {
+          "text": "“블랙 팬서는 반드시 <어벤져스: 인피니티 워>로 돌아온다”",
+          "translation": "黑豹将在复仇者无限战争回归"
+        }
+      ]
+    }
+  ]
+}

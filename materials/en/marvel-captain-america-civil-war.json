@@ -1,0 +1,6931 @@
+{
+  "language": "en",
+  "category": "漫威",
+  "items": [
+    {
+      "title": "美国队长3：内战",
+      "lines": [
+        {
+          "text": "Longing ",
+          "translation": "期盼"
+        },
+        {
+          "text": "Rusted ",
+          "translation": "生锈"
+        },
+        {
+          "text": "Seventeen ",
+          "translation": "十七"
+        },
+        {
+          "text": "Daybreak ",
+          "translation": "破晓"
+        },
+        {
+          "text": "Furnace ",
+          "translation": "熔炉"
+        },
+        {
+          "text": "Nine ",
+          "translation": "九"
+        },
+        {
+          "text": "Benign ",
+          "translation": "仁慈"
+        },
+        {
+          "text": "Homecoming ",
+          "translation": "返乡"
+        },
+        {
+          "text": "One ",
+          "translation": "一"
+        },
+        {
+          "text": "Freight car ",
+          "translation": "货车"
+        },
+        {
+          "text": "Good morning, Soldier. ",
+          "translation": "早安，战士"
+        },
+        {
+          "text": "Ready to comply.",
+          "translation": "准备接受指令"
+        },
+        {
+          "text": "I have a mission for you. ",
+          "translation": "我有一项任务给你"
+        },
+        {
+          "text": "Sanction and extract. ",
+          "translation": "制裁目标并取得物件"
+        },
+        {
+          "text": "No witnesses. ",
+          "translation": "不能有目击者"
+        },
+        {
+          "text": "Well done Soldier. ",
+          "translation": "干得好，战士"
+        },
+        {
+          "text": "All right, what do you see? ",
+          "translation": "妳看到什么？"
+        },
+        {
+          "text": "Standard beat cops. ",
+          "translation": "普通巡警"
+        },
+        {
+          "text": "Small station. ",
+          "translation": "小型派出所"
+        },
+        {
+          "text": "Quiet street. ",
+          "translation": "街头很平静"
+        },
+        {
+          "text": "It's a good target. ",
+          "translation": "是理想的目标"
+        },
+        {
+          "text": "There's an ATM on the south corner, which means? ",
+          "translation": "南边角落有提款机，代表什么？"
+        },
+        {
+          "text": "Cameras. ",
+          "translation": "有摄影机"
+        },
+        {
+          "text": "Both cross streets are one-way.",
+          "translation": "两条交叉街道都是单行道"
+        },
+        {
+          "text": "So, compromised escape routes. ",
+          "translation": "不甚理想的脱逃路线"
+        },
+        {
+          "text": "Means our guy doesn't care about being seen. He isn't afraid to make a mess on the way out. ",
+          "translation": "（警局遭抢） 可见我们的目标不在乎被发现 （武器售予恐怖分子） 他不怕脱逃时造成伤亡"
+        },
+        {
+          "text": "You see that Range Rover halfway up the block? ",
+          "translation": "有看到街区中间那辆休旅车吗？"
+        },
+        {
+          "text": "Yeah, the red one? It's cute. ",
+          "translation": "红色那辆？挺可爱的"
+        },
+        {
+          "text": "It's also bulletproof, which means private security... ",
+          "translation": "它有防弹玻璃，可见那是私人保全"
+        },
+        {
+          "text": "which means more guns...",
+          "translation": "所以代表有更多枪枝"
+        },
+        {
+          "text": "which means more headaches for somebody. Probably us. ",
+          "translation": "显然有人麻烦大了，应该是我们"
+        },
+        {
+          "text": "You guys know I can move things with my mind, right? ",
+          "translation": "你们知道我能靠心智移动物体吧？"
+        },
+        {
+          "text": "Looking over your shoulder needs to become second nature. ",
+          "translation": "随时都得注意周遭环境"
+        },
+        {
+          "text": "Anybody ever tell you you're a little paranoid? ",
+          "translation": "有人说过妳有点固执吗？"
+        },
+        {
+          "text": "Not to my face. Why? Did you hear something? ",
+          "translation": "没人当面跟我说过 怎样，你听到什么吗？"
+        },
+        {
+          "text": "Eyes on target, folks.",
+          "translation": "注意目标，各位"
+        },
+        {
+          "text": "This is the best lead we've had on Rumlow in six months. I don't want to lose him. ",
+          "translation": "这是半年来最好的机会 我不想朗姆洛跑了"
+        },
+        {
+          "text": "If he sees us coming, that won't be a problem. ",
+          "translation": "他看到我们绝对会出手反击"
+        },
+        {
+          "text": "He kind of hates us. ",
+          "translation": "我们是他的眼中钉"
+        },
+        {
+          "text": "Sam... ",
+          "translation": "山姆"
+        },
+        {
+          "text": "see that garbage truck? ",
+          "translation": "看到那辆垃圾车了吗？"
+        },
+        {
+          "text": "Tag it. ",
+          "translation": "追踪它"
+        },
+        {
+          "text": "Give me X-ray. ",
+          "translation": "给我X光画面"
+        },
+        {
+          "text": "That truck's loaded for max weight. ",
+          "translation": "车上货物达到最大载重量"
+        },
+        {
+          "text": "And the driver's armed. ",
+          "translation": "驾驶有武器"
+        },
+        {
+          "text": "It's a battering ram. ",
+          "translation": "它是个行动弹药库"
+        },
+        {
+          "text": "Go now. What?",
+          "translation": "-快走 -什么？"
+        },
+        {
+          "text": "He's not hitting the police. ",
+          "translation": "他不是要攻击警方"
+        },
+        {
+          "text": "Body armor, AR-15s. ",
+          "translation": "防身盔甲，AR-15步枪"
+        },
+        {
+          "text": "I make seven hostiles. ",
+          "translation": "我看到七个敌人"
+        },
+        {
+          "text": "I make five. ",
+          "translation": "剩下五个"
+        },
+        {
+          "text": "Sam. ",
+          "translation": "山姆"
+        },
+        {
+          "text": "Four. ",
+          "translation": "四个"
+        },
+        {
+          "text": "Rumlow's on the third floor. ",
+          "translation": "朗姆洛在三楼"
+        },
+        {
+          "text": "Wanda, just like we practiced. ",
+          "translation": "汪达，照练习那样"
+        },
+        {
+          "text": "What about the gas? ",
+          "translation": "毒气怎么办？"
+        },
+        {
+          "text": "Get it out. ",
+          "translation": "把它弄出来"
+        },
+        {
+          "text": "Pack it up. ",
+          "translation": "（危险生化物质） 带走"
+        },
+        {
+          "text": "He's here.",
+          "translation": "他来了"
+        },
+        {
+          "text": "Rumlow has a biological weapon. ",
+          "translation": "朗姆洛有生化武器"
+        },
+        {
+          "text": "I'm on it. ",
+          "translation": "让我来"
+        },
+        {
+          "text": "I don't work like that no more. ",
+          "translation": "这招对我没效了"
+        },
+        {
+          "text": "Fire in the hole. ",
+          "translation": "炸弹伺候"
+        },
+        {
+          "text": "No! ",
+          "translation": "不！"
+        },
+        {
+          "text": "Sam. ",
+          "translation": "山姆"
+        },
+        {
+          "text": "He's in an AFV heading north. ",
+          "translation": "他开装甲车往北走"
+        },
+        {
+          "text": "Take this to the airstrip. ",
+          "translation": "带这个到机场"
+        },
+        {
+          "text": "We're not gonna outrun them. Lose the truck. ",
+          "translation": "我们跑不赢他们，弃车"
+        },
+        {
+          "text": "Where are you going to meet us? ",
+          "translation": "你要在哪和我们碰面？"
+        },
+        {
+          "text": "I'm not. ",
+          "translation": "我不去"
+        },
+        {
+          "text": "I've got four, they're splitting up.",
+          "translation": "我发现四个，他们分开走"
+        },
+        {
+          "text": "I got the two on the left. ",
+          "translation": "我左边有两个"
+        },
+        {
+          "text": "They ditched their gear. ",
+          "translation": "他们弃车逃逸"
+        },
+        {
+          "text": "It's a shell game now. One of them has the payload. ",
+          "translation": "其中必有诈，武器在其中一人手上"
+        },
+        {
+          "text": "There you are, you son of a bitch. ",
+          "translation": "找到你了，王八蛋"
+        },
+        {
+          "text": "I've been waiting for this. ",
+          "translation": "我等这一刻很久了"
+        },
+        {
+          "text": "He doesn't have it. ",
+          "translation": "东西不在他身上"
+        },
+        {
+          "text": "I'm empty! ",
+          "translation": "什么都没有"
+        },
+        {
+          "text": "Out of the way! ",
+          "translation": "让开"
+        },
+        {
+          "text": "Drop it. ",
+          "translation": "把枪放下"
+        },
+        {
+          "text": "Or I'll drop this. ",
+          "translation": "不然我就丢下这个"
+        },
+        {
+          "text": "Drop it! He'll do it! ",
+          "translation": "-枪放下 -他没在开玩笑"
+        },
+        {
+          "text": "Payload secure. Thanks, Sam.",
+          "translation": "武器到手，谢了，山姆"
+        },
+        {
+          "text": "Don't thank me. ",
+          "translation": "别谢我"
+        },
+        {
+          "text": "I'm not thanking that thing. ",
+          "translation": "我才不要谢那玩意"
+        },
+        {
+          "text": "His name is Redwing. ",
+          "translation": "他叫红翼"
+        },
+        {
+          "text": "I'm still not thanking it. ",
+          "translation": "我还是不要谢它"
+        },
+        {
+          "text": "He's cute. Go ahead, pet him. ",
+          "translation": "他超可爱，摸摸他嘛"
+        },
+        {
+          "text": "Come on! ",
+          "translation": "来啊"
+        },
+        {
+          "text": "This is for dropping a building on my face. ",
+          "translation": "这是报在我脸上炸烂一栋房子的仇"
+        },
+        {
+          "text": "Ahh! ",
+          "translation": "啊！"
+        },
+        {
+          "text": "I think I look pretty good, all things considered. ",
+          "translation": "我想我看来还算体面"
+        },
+        {
+          "text": "Who's your buyer? ",
+          "translation": "你的买主是谁？"
+        },
+        {
+          "text": "You know, he knew you.",
+          "translation": "其实他认识你"
+        },
+        {
+          "text": "Your pal, your buddy, your Bucky. ",
+          "translation": "你的好兄弟，巴奇"
+        },
+        {
+          "text": "What did you say? ",
+          "translation": "你说什么？"
+        },
+        {
+          "text": "He remembered you. ",
+          "translation": "他记得你"
+        },
+        {
+          "text": "I was there. He got all weepy about it. ",
+          "translation": "我在场，他哭得唏哩哗啦"
+        },
+        {
+          "text": "Till they put his brain back in a blender. ",
+          "translation": "直到他们重新设定他的脑"
+        },
+        {
+          "text": "He wanted you to know something. ",
+          "translation": "他要你知道一件事"
+        },
+        {
+          "text": "He said to me... ",
+          "translation": "他对我说…"
+        },
+        {
+          "text": "\"Please tell Rogers. ",
+          "translation": "“请告诉罗杰斯"
+        },
+        {
+          "text": "\"When you gotta go... ",
+          "translation": "非死不可的时候"
+        },
+        {
+          "text": "\"you gotta go.\" ",
+          "translation": "多想活都没用”"
+        },
+        {
+          "text": "And you're coming with me. ",
+          "translation": "你要跟我同归于尽"
+        },
+        {
+          "text": "Oh, my...",
+          "translation": "天啊"
+        },
+        {
+          "text": "Sam... ",
+          "translation": "山姆"
+        },
+        {
+          "text": "we need Fire and Rescue on the south side of the building. ",
+          "translation": "大楼南侧需要消防队"
+        },
+        {
+          "text": "We gotta get up there. ",
+          "translation": "我们得上去帮忙"
+        },
+        {
+          "text": "Try to remember the kind of September ",
+          "translation": "试着回忆那样的九月"
+        },
+        {
+          "text": "When grass was green ",
+          "translation": "当草还是绿色的"
+        },
+        {
+          "text": "Wake up, dear, and say goodbye to your father. ",
+          "translation": "起来了，亲爱的，跟你爸说再见"
+        },
+        {
+          "text": "Who's the homeless person on the couch? ",
+          "translation": "沙发上这游民是谁？"
+        },
+        {
+          "text": "This is why I love coming home for Christmas...",
+          "translation": "我就喜欢在圣诞节前回家"
+        },
+        {
+          "text": "right before you leave town. ",
+          "translation": "你正好要出远门"
+        },
+        {
+          "text": "Be nice, dear, he's been studying abroad. ",
+          "translation": "客气点，亲爱的，他都在国外求学"
+        },
+        {
+          "text": "Really? Which broad? What's her name? ",
+          "translation": "念把妹系吗？她叫什么名字？"
+        },
+        {
+          "text": "Candice. ",
+          "translation": "坎蒂丝"
+        },
+        {
+          "text": "Do me a favor? Try not to burn the house down before Monday. ",
+          "translation": "行行好，周一之前 尽量别把房子烧了"
+        },
+        {
+          "text": "Okay, so it's Monday. ",
+          "translation": "所以你周一回来"
+        },
+        {
+          "text": "That is good to know, I will plan my toga party accordingly. ",
+          "translation": "很好，我可以安排变装趴时间"
+        },
+        {
+          "text": "Where you going?",
+          "translation": "你们要去哪？"
+        },
+        {
+          "text": "Your father's flying us to the Bahamas for a little getaway. ",
+          "translation": "你爸要带我去巴哈马度假"
+        },
+        {
+          "text": "We might have to make a quick stop. ",
+          "translation": "我们可能得先去另一个地方"
+        },
+        {
+          "text": "At the Pentagon. Right? ",
+          "translation": "国防部，对吧？"
+        },
+        {
+          "text": "Don't worry, you're gonna love the holiday menu at the commissary. ",
+          "translation": "放心，妳会喜欢那里的圣诞大餐的"
+        },
+        {
+          "text": "They say sarcasm is a metric for potential. ",
+          "translation": "人家说爱嘲讽的人潜力无穷"
+        },
+        {
+          "text": "If that's true, you'll be a great man someday. ",
+          "translation": "果真如此，你会功成名就的"
+        },
+        {
+          "text": "I'll get the bags.",
+          "translation": "我去拿行李"
+        },
+        {
+          "text": "He does miss you when you're not here. ",
+          "translation": "你不在时他很想你"
+        },
+        {
+          "text": "And frankly, you're going to miss us. ",
+          "translation": "老实说，你也会想我们"
+        },
+        {
+          "text": "Because this is the last time we're all going to be together. ",
+          "translation": "因为这是我们最后一次全家团圆"
+        },
+        {
+          "text": "You know what's about to happen. ",
+          "translation": "你知道接下来会发生什么事"
+        },
+        {
+          "text": "Say something. ",
+          "translation": "说点什么吧"
+        },
+        {
+          "text": "If you don't, you'll regret it. ",
+          "translation": "否则你会后悔"
+        },
+        {
+          "text": "I love you, Dad. ",
+          "translation": "我爱你，爸"
+        },
+        {
+          "text": "And I know you did the best you could.",
+          "translation": "我知道你尽力了"
+        },
+        {
+          "text": "That's how I wish it happened. ",
+          "translation": "如果当初能够是那样就好了"
+        },
+        {
+          "text": "Binarily Augmented Retro-Framing... ",
+          "translation": "二元扩增回溯框架"
+        },
+        {
+          "text": "or BARF. ",
+          "translation": "简称BARF"
+        },
+        {
+          "text": "God, I gotta work on that acronym. ",
+          "translation": "我得记住这个缩写"
+        },
+        {
+          "text": "An extremely costly method ",
+          "translation": "一个造价高昂的治疗法"
+        },
+        {
+          "text": "of hijacking the hippocampus... ",
+          "translation": "用来控制海马回"
+        },
+        {
+          "text": "to clear traumatic memories. ",
+          "translation": "清除创伤记忆"
+        },
+        {
+          "text": "Huh. ",
+          "translation": "嗯。"
+        },
+        {
+          "text": "It doesn't change the fact that they never made it to the airport...",
+          "translation": "它无法改变 他们从没到达机场的事实"
+        },
+        {
+          "text": "or all the things I did to avoid processing my grief, but... ",
+          "translation": "或者是我不肯面对的丧亲之痛"
+        },
+        {
+          "text": "Plus, $611 million for my little therapeutic experiment? ",
+          "translation": "还花6亿1千1百万 在我的小实验上？"
+        },
+        {
+          "text": "No one in their right mind would've ever funded it. ",
+          "translation": "正常人才不会出钱资助这项研究"
+        },
+        {
+          "text": "Help me out, what's the MIT mission statement? ",
+          "translation": "告诉我，本校办学宗旨是什么？"
+        },
+        {
+          "text": "\"To generate, disseminate... \"and preserve knowledge. ",
+          "translation": "“创造、推广与保存知识"
+        },
+        {
+          "text": "\"And work with others...",
+          "translation": "并与其他人合作"
+        },
+        {
+          "text": "\"to bring it to bear on the world's great challenges.\" ",
+          "translation": "解决世上的艰巨挑战”"
+        },
+        {
+          "text": "Well, you are the others. ",
+          "translation": "你们就是其他人"
+        },
+        {
+          "text": "And, quiet as it's kept... ",
+          "translation": "一般人可能不知道"
+        },
+        {
+          "text": "the challenges facing you are the greatest mankind's ever known. ",
+          "translation": "你们正面临人类史上最重大的挑战"
+        },
+        {
+          "text": "Plus, most of you are broke. Oh, I'm sorry. Rather, you were. ",
+          "translation": "何况你们大多穷到脱裤 对不起，应该说你们\"曾\"穷到脱裤"
+        },
+        {
+          "text": "As of this moment...",
+          "translation": "此时此刻"
+        },
+        {
+          "text": "every student has been made an equal recipient... ",
+          "translation": "每位学生都已经成为"
+        },
+        {
+          "text": "of the inaugural September Foundation Grant. ",
+          "translation": "九月基金会奖助金的奖助对象"
+        },
+        {
+          "text": "As in... ",
+          "translation": "也就是说"
+        },
+        {
+          "text": "all of your projects have just been approved and funded. ",
+          "translation": "各位的计划都已核准并接受赞助"
+        },
+        {
+          "text": "No strings, no taxes... ",
+          "translation": "没有附带条件，不必扣税"
+        },
+        {
+          "text": "just reframe the future! ",
+          "translation": "放手去改变未来吧"
+        },
+        {
+          "text": "Starting now. ",
+          "translation": "从现在开始"
+        },
+        {
+          "text": "Go break some eggs. ",
+          "translation": "动手开创新局吧"
+        },
+        {
+          "text": "Wow. Wow. ",
+          "translation": "哇。哇。"
+        },
+        {
+          "text": "That took my breath away.",
+          "translation": "实在太精彩了"
+        },
+        {
+          "text": "Oh, Tony! So generous. ",
+          "translation": "东尼，你真慷慨"
+        },
+        {
+          "text": "So much money! Wow! ",
+          "translation": "好大一笔钱，不得了"
+        },
+        {
+          "text": "Out of curiosity... ",
+          "translation": "我很好奇"
+        },
+        {
+          "text": "will any portion of that grant be made available to faculty? ",
+          "translation": "奖助金有没有教师的份？"
+        },
+        {
+          "text": "I know, \"Ooh, gross,\" but hear me out. ",
+          "translation": "这样讲有点恶心，听我说"
+        },
+        {
+          "text": "I have got this killer idea for a self-cooking hotdog. ",
+          "translation": "我想出一种超杀的自熟热狗"
+        },
+        {
+          "text": "Basically, chemical detonator embedded... ",
+          "translation": "基本上就是内建化学雷管"
+        },
+        {
+          "text": "Restroom's this way, yeah?",
+          "translation": "洗手间在这边？"
+        },
+        {
+          "text": "Yeah. Embedded in the meat shaft. ",
+          "translation": "对，内建在肉里"
+        },
+        {
+          "text": "Mr. Stark, I am so sorry about the teleprompter. ",
+          "translation": "斯塔克先生，提词机的事真抱歉"
+        },
+        {
+          "text": "I didn't know Miss Potts had canceled. ",
+          "translation": "我不知道波兹小姐取消出席"
+        },
+        {
+          "text": "They didn't have time to fix it. ",
+          "translation": "他们来不及改"
+        },
+        {
+          "text": "It's fine. I'll be right back. ",
+          "translation": "没关系，我马上回来"
+        },
+        {
+          "text": "We'll catch up later. ",
+          "translation": "待会再聊"
+        },
+        {
+          "text": "That was nice, what you did for those young people. ",
+          "translation": "你帮助那些年轻人真令人佩服"
+        },
+        {
+          "text": "Ah, they deserve it.",
+          "translation": "那是他们应得的"
+        },
+        {
+          "text": "Plus, it helps ease my conscience. ",
+          "translation": "我的良心也比较好过"
+        },
+        {
+          "text": "They say there's a correlation between generosity and guilt. ",
+          "translation": "人家说慷慨与罪恶感有关"
+        },
+        {
+          "text": "But if you've got the money... ",
+          "translation": "但如果你有钱"
+        },
+        {
+          "text": "break as many eggs as you like. ",
+          "translation": "想怎么样都可以"
+        },
+        {
+          "text": "Right? ",
+          "translation": "对吧？"
+        },
+        {
+          "text": "Are you going up? ",
+          "translation": "妳要上楼吗？"
+        },
+        {
+          "text": "I'm right where I want to be. ",
+          "translation": "这里就是我的目的地"
+        },
+        {
+          "text": "Okay. Hey. ",
+          "translation": "嘿"
+        },
+        {
+          "text": "Sorry, it's an occupational hazard. ",
+          "translation": "抱歉，职业病"
+        },
+        {
+          "text": "I work for the State Department.",
+          "translation": "我在国务院上班"
+        },
+        {
+          "text": "Human Resources. ",
+          "translation": "人资处"
+        },
+        {
+          "text": "I know it's boring... ",
+          "translation": "我知道很无趣"
+        },
+        {
+          "text": "but it enabled me to raise a son. ",
+          "translation": "但它让我养活儿子"
+        },
+        {
+          "text": "I'm very proud of what he grew up to be. ",
+          "translation": "我为他的成就感到骄傲"
+        },
+        {
+          "text": "His name was Charlie Spencer. ",
+          "translation": "他叫查理史宾塞"
+        },
+        {
+          "text": "You murdered him. ",
+          "translation": "你杀死了他"
+        },
+        {
+          "text": "In Sokovia. ",
+          "translation": "在苏科维亚"
+        },
+        {
+          "text": "Not that that matters in the least to you. ",
+          "translation": "想必你根本不在乎"
+        },
+        {
+          "text": "You think you fight for us? ",
+          "translation": "你认为你是为我们而战？"
+        },
+        {
+          "text": "You just fight for yourself.",
+          "translation": "其实只是为了你自己"
+        },
+        {
+          "text": "Who's going to avenge my son, Stark? ",
+          "translation": "谁要替我儿子报仇，斯塔克？"
+        },
+        {
+          "text": "He's dead... ",
+          "translation": "他死了"
+        },
+        {
+          "text": "and I blame you. ",
+          "translation": "都是你害的"
+        },
+        {
+          "text": "11 Wakandans were among those killed during a confrontation... ",
+          "translation": "上个月在奈及利亚拉哥斯"
+        },
+        {
+          "text": "between the Avengers and a group of mercenaries... ",
+          "translation": "复仇者联盟与敌人发生冲突时 (起诉复仇者联盟?)"
+        },
+        {
+          "text": "in Lagos, Nigeria last month.",
+          "translation": "有11名瓦干达人受到牵连死亡"
+        },
+        {
+          "text": "The traditionally reclusive Wakandans were on an outreach mission... in Lagos, when the attack occurred. ",
+          "translation": "事发当时 传统上与世无争的瓦干达人 正在拉哥斯为自己争取权益"
+        },
+        {
+          "text": "Our people's blood is spilled on foreign soil... ",
+          "translation": "我国民众在外国遇害 （瓦干达国王要求 复仇者联盟负责）"
+        },
+        {
+          "text": "not only because of the actions of criminals... ",
+          "translation": "不是因为从事犯罪活动"
+        },
+        {
+          "text": "but by the indifference of those pledged to stop them. ",
+          "translation": "而是因为那些打击犯罪者的漠视"
+        },
+        {
+          "text": "Victory at the expense of the innocent...",
+          "translation": "牺牲无辜者而获得的胜利"
+        },
+        {
+          "text": "is no victory at all. ",
+          "translation": "根本不是胜利"
+        },
+        {
+          "text": "The Wakandan king went on to... ",
+          "translation": "瓦干达国王继续表示…"
+        },
+        {
+          "text": "They are operating outside and above the international law. ",
+          "translation": "他们的行为不受国际法约束"
+        },
+        {
+          "text": "Because that's the reality, if we don't respond to acts like these. ",
+          "translation": "如果不采取行动，那就会成为现实"
+        },
+        {
+          "text": "What legal authority does an enhanced individual like Wanda Maximoff have... ",
+          "translation": "汪达麦西莫夫这种有超能力的人"
+        },
+        {
+          "text": "to operate in Nigeri...? ",
+          "translation": "有什么合法权力在奈及利亚…"
+        },
+        {
+          "text": "It's my fault.",
+          "translation": "都是我的错"
+        },
+        {
+          "text": "That's not true. Turn the TV back on. ",
+          "translation": "-并不是 -打开电视"
+        },
+        {
+          "text": "They're being very specific. ",
+          "translation": "他们都指名道姓了"
+        },
+        {
+          "text": "I should've clocked that bomb vest long before you had to deal with it. ",
+          "translation": "我早该注意到他的背心有炸弹"
+        },
+        {
+          "text": "Rumlow said \"Bucky\"... ",
+          "translation": "朗姆洛提到巴奇"
+        },
+        {
+          "text": "and all of a sudden I was a 16-year-old kid again, in Brooklyn. ",
+          "translation": "我就突然变成布鲁克林的16岁少年"
+        },
+        {
+          "text": "And people died. ",
+          "translation": "结果害民众丧命"
+        },
+        {
+          "text": "It's on me. ",
+          "translation": "我要负责"
+        },
+        {
+          "text": "It's on both of us. ",
+          "translation": "我们都有责任"
+        },
+        {
+          "text": "This job...",
+          "translation": "这份工作…"
+        },
+        {
+          "text": "We try to save as many people as we can. ",
+          "translation": "我们尽可能去拯救每一个人"
+        },
+        {
+          "text": "Sometimes that doesn't mean everybody. ",
+          "translation": "虽然有时候没那么容易"
+        },
+        {
+          "text": "But if we can't find a way to live with that... ",
+          "translation": "如果我们无法接受这一点"
+        },
+        {
+          "text": "then next time... ",
+          "translation": "那么下一次…"
+        },
+        {
+          "text": "maybe nobody gets saved. ",
+          "translation": "或许谁都无法得救"
+        },
+        {
+          "text": "Vis! We talked about this. ",
+          "translation": "幻视，我们讲过这件事了"
+        },
+        {
+          "text": "Yes, but the door was open so I assumed that...",
+          "translation": "对，但门没锁，我以为…"
+        },
+        {
+          "text": "Captain Rogers wished to know when Mr. Stark was arriving. ",
+          "translation": "罗杰斯队长，斯塔克先生来了"
+        },
+        {
+          "text": "Thank you. We'll be right down. ",
+          "translation": "谢谢，我们马上下去"
+        },
+        {
+          "text": "I'll use the door. ",
+          "translation": "我走门出去"
+        },
+        {
+          "text": "Oh, and apparently, he's brought a guest. ",
+          "translation": "显然他还带了一位客人"
+        },
+        {
+          "text": "We know who it is? ",
+          "translation": "知道是谁吗？"
+        },
+        {
+          "text": "The Secretary of State. ",
+          "translation": "国务卿"
+        },
+        {
+          "text": "Five years ago... ",
+          "translation": "五年前…"
+        },
+        {
+          "text": "I had a heart attack... ",
+          "translation": "我心脏病发作"
+        },
+        {
+          "text": "and dropped right in the middle of my backswing.",
+          "translation": "挥杆时球杆掉了"
+        },
+        {
+          "text": "Turned out it was the best round of my life... ",
+          "translation": "结果那是我人生 收获最多的一段时间"
+        },
+        {
+          "text": "because after 13 hours of surgery and a triple bypass... ",
+          "translation": "因为动了13小时的心脏绕道手术"
+        },
+        {
+          "text": "I found something 40 years in the Army had never taught me. ",
+          "translation": "我体会到从军40年都没学会的事"
+        },
+        {
+          "text": "Perspective. ",
+          "translation": "改变观点"
+        },
+        {
+          "text": "The world owes the Avengers an unpayable debt. ",
+          "translation": "这个世界欠复仇者联盟 一个好大的恩情"
+        },
+        {
+          "text": "You have fought for us... ",
+          "translation": "你们为我们而战"
+        },
+        {
+          "text": "protected us, risked your lives...",
+          "translation": "保护我们，冒险犯难"
+        },
+        {
+          "text": "but while a great many people see you as heroes... ",
+          "translation": "尽管许多人视你们为英雄"
+        },
+        {
+          "text": "there are some... ",
+          "translation": "但也有些人…"
+        },
+        {
+          "text": "who would prefer the word \"vigilantes.\" ",
+          "translation": "觉得你们是\"私刑者\""
+        },
+        {
+          "text": "What word would you use, Mr. Secretary? ",
+          "translation": "国务卿 您会用什么字眼形容我们？"
+        },
+        {
+          "text": "How about \"dangerous\"? ",
+          "translation": "\"危险\"如何？"
+        },
+        {
+          "text": "What would you call a group of US-based, enhanced individuals... ",
+          "translation": "该怎么称呼一群 住在美国的超能力者"
+        },
+        {
+          "text": "who routinely ignore sovereign borders...",
+          "translation": "经常无视于主权边界…"
+        },
+        {
+          "text": "and inflict their will wherever they choose... ",
+          "translation": "我行我素"
+        },
+        {
+          "text": "and who, frankly, seem unconcerned about what they leave behind? ",
+          "translation": "又毫不顾后果？"
+        },
+        {
+          "text": "New York. ",
+          "translation": "纽约"
+        },
+        {
+          "text": "Washington, D.C. ",
+          "translation": "华府"
+        },
+        {
+          "text": "Sokovia. ",
+          "translation": "苏科维亚"
+        },
+        {
+          "text": "Lagos. ",
+          "translation": "拉哥斯"
+        },
+        {
+          "text": "Okay. That's enough. ",
+          "translation": "好，够了"
+        },
+        {
+          "text": "For the past four years, you've operated with unlimited power... ",
+          "translation": "过去四年你们的权力无限上纲"
+        },
+        {
+          "text": "and no supervision.",
+          "translation": "不受监督"
+        },
+        {
+          "text": "That's an arrangement the governments of the world can no longer tolerate. ",
+          "translation": "各国政府无法继续容忍这种状况"
+        },
+        {
+          "text": "But I think we have a solution. ",
+          "translation": "但我想我们有解决办法"
+        },
+        {
+          "text": "The Sokovia Accords. ",
+          "translation": "苏科维亚协定"
+        },
+        {
+          "text": "Approved by 117 countries... ",
+          "translation": "它经过117国同意"
+        },
+        {
+          "text": "it states that the Avengers shall no longer be a private organization. ",
+          "translation": "声明复仇者联盟不再是私人组织"
+        },
+        {
+          "text": "Instead...",
+          "translation": "未来…"
+        },
+        {
+          "text": "they'll operate under the supervision of a United Nations panel... ",
+          "translation": "他们将接受联合国 一个专家小组的监督"
+        },
+        {
+          "text": "only when and if that panel deems it necessary. ",
+          "translation": "该小组认为有必要时才可展开行动"
+        },
+        {
+          "text": "The Avengers were formed to make the world a safer place. ",
+          "translation": "复仇者联盟的宗旨是让世界更安全"
+        },
+        {
+          "text": "I feel we've done that. ",
+          "translation": "我觉得我们不辱使命"
+        },
+        {
+          "text": "Tell me, Captain, do you know where Thor and Banner are right now?",
+          "translation": "队长，你知道索尔和班纳 目前在哪吗？"
+        },
+        {
+          "text": "If I misplaced a couple of 30 megaton nukes... ",
+          "translation": "如果几枚三千万吨核弹发生失误"
+        },
+        {
+          "text": "you can bet there'd be consequences. ",
+          "translation": "后果不堪设想"
+        },
+        {
+          "text": "Compromise. Reassurance. That's how the world works. ",
+          "translation": "妥协，安定人心 这是国际政治的定律"
+        },
+        {
+          "text": "Believe me, this is the middle ground. ",
+          "translation": "相信我，这是权宜之计"
+        },
+        {
+          "text": "So, there are contingencies. ",
+          "translation": "所以有不确定因素"
+        },
+        {
+          "text": "Three days from now, the UN meets in Vienna... ",
+          "translation": "三天后联合国将在维也纳开会"
+        },
+        {
+          "text": "to ratify the Accords. ",
+          "translation": "正式签署这项协定"
+        },
+        {
+          "text": "Talk it over.",
+          "translation": "你们讨论一下"
+        },
+        {
+          "text": "And if we come to a decision you don't like? ",
+          "translation": "要是我们的决定你不满意呢？"
+        },
+        {
+          "text": "Then you retire. ",
+          "translation": "那你们就退休吧"
+        },
+        {
+          "text": "Hello? ",
+          "translation": "有人在吗？"
+        },
+        {
+          "text": "Is this your car out front? ",
+          "translation": "外面这辆车是你们的吗？"
+        },
+        {
+          "text": "I jumped the curb. ",
+          "translation": "我撞上人行道了"
+        },
+        {
+          "text": "Maybe we could... ",
+          "translation": "也许我们可以…"
+        },
+        {
+          "text": "take care of it ourselves. ",
+          "translation": "私下解决"
+        },
+        {
+          "text": "If you wanna call the cops, that's okay, too... I guess. No. ",
+          "translation": "你想报警的话也可以… -我猜啦 -不"
+        },
+        {
+          "text": "No cops. ",
+          "translation": "不用报警"
+        },
+        {
+          "text": "Thank you. ",
+          "translation": "谢谢"
+        },
+        {
+          "text": "You have kept your looks, Colonel. ",
+          "translation": "你一点都没老，上校"
+        },
+        {
+          "text": "Congratulations.",
+          "translation": "恭喜"
+        },
+        {
+          "text": "\"Mission report. December 16, 1991.\" ",
+          "translation": "任务报告，1991年12月16日"
+        },
+        {
+          "text": "Who are you? ",
+          "translation": "你是谁？"
+        },
+        {
+          "text": "My name is Zemo. ",
+          "translation": "我叫齐莫"
+        },
+        {
+          "text": "I will repeat my question. ",
+          "translation": "我再问一次"
+        },
+        {
+          "text": "Mission report, December 16, 1991. ",
+          "translation": "任务报告，1991年12月16日"
+        },
+        {
+          "text": "How did you find me? ",
+          "translation": "你怎么找到我的？"
+        },
+        {
+          "text": "When S.H.I.E.L.D. fell... ",
+          "translation": "神盾局落败时"
+        },
+        {
+          "text": "Black Widow released HYDRA files to the public. ",
+          "translation": "黑寡妇将九头蛇的档案公诸于世"
+        },
+        {
+          "text": "Millions of pages. Much of it encrypted. Not easy to decipher.",
+          "translation": "总共数百万页 大多加密，不易破解"
+        },
+        {
+          "text": "But, I have experience. ",
+          "translation": "但我有经验"
+        },
+        {
+          "text": "And patience. ",
+          "translation": "还有耐性"
+        },
+        {
+          "text": "A man can do anything if he has those. ",
+          "translation": "有这两样法宝便无所不能"
+        },
+        {
+          "text": "What do you want? ",
+          "translation": "你想怎么样？"
+        },
+        {
+          "text": "Mission report. ",
+          "translation": "任务报告"
+        },
+        {
+          "text": "December 16. ",
+          "translation": "12月16日"
+        },
+        {
+          "text": "1991. ",
+          "translation": "1991年"
+        },
+        {
+          "text": "Go... to... hell! ",
+          "translation": "你去死吧"
+        },
+        {
+          "text": "HYDRA deserves its place on the ash heap. ",
+          "translation": "九头蛇烧成灰都不足惜"
+        },
+        {
+          "text": "So your death would not bother me. ",
+          "translation": "你死了我乐见其成"
+        },
+        {
+          "text": "But I'd have to use this book...",
+          "translation": "但我得用这本书"
+        },
+        {
+          "text": "and other bloodier methods to find what I need. ",
+          "translation": "和其他更血腥的方法找到我要的"
+        },
+        {
+          "text": "I don't look forward to that. ",
+          "translation": "我并不想那样"
+        },
+        {
+          "text": "You'd only be dying for... ",
+          "translation": "你只会为了…"
+        },
+        {
+          "text": "your pride. ",
+          "translation": "你的自尊而死"
+        },
+        {
+          "text": "Hail HYDRA. ",
+          "translation": "九头蛇万岁"
+        },
+        {
+          "text": "Secretary Ross has a Congressional Medal of Honor... ",
+          "translation": "罗斯国务卿荣获国会荣誉勋章"
+        },
+        {
+          "text": "which is one more than you have. ",
+          "translation": "这你根本比不上"
+        },
+        {
+          "text": "So let's say we agree to this thing.",
+          "translation": "就算我们接受"
+        },
+        {
+          "text": "How long is it gonna be before they LoJack us like a bunch of common criminals? ",
+          "translation": "他们多久之后 会把我们当罪犯一样追踪？"
+        },
+        {
+          "text": "117 countries want to sign this. ",
+          "translation": "117国都想签"
+        },
+        {
+          "text": "117, Sam, and you're just like, ",
+          "translation": "117国，山姆"
+        },
+        {
+          "text": "\"No, that's cool. We got it.\" How long are you going to play both sides? ",
+          "translation": "你却觉得无所谓，我们没差 你还要继续当墙头草多久？"
+        },
+        {
+          "text": "I have an equation. ",
+          "translation": "我可以解释一下"
+        },
+        {
+          "text": "Oh, this will clear it up.",
+          "translation": "大师要开示了"
+        },
+        {
+          "text": "In the eight years since Mr. Stark announced himself as Iron Man... ",
+          "translation": "斯塔克宣布 自己为钢铁侠后的八年里"
+        },
+        {
+          "text": "the number of known enhanced persons has grown exponentially. ",
+          "translation": "已知的超能力人士急速增加"
+        },
+        {
+          "text": "During the same period... ",
+          "translation": "在同一段期间"
+        },
+        {
+          "text": "the number of potentially world-ending events has risen at a commensurate rate. ",
+          "translation": "可能毁灭世界的事件 也以相同速度增加"
+        },
+        {
+          "text": "Are you saying it's our fault?",
+          "translation": "你是说那是我们的错？"
+        },
+        {
+          "text": "I'm saying there may be a causality. ",
+          "translation": "我是说可能有因果关系"
+        },
+        {
+          "text": "Our very strength invites challenge. ",
+          "translation": "我们树大招风，形同挑衅"
+        },
+        {
+          "text": "Challenge incites conflict. ",
+          "translation": "挑衅造成冲突"
+        },
+        {
+          "text": "And conflict... ",
+          "translation": "而冲突…"
+        },
+        {
+          "text": "breeds catastrophe. ",
+          "translation": "带来灾难"
+        },
+        {
+          "text": "Oversight... ",
+          "translation": "接受监督…"
+        },
+        {
+          "text": "Oversight is not an idea that can be dismissed out of hand. ",
+          "translation": "值得我们好好考虑"
+        },
+        {
+          "text": "Boom. ",
+          "translation": "答案揭晓"
+        },
+        {
+          "text": "Tony. ",
+          "translation": "东尼"
+        },
+        {
+          "text": "You are being uncharacteristically non-hyperverbal.",
+          "translation": "你这么沉默实在不像你"
+        },
+        {
+          "text": "It's because he's already made up his mind. ",
+          "translation": "因为他已经决定好了"
+        },
+        {
+          "text": "Boy, you know me so well. ",
+          "translation": "你是我肚里的蛔虫喔"
+        },
+        {
+          "text": "Actually, I'm nursing an electromagnetic headache. ",
+          "translation": "电磁波害我头好痛"
+        },
+        {
+          "text": "That's what's going on, Cap. It's just pain. ",
+          "translation": "如此而已，队长，我头痛"
+        },
+        {
+          "text": "It's discomfort. ",
+          "translation": "不舒服"
+        },
+        {
+          "text": "Who's putting coffee grounds in the disposal? ",
+          "translation": "谁把咖啡渣丢进垃圾处理机？"
+        },
+        {
+          "text": "Am I running a bed and breakfast for a biker gang?",
+          "translation": "这是接待背包客的民宿吗？"
+        },
+        {
+          "text": "Oh, that's Charles Spencer, by the way. He's a great kid. ",
+          "translation": "对了，他是查理史宾塞 有为青年"
+        },
+        {
+          "text": "Computer engineering degree, 3.6 GPA... ",
+          "translation": "有电脑工程学位，在校成绩优异"
+        },
+        {
+          "text": "had a floor-level gig at Intel planned for the fall. ",
+          "translation": "打算在秋天进英特尔从基层干起"
+        },
+        {
+          "text": "But first, he wanted to put a few miles on his soul... ",
+          "translation": "但他想在坐办公室之前"
+        },
+        {
+          "text": "before he parked it behind a desk. See the world. ",
+          "translation": "多点经验，增长见识"
+        },
+        {
+          "text": "Maybe be of service.",
+          "translation": "也许为民服务"
+        },
+        {
+          "text": "Charlie didn't want to go to Vegas or Fort Lauderdale, which is what I would do. ",
+          "translation": "查理不想跟我一样去吃喝玩乐"
+        },
+        {
+          "text": "He didn't go to Paris or Amsterdam, which sounds fun. ",
+          "translation": "他没去巴黎或阿姆斯特丹 虽然听来挺好玩的"
+        },
+        {
+          "text": "He decided to spend his summer building sustainable housing for the poor. ",
+          "translation": "他决定在暑假帮穷人盖房子"
+        },
+        {
+          "text": "Guess where. Sokovia. ",
+          "translation": "地点呢？苏科维亚"
+        },
+        {
+          "text": "He wanted to make a difference, I suppose.",
+          "translation": "他想改变这世界"
+        },
+        {
+          "text": "We won't know because we dropped a building on him while we were kicking ass. ",
+          "translation": "结果我们在打击坏蛋时 把一栋大楼砸在他身上"
+        },
+        {
+          "text": "There's no decision-making process here. ",
+          "translation": "我们不必做什么决定"
+        },
+        {
+          "text": "We need to be put in check! ",
+          "translation": "我们必须受到监督"
+        },
+        {
+          "text": "Whatever form that takes, I'm game. ",
+          "translation": "不管用什么方式，我都同意"
+        },
+        {
+          "text": "If we can't accept limitations, if we're boundary-less... ",
+          "translation": "如果我们无法接受限制，毫无分寸"
+        },
+        {
+          "text": "we're no better than the bad guys.",
+          "translation": "那就跟坏蛋没两样"
+        },
+        {
+          "text": "Tony, someone dies on your watch, you don't give up. ",
+          "translation": "东尼，就算有人因你而死 你也不能放弃"
+        },
+        {
+          "text": "Who said we're giving up? ",
+          "translation": "谁说要放弃？"
+        },
+        {
+          "text": "We are if we're not taking responsibility for our actions. ",
+          "translation": "我们无法决定自己的行动 就等于放弃"
+        },
+        {
+          "text": "This document just shifts the blame. ",
+          "translation": "这项协定是把责任往外推"
+        },
+        {
+          "text": "I'm sorry, Steve. ",
+          "translation": "抱歉，史帝夫"
+        },
+        {
+          "text": "That is dangerously arrogant. ",
+          "translation": "这种说法太傲慢了"
+        },
+        {
+          "text": "This is the United Nations we're talking about.",
+          "translation": "现在出面的是联合国"
+        },
+        {
+          "text": "It's not the World Security Council, it's not S.H.I.E.L.D., it's not HYDRA. ",
+          "translation": "不是世界安理会，不是神盾局 也不是九头蛇集团"
+        },
+        {
+          "text": "No, but it's run by people with agendas, and agendas change. ",
+          "translation": "但那些人各有盘算，变数很大"
+        },
+        {
+          "text": "That's good. That's why I'm here. ",
+          "translation": "那是好事，所以我才在这里"
+        },
+        {
+          "text": "When I realized what my weapons ",
+          "translation": "当我发觉我的武器"
+        },
+        {
+          "text": "were capable of in the wrong hands... ",
+          "translation": "落入歹徒手中会有什么下场"
+        },
+        {
+          "text": "I shut it down and stopped manufacturing.",
+          "translation": "我就停止生产"
+        },
+        {
+          "text": "Tony, you chose to do that. ",
+          "translation": "东尼，是你选择停止的"
+        },
+        {
+          "text": "If we sign this, we surrender our right to choose. ",
+          "translation": "如果我们签署 就是放弃选择的权利"
+        },
+        {
+          "text": "What if this panel sends us somewhere we don't think we should go? ",
+          "translation": "要是专家小组 派我们去不该去的地方呢"
+        },
+        {
+          "text": "What if there is somewhere we need to go and they don't let us? ",
+          "translation": "要是他们阻止我们 执行重要任务呢？"
+        },
+        {
+          "text": "We may not be perfect, but the safest hands are still our own.",
+          "translation": "我们并不完美 但我们才是最能掌控自己力量的人"
+        },
+        {
+          "text": "If we don't do this now, it's gonna be done to us later. ",
+          "translation": "如果现在不签 我们迟早也会被迫接受"
+        },
+        {
+          "text": "That's the fact. That won't be pretty. ",
+          "translation": "这是现实，到时候会很难看"
+        },
+        {
+          "text": "You're saying they'll come for me. ",
+          "translation": "你是说他们会怪到我头上"
+        },
+        {
+          "text": "We would protect you. ",
+          "translation": "我们会保护妳"
+        },
+        {
+          "text": "Maybe Tony's right. ",
+          "translation": "或许东尼说得对"
+        },
+        {
+          "text": "If we have one hand on the wheel, we can still steer. If we take it off...",
+          "translation": "如果留在体制内，还有自主空间 要是完全独立…"
+        },
+        {
+          "text": "Aren't you the same woman who told the government to kiss her ass a few years ago? ",
+          "translation": "几年前叫政府去吃屎的不是妳吗？"
+        },
+        {
+          "text": "I'm just reading the terrain. ",
+          "translation": "我是就事论事"
+        },
+        {
+          "text": "We have made some very public mistakes. ",
+          "translation": "我们犯了一些人尽皆知的错误"
+        },
+        {
+          "text": "We need to win their trust back. ",
+          "translation": "需要赢回大众的信任"
+        },
+        {
+          "text": "Focus up. I'm sorry. Did I just mishear you... ",
+          "translation": "我恍神了，是我听错"
+        },
+        {
+          "text": "or did you agree with me? I want to take it back now.",
+          "translation": "还是妳同意我的看法？ 那我收回刚刚的话"
+        },
+        {
+          "text": "No, you can't retract it. ",
+          "translation": "妳不能收回"
+        },
+        {
+          "text": "Thank you. Unprecedented. Okay. Case closed. I win. ",
+          "translation": "谢谢，破天荒第一次 好，结案，我赢了 （她在睡梦中走了）"
+        },
+        {
+          "text": "I have to go. ",
+          "translation": "我该走了"
+        },
+        {
+          "text": "And now, I would like to invite Sharon Carter to come up and say a few words. ",
+          "translation": "现在请雪伦卡特上来说几句话"
+        },
+        {
+          "text": "Margaret Carter was known to most as a founder of S.H.I.E.L.D... ",
+          "translation": "多数人都知道玛格莉特卡特 是神盾局的创办人"
+        },
+        {
+          "text": "but I just knew her as Aunt Peggy.",
+          "translation": "在我眼中她就是佩姬姑妈"
+        },
+        {
+          "text": "She had a photograph in her office. ",
+          "translation": "她办公室里有张照片"
+        },
+        {
+          "text": "Aunt Peggy standing next to JFK. ",
+          "translation": "佩姬姑妈站在甘迺迪总统身旁"
+        },
+        {
+          "text": "As a kid, that was pretty cool. ",
+          "translation": "小时候我觉得很神气"
+        },
+        {
+          "text": "But it was a lot to live up to. ",
+          "translation": "但要达到她的成就并不容易"
+        },
+        {
+          "text": "Which is why I never told anyone we were related. ",
+          "translation": "所以我从不说我们是亲戚"
+        },
+        {
+          "text": "I asked her once how she managed to master diplomacy and espionage...",
+          "translation": "我问过她 在这种没人乐见女性成功的时代"
+        },
+        {
+          "text": "in a time when no one wanted to see a woman succeed at either. ",
+          "translation": "她如何同时驾驭外交与特务工作"
+        },
+        {
+          "text": "She said, compromise where you can. ",
+          "translation": "她说必要时就得妥协"
+        },
+        {
+          "text": "But where you can't, don't. ",
+          "translation": "否则便坚定立场"
+        },
+        {
+          "text": "Even if everyone is telling you that something wrong is something right. ",
+          "translation": "即使大家都颠倒是非"
+        },
+        {
+          "text": "Even if the whole world is telling you to move... ",
+          "translation": "即使全世界都想要左右你的方向"
+        },
+        {
+          "text": "it is your duty to plant yourself like a tree...",
+          "translation": "但是站稳脚步是你自己的责任"
+        },
+        {
+          "text": "look them in the eye and say \"No, you move.\" ",
+          "translation": "看着他们的眼睛说，不要插手"
+        },
+        {
+          "text": "When I came out of the ice, I thought everyone I had known was gone. ",
+          "translation": "当初我解冻时 以为我认识的人都死了"
+        },
+        {
+          "text": "Then I found out she was alive. ",
+          "translation": "后来我发现她还活着"
+        },
+        {
+          "text": "I was just lucky to have her. ",
+          "translation": "拥有她是我的福气"
+        },
+        {
+          "text": "She had you back, too. ",
+          "translation": "她也很有福气"
+        },
+        {
+          "text": "Who else signed? ",
+          "translation": "还有谁同意？"
+        },
+        {
+          "text": "Tony, Rhodey, Vision. ",
+          "translation": "东尼，罗德，幻视"
+        },
+        {
+          "text": "Clint? ",
+          "translation": "克林特呢？"
+        },
+        {
+          "text": "Says he's retired. ",
+          "translation": "他说他想退休"
+        },
+        {
+          "text": "Wanda? TBD.",
+          "translation": "-汪达呢？ -还没决定"
+        },
+        {
+          "text": "I'm off to Vienna for the signing of the Accords. ",
+          "translation": "我要去维也纳签协定"
+        },
+        {
+          "text": "There's plenty of room on the jet. ",
+          "translation": "飞机上空位很多"
+        },
+        {
+          "text": "Just because it's the path of least resistance... ",
+          "translation": "阻碍最少的路"
+        },
+        {
+          "text": "doesn't mean it's the wrong path. ",
+          "translation": "不见得就是歧途"
+        },
+        {
+          "text": "Staying together is more important than how we stay together. ",
+          "translation": "团结本身比如何团结更重要"
+        },
+        {
+          "text": "What are we giving up to do it? ",
+          "translation": "我们得放弃什么？"
+        },
+        {
+          "text": "I'm sorry, Nat. ",
+          "translation": "对不起，娜塔莎"
+        },
+        {
+          "text": "I can't sign it.",
+          "translation": "我不能签"
+        },
+        {
+          "text": "I know. ",
+          "translation": "我知道"
+        },
+        {
+          "text": "Then what are you doing here? ",
+          "translation": "那妳来做什么？"
+        },
+        {
+          "text": "I didn't want you to be alone. ",
+          "translation": "我不希望你孤单一人"
+        },
+        {
+          "text": "Come here. ",
+          "translation": "过来"
+        },
+        {
+          "text": "At a special United Nations conference... ",
+          "translation": "在联合国的特别大会上"
+        },
+        {
+          "text": "117 countries have come together to ratify the Sokovia Accords. ",
+          "translation": "117国共同签署苏科维亚协定"
+        },
+        {
+          "text": "Excuse me, Ms. Romanoff? Yes? These need your signature. ",
+          "translation": "-罗曼诺夫小姐？ -是 这需要您的签名"
+        },
+        {
+          "text": "Thank you. Thanks.",
+          "translation": "-谢谢 -谢谢"
+        },
+        {
+          "text": "I suppose neither of us is used to the spotlight. ",
+          "translation": "我们都不太习惯成为焦点"
+        },
+        {
+          "text": "Oh, well, it's not always so flattering. ",
+          "translation": "受人注目不见得是好事"
+        },
+        {
+          "text": "You seem to be doing all right so far. ",
+          "translation": "目前妳似乎应付得很好"
+        },
+        {
+          "text": "Considering your last trip to Capitol Hill... ",
+          "translation": "鉴于妳上次到国会山庄的经验…"
+        },
+        {
+          "text": "I wouldn't think you'd be particularly comfortable in this company. ",
+          "translation": "我想妳在这种场合不会太自在"
+        },
+        {
+          "text": "Well, I'm not.",
+          "translation": "没错"
+        },
+        {
+          "text": "And that alone makes me glad you are here, Ms. Romanoff. ",
+          "translation": "那我很高兴妳出现，罗曼诺夫小姐"
+        },
+        {
+          "text": "Why? You don't approve of all this? ",
+          "translation": "怎么说，你不赞成这件事吗？"
+        },
+        {
+          "text": "The Accords, yes. The politics, not really. ",
+          "translation": "我赞成这协定 但不认同这些政治把戏"
+        },
+        {
+          "text": "Two people in a room can get more done than a hundred. ",
+          "translation": "太多人参与反而碍事"
+        },
+        {
+          "text": "Unless you need to move a piano. ",
+          "translation": "除非是要搬钢琴"
+        },
+        {
+          "text": "Ms. Romanoff. King T'Chaka.",
+          "translation": "-罗曼诺夫小姐 -提恰卡国王"
+        },
+        {
+          "text": "Please, allow me to apologize for what happened in Nigeria. ",
+          "translation": "我对奈及利亚的事深感抱歉"
+        },
+        {
+          "text": "Thank you. ",
+          "translation": "谢谢"
+        },
+        {
+          "text": "Thank you for agreeing to all of this. ",
+          "translation": "谢谢妳支持这一切"
+        },
+        {
+          "text": "I'm sad to hear that Captain Rogers will not be joining us today. ",
+          "translation": "很遗憾罗杰斯队长今天不会出席"
+        },
+        {
+          "text": "Yes, so am I. ",
+          "translation": "我也很遗憾"
+        },
+        {
+          "text": "If everyone could please be seated. This assembly is now in session. ",
+          "translation": "请各位就座，大会即将开始"
+        },
+        {
+          "text": "That is the future calling.",
+          "translation": "未来在呼唤我们了"
+        },
+        {
+          "text": "Such a pleasure. ",
+          "translation": "幸会"
+        },
+        {
+          "text": "Thank you. ",
+          "translation": "谢谢"
+        },
+        {
+          "text": "For a man who disapproves of diplomacy, you're getting quite good at it. ",
+          "translation": "对于不赞同外交的人来说 你表现得相当好"
+        },
+        {
+          "text": "I'm happy, Father. ",
+          "translation": "我很乐意，父亲"
+        },
+        {
+          "text": "Thank you. ",
+          "translation": "谢谢"
+        },
+        {
+          "text": "Thank you. ",
+          "translation": "谢谢"
+        },
+        {
+          "text": "When stolen Wakandan vibranium ",
+          "translation": "当瓦干达失窃的泛合金"
+        },
+        {
+          "text": "was used to make a terrible weapon... ",
+          "translation": "被用来制造恐怖武器"
+        },
+        {
+          "text": "we in Wakanda were forced to question our legacy.",
+          "translation": "我们瓦干达人 开始质疑自己的历史资产"
+        },
+        {
+          "text": "Those men and women killed in Nigeria... ",
+          "translation": "在奈及利亚丧生的那些人"
+        },
+        {
+          "text": "were part of a goodwill mission from a country too long in the shadows. ",
+          "translation": "是一个温和小国的善良国民"
+        },
+        {
+          "text": "We will not, however, let misfortune drive us back. ",
+          "translation": "然而我们不会因为厄运就退缩"
+        },
+        {
+          "text": "We will fight to improve the world we wish to join. ",
+          "translation": "反而会更努力改善这个世界"
+        },
+        {
+          "text": "I am grateful to the Avengers for supporting this initiative.",
+          "translation": "我很感激复仇者联盟支持这项提案"
+        },
+        {
+          "text": "Wakanda is proud to extend its hand in peace. ",
+          "translation": "瓦干达很骄傲能伸出和平之手"
+        },
+        {
+          "text": "Everybody get down! ",
+          "translation": "大家趴下！"
+        },
+        {
+          "text": "My mom tried to talk me out of enlisting... ",
+          "translation": "我妈试著劝我退出"
+        },
+        {
+          "text": "but, um, not Aunt Peggy. ",
+          "translation": "但佩姬姑妈没有"
+        },
+        {
+          "text": "She bought me my first thigh holster. ",
+          "translation": "她还送我一副大腿枪套"
+        },
+        {
+          "text": "Very practical. ",
+          "translation": "真实用"
+        },
+        {
+          "text": "And stylish. ",
+          "translation": "也很时尚"
+        },
+        {
+          "text": "CIA has you stationed over here now? ",
+          "translation": "中情局现在把妳派驻在这里？"
+        },
+        {
+          "text": "Berlin. Joint Terrorism Task Force. ",
+          "translation": "在柏林，联合反恐特遣队"
+        },
+        {
+          "text": "Right. Right. Sounds fun.",
+          "translation": "是，听起来很有趣"
+        },
+        {
+          "text": "I know, right? ",
+          "translation": "就是说啊"
+        },
+        {
+          "text": "I've been meaning to ask you. ",
+          "translation": "我一直想问妳"
+        },
+        {
+          "text": "When you were spying on me from across the hall... You mean when I was doing my job. ",
+          "translation": "当初妳在公寓对面监视我的时候… 你是说我在执行任务时"
+        },
+        {
+          "text": "Did Peggy know? ",
+          "translation": "佩姬知道吗？"
+        },
+        {
+          "text": "She kept so many secrets. ",
+          "translation": "她保守著好多秘密"
+        },
+        {
+          "text": "I didn't want her to have one from you. ",
+          "translation": "我不要她知道你的秘密"
+        },
+        {
+          "text": "Thanks for walking me back. ",
+          "translation": "谢谢你陪我走回来"
+        },
+        {
+          "text": "Sure. ",
+          "translation": "不客气"
+        },
+        {
+          "text": "Steve. ",
+          "translation": "史帝夫"
+        },
+        {
+          "text": "There's something you gotta see.",
+          "translation": "有样东西你得看看"
+        },
+        {
+          "text": "A bomb hidden in a news van... ",
+          "translation": "藏在新闻采访车上的炸弹"
+        },
+        {
+          "text": "Who's coordinating? ",
+          "translation": "谁负责调查？"
+        },
+        {
+          "text": "ripped through the UN building in Vienna. ",
+          "translation": "炸毁维也纳的联合国大楼"
+        },
+        {
+          "text": "Good. They're solid. Forensics? ",
+          "translation": "他们很可靠，鉴识组呢？"
+        },
+        {
+          "text": "More than 70 people have been injured. ",
+          "translation": "超过70人受伤"
+        },
+        {
+          "text": "At least 12 are dead, including Wakanda's King T'Chaka. ",
+          "translation": "至少12人死亡 包括瓦干达国王提恰卡"
+        },
+        {
+          "text": "Officials have released a video of a suspect...",
+          "translation": "官方公布嫌犯影片"
+        },
+        {
+          "text": "who they have identified as James Buchanan Barnes... ",
+          "translation": "他们确认他是詹姆斯巴奇巴恩斯"
+        },
+        {
+          "text": "the Winter Soldier. ",
+          "translation": "酷寒战士"
+        },
+        {
+          "text": "The infamous HYDRA agent... ",
+          "translation": "这位恶名昭彰的九头蛇探员"
+        },
+        {
+          "text": "linked to numerous acts of terrorism and political assassinations. ",
+          "translation": "涉及多起恐怖行动与政治谋杀案"
+        },
+        {
+          "text": "I have to go to work. ",
+          "translation": "我该上工了"
+        },
+        {
+          "text": "Call MI6, see if we can get Micro Forensics to hurry this up.",
+          "translation": "联络军情六局 取到鉴识结果以加速调查"
+        },
+        {
+          "text": "We need the whole team here in two hours or it's not worth it. ",
+          "translation": "两小时内得全员到齐 否则就没意义了"
+        },
+        {
+          "text": "I'm very sorry. ",
+          "translation": "我很遗憾"
+        },
+        {
+          "text": "In my culture... ",
+          "translation": "在我的文化中"
+        },
+        {
+          "text": "death is not the end. ",
+          "translation": "死亡不是终点"
+        },
+        {
+          "text": "It's more of a stepping-off point. ",
+          "translation": "更像是出发点"
+        },
+        {
+          "text": "You reach out with both hands... ",
+          "translation": "只要伸出双手"
+        },
+        {
+          "text": "and Bast and Sekhmet, they lead you into the green veldt... ",
+          "translation": "猫神与战争女神 会带你进入绿色草原"
+        },
+        {
+          "text": "where you can run forever. ",
+          "translation": "你可以尽情奔跑"
+        },
+        {
+          "text": "That sounds very peaceful.",
+          "translation": "听起来非常祥和"
+        },
+        {
+          "text": "My father thought so. ",
+          "translation": "家父也这么认为"
+        },
+        {
+          "text": "I am not my father. ",
+          "translation": "但我不是我父亲"
+        },
+        {
+          "text": "T'Challa... ",
+          "translation": "帝查拉"
+        },
+        {
+          "text": "Task Force will decide who brings in Barnes. ",
+          "translation": "反恐特遣队会决定谁去逮捕巴恩斯"
+        },
+        {
+          "text": "Don't bother, Ms. Romanoff. ",
+          "translation": "不必了，罗曼诺夫小姐"
+        },
+        {
+          "text": "I'll kill him myself. ",
+          "translation": "我会亲手杀了他"
+        },
+        {
+          "text": "Yeah? ",
+          "translation": "喂？"
+        },
+        {
+          "text": "You all right? ",
+          "translation": "妳还好吗？"
+        },
+        {
+          "text": "Uh, yeah, thanks. I got lucky. ",
+          "translation": "还好，谢谢，我很幸运"
+        },
+        {
+          "text": "I know how much Barnes means to you. I really do. ",
+          "translation": "我明白巴恩斯对你来说有多重要"
+        },
+        {
+          "text": "Stay home. You'll only make this worse.",
+          "translation": "拜托你别插手，你只会越搞越糟"
+        },
+        {
+          "text": "For all of us. ",
+          "translation": "为了大家好"
+        },
+        {
+          "text": "Please. ",
+          "translation": "求求你"
+        },
+        {
+          "text": "Are you saying you'll arrest me? ",
+          "translation": "妳是说妳会逮捕我吗？"
+        },
+        {
+          "text": "No. ",
+          "translation": "不"
+        },
+        {
+          "text": "Someone will. ",
+          "translation": "别人会"
+        },
+        {
+          "text": "If you interfere. That's how it works now. ",
+          "translation": "你如果插手，就会变成那种局面"
+        },
+        {
+          "text": "If he's this far gone, Nat, ",
+          "translation": "如果他那么罪不可赦"
+        },
+        {
+          "text": "I should be the one to bring him in. ",
+          "translation": "更应该由我来逮捕他"
+        },
+        {
+          "text": "Why? ",
+          "translation": "为什么？"
+        },
+        {
+          "text": "Because I'm the one least likely to die trying. ",
+          "translation": "我最不可能死在他手下"
+        },
+        {
+          "text": "Shit. ",
+          "translation": "惨了"
+        },
+        {
+          "text": "She tell you to stay out of it?",
+          "translation": "她叫妳别插手？"
+        },
+        {
+          "text": "Might have a point. ",
+          "translation": "说不定有道理"
+        },
+        {
+          "text": "He'd do it for me. ",
+          "translation": "他也会为我这么做"
+        },
+        {
+          "text": "1945, maybe. ",
+          "translation": "在1945年是有可能"
+        },
+        {
+          "text": "I just want to make sure we consider all our options. ",
+          "translation": "我只想确定我们考虑过所有选项了"
+        },
+        {
+          "text": "The people that shoot at you usually wind up shooting at me. ",
+          "translation": "对你开枪的人 通常也会把我当枪靶"
+        },
+        {
+          "text": "Tips have been pouring in since that footage went public. ",
+          "translation": "影片公开后，情报暴增"
+        },
+        {
+          "text": "Everybody thinks the Winter Soldier goes to their gym. ",
+          "translation": "每个人都认为自己看见酷寒战士"
+        },
+        {
+          "text": "Most of it's noise.",
+          "translation": "大多数都乱报一通"
+        },
+        {
+          "text": "Except for this. ",
+          "translation": "除了这个"
+        },
+        {
+          "text": "My boss expects a briefing, pretty much now... ",
+          "translation": "我老板要我尽快向他报告"
+        },
+        {
+          "text": "so that's all the head start you're gonna get. ",
+          "translation": "目前只能给你这个"
+        },
+        {
+          "text": "Thank you. ",
+          "translation": "谢谢"
+        },
+        {
+          "text": "You're gonna have to hurry. ",
+          "translation": "动作要快"
+        },
+        {
+          "text": "We have orders to shoot on sight. ",
+          "translation": "我们奉命格杀勿论"
+        },
+        {
+          "text": "Homecoming ",
+          "translation": "返乡"
+        },
+        {
+          "text": "One ",
+          "translation": "一"
+        },
+        {
+          "text": "One ",
+          "translation": "一"
+        },
+        {
+          "text": "Freight car ",
+          "translation": "货车"
+        },
+        {
+          "text": "I have your breakfast. ",
+          "translation": "我送早餐来了"
+        },
+        {
+          "text": "I could smell it before I opened the door.",
+          "translation": "还没开门就闻到了"
+        },
+        {
+          "text": "Side of bacon and black coffee. ",
+          "translation": "培根和黑咖啡"
+        },
+        {
+          "text": "Again. ",
+          "translation": "老样子"
+        },
+        {
+          "text": "I can make you something different, if you like. ",
+          "translation": "我可以帮你变换菜色"
+        },
+        {
+          "text": "This is wonderful... ",
+          "translation": "这样就很棒了"
+        },
+        {
+          "text": "I will just put this on your... ",
+          "translation": "我帮你放在…"
+        },
+        {
+          "text": "It's okay, I can manage! ",
+          "translation": "没关系，我自己来"
+        },
+        {
+          "text": "Heads up, Cap. ",
+          "translation": "注意，队长"
+        },
+        {
+          "text": "German Special Forces, approaching from the south. ",
+          "translation": "德国特战部队从南边靠近"
+        },
+        {
+          "text": "Understood. ",
+          "translation": "了解"
+        },
+        {
+          "text": "Do you know me? ",
+          "translation": "认得我吗？"
+        },
+        {
+          "text": "You're Steve.",
+          "translation": "你是史帝夫"
+        },
+        {
+          "text": "I read about you in a museum. ",
+          "translation": "我在博物馆看过你的资料"
+        },
+        {
+          "text": "They've set the perimeter. ",
+          "translation": "他们已经将这里团团包围"
+        },
+        {
+          "text": "I know you're nervous, and you have plenty of reason to be. ",
+          "translation": "我知道你很紧张，这是人之常情"
+        },
+        {
+          "text": "But you're lying. ",
+          "translation": "不过你说谎"
+        },
+        {
+          "text": "I wasn't in Vienna. I don't do that anymore. ",
+          "translation": "我当时不在维也纳 也不干那种事了"
+        },
+        {
+          "text": "They're entering the building. ",
+          "translation": "他们马上会进入这栋大楼"
+        },
+        {
+          "text": "Well, the people who think you did are coming here now.",
+          "translation": "认为你是凶手的人很快就会到"
+        },
+        {
+          "text": "And they're not planning on taking you alive. ",
+          "translation": "他们不打算留你活口"
+        },
+        {
+          "text": "That's smart. ",
+          "translation": "真聪明"
+        },
+        {
+          "text": "Good strategy. ",
+          "translation": "高招"
+        },
+        {
+          "text": "They're on the roof. I'm compromised. ",
+          "translation": "他们在屋顶，我快顶不住了"
+        },
+        {
+          "text": "This doesn't have to end in a fight, Buck. ",
+          "translation": "我们不必拳脚相向，巴奇"
+        },
+        {
+          "text": "It always ends in a fight. Five seconds. ",
+          "translation": "-最终总是难免一战 -五秒钟"
+        },
+        {
+          "text": "You pulled me from the river. ",
+          "translation": "你把我从河里救起来"
+        },
+        {
+          "text": "Why? ",
+          "translation": "为什么？"
+        },
+        {
+          "text": "I don't know. Three seconds. ",
+          "translation": "-我不知道 -三秒钟"
+        },
+        {
+          "text": "Yes, you do. ",
+          "translation": "你知道"
+        },
+        {
+          "text": "Breach! Breach! Breach!",
+          "translation": "他们展开攻击了…"
+        },
+        {
+          "text": "Buck, stop! ",
+          "translation": "巴奇，站住"
+        },
+        {
+          "text": "You're gonna kill someone. ",
+          "translation": "你会杀死人的"
+        },
+        {
+          "text": "I'm not gonna kill anyone. ",
+          "translation": "我不会杀任何人"
+        },
+        {
+          "text": "Suspect has broken containment! ",
+          "translation": "嫌犯突破封锁"
+        },
+        {
+          "text": "...he's headed down the east stairwell! ",
+          "translation": "从东侧楼梯下楼"
+        },
+        {
+          "text": "Come on, man. ",
+          "translation": "快走啊"
+        },
+        {
+          "text": "Ahhh! ",
+          "translation": "啊！"
+        },
+        {
+          "text": "Sam, southwest rooftop. ",
+          "translation": "山姆，我在西南侧屋顶"
+        },
+        {
+          "text": "Who the hell's the other guy? ",
+          "translation": "另一个人是谁？"
+        },
+        {
+          "text": "About to find out. ",
+          "translation": "我马上就会知道了"
+        },
+        {
+          "text": "Sam. Got him. ",
+          "translation": "-山姆 -交给我"
+        },
+        {
+          "text": "Stand down!",
+          "translation": "投降吧"
+        },
+        {
+          "text": "Stand down! ",
+          "translation": "投降吧"
+        },
+        {
+          "text": "Sam, I can't shake this guy. ",
+          "translation": "山姆，我甩不掉这家伙"
+        },
+        {
+          "text": "Right behind you. ",
+          "translation": "我在你后面"
+        },
+        {
+          "text": "Stand down, now. ",
+          "translation": "马上投降"
+        },
+        {
+          "text": "Congratulations, Cap. ",
+          "translation": "恭喜你，队长"
+        },
+        {
+          "text": "You're a criminal. ",
+          "translation": "你成了罪犯"
+        },
+        {
+          "text": "Your Highness. ",
+          "translation": "殿下"
+        },
+        {
+          "text": "\"A pinch of paprika.\" ",
+          "translation": "少许辣椒粉"
+        },
+        {
+          "text": "A pinch. ",
+          "translation": "少许"
+        },
+        {
+          "text": "Is that paprikash? ",
+          "translation": "那是辣椒粉吗？"
+        },
+        {
+          "text": "I thought it might lift your spirits. ",
+          "translation": "我觉得它能提振妳的精神"
+        },
+        {
+          "text": "Spirits lifted.",
+          "translation": "精神果然好多了"
+        },
+        {
+          "text": "In my defense, I haven't actually ever eaten anything before, so... ",
+          "translation": "我得承认，我没吃过任何食物"
+        },
+        {
+          "text": "May I? ",
+          "translation": "让我来"
+        },
+        {
+          "text": "Please. ",
+          "translation": "请"
+        },
+        {
+          "text": "Wanda? Hmm. ",
+          "translation": "汪达？"
+        },
+        {
+          "text": "No one dislikes you, Wanda. ",
+          "translation": "没人不喜欢妳，汪达"
+        },
+        {
+          "text": "Thanks. ",
+          "translation": "谢谢"
+        },
+        {
+          "text": "Oh, you're welcome. ",
+          "translation": "不客气"
+        },
+        {
+          "text": "No, it's a involuntary response in their amygdala. ",
+          "translation": "那是杏仁核的不自主反应"
+        },
+        {
+          "text": "They can't help but be afraid of you. ",
+          "translation": "他们忍不住会怕妳"
+        },
+        {
+          "text": "Are you? ",
+          "translation": "你怕我吗？"
+        },
+        {
+          "text": "My amygdala is synthetic, so...",
+          "translation": "我的杏仁核是人造的，所以…"
+        },
+        {
+          "text": "I used to think of myself one way. ",
+          "translation": "我以前不是这样子"
+        },
+        {
+          "text": "But after this... ",
+          "translation": "但获得这种能力之后"
+        },
+        {
+          "text": "I am something else. ",
+          "translation": "整个人都变了"
+        },
+        {
+          "text": "I'm still me, I think, but... ",
+          "translation": "我还是我，可是…"
+        },
+        {
+          "text": "that's not what everyone else sees. ",
+          "translation": "别人却不这么想"
+        },
+        {
+          "text": "Do you know, I don't know what this is? ",
+          "translation": "我不知道这是什么东西"
+        },
+        {
+          "text": "Not really. ",
+          "translation": "不太清楚"
+        },
+        {
+          "text": "I know it's not of this world... ",
+          "translation": "我知道它不是来自地球"
+        },
+        {
+          "text": "that it powered Loki's staff, gave you your abilities, but...",
+          "translation": "为洛基的权杖提供动力 给妳超能力"
+        },
+        {
+          "text": "its true nature is a mystery. ",
+          "translation": "但它真正的本质是个谜"
+        },
+        {
+          "text": "And yet, it is part of me. ",
+          "translation": "却是我身上的一部分"
+        },
+        {
+          "text": "Are you afraid of it? ",
+          "translation": "你怕它吗？"
+        },
+        {
+          "text": "I wish to understand it. ",
+          "translation": "我希望能了解它"
+        },
+        {
+          "text": "The more I do, the less it controls me. ",
+          "translation": "我越了解它，就越能不受它控制"
+        },
+        {
+          "text": "One day... who knows? ",
+          "translation": "有一天…谁晓得呢？"
+        },
+        {
+          "text": "I may even control it. ",
+          "translation": "我说不定能操控它"
+        },
+        {
+          "text": "I don't know what's in this but it is not paprika. ",
+          "translation": "我不知道这是什么，但绝非辣椒粉"
+        },
+        {
+          "text": "I'm gonna go to the store. ",
+          "translation": "我去店里买"
+        },
+        {
+          "text": "I'll be back in 20 minutes.",
+          "translation": "20分钟后回来"
+        },
+        {
+          "text": "Alternatively, we could order a pizza? ",
+          "translation": "还是我们叫披萨？"
+        },
+        {
+          "text": "Vision, are you not letting me leave? ",
+          "translation": "幻视，你不让我离开吗？"
+        },
+        {
+          "text": "It is a question of safety. ",
+          "translation": "攸关安全问题"
+        },
+        {
+          "text": "I can protect myself. ",
+          "translation": "我能保护自己"
+        },
+        {
+          "text": "Not yours. ",
+          "translation": "不是妳的安全"
+        },
+        {
+          "text": "Mr. Stark would like to avoid the possibility of another public incident. ",
+          "translation": "斯塔克先生不想再引起骚动"
+        },
+        {
+          "text": "Until the Accords are on a more secure foundation. ",
+          "translation": "直到协定的基础更稳固为止"
+        },
+        {
+          "text": "And what do you want?",
+          "translation": "你想怎么样？"
+        },
+        {
+          "text": "For people to see you... ",
+          "translation": "让大家对妳的看法"
+        },
+        {
+          "text": "as I do. ",
+          "translation": "跟我一样"
+        },
+        {
+          "text": "So, you like cats? ",
+          "translation": "你喜欢猫？"
+        },
+        {
+          "text": "Sam. What? ",
+          "translation": "-山姆 -怎样？"
+        },
+        {
+          "text": "Dude shows up dressed like a cat, you don't wanna know more? ",
+          "translation": "他穿得像只猫 你不想多了解一下吗？"
+        },
+        {
+          "text": "Your suit... it's vibranium? ",
+          "translation": "你的服装是泛合金材质吗？"
+        },
+        {
+          "text": "The Black Panther has been the protector of Wakanda for generations. ",
+          "translation": "黑豹是瓦干达的守护神"
+        },
+        {
+          "text": "A mantle, passed from warrior to warrior.",
+          "translation": "战士代代相传的象征"
+        },
+        {
+          "text": "And now, because your friend murdered my father... ",
+          "translation": "因为你朋友杀了家父"
+        },
+        {
+          "text": "I also wear the mantle of king. ",
+          "translation": "我也继承了王位"
+        },
+        {
+          "text": "So, I ask you... ",
+          "translation": "我问你…"
+        },
+        {
+          "text": "as both warrior and king... ",
+          "translation": "以战士及国王的身分"
+        },
+        {
+          "text": "how long do you think you can keep your friend safe from me? ",
+          "translation": "你能让你朋友躲我多久？"
+        },
+        {
+          "text": "What's gonna happen to him? ",
+          "translation": "你们要怎么处置他？"
+        },
+        {
+          "text": "Same thing that ought to happen to you. Psychological evaluation and extradition.",
+          "translation": "跟你一样，接受精神评估然后引渡"
+        },
+        {
+          "text": "This is Everett Ross, Deputy Task Force Commander. ",
+          "translation": "这是埃佛雷特罗斯 特遣队副指挥官"
+        },
+        {
+          "text": "What about a lawyer? ",
+          "translation": "律师呢？"
+        },
+        {
+          "text": "Lawyer. That's funny. ",
+          "translation": "律师，真搞笑"
+        },
+        {
+          "text": "See their weapons are placed in lockup. ",
+          "translation": "记得把他们的武器锁起来"
+        },
+        {
+          "text": "We'll write you a receipt. ",
+          "translation": "我们会开收据给你们"
+        },
+        {
+          "text": "I better not look out the window and see anybody flying around in that. ",
+          "translation": "别让我看到有人穿我的服装乱飞"
+        },
+        {
+          "text": "You'll be provided with an office instead of a cell.",
+          "translation": "你会有一间办公室，不是牢房"
+        },
+        {
+          "text": "Now, do me a favor, stay in it? ",
+          "translation": "麻烦乖乖待在里面"
+        },
+        {
+          "text": "I don't intend on going anywhere. ",
+          "translation": "我哪儿也不想去"
+        },
+        {
+          "text": "For the record, this is what making things worse looks like. ",
+          "translation": "你看，你插手就变这样"
+        },
+        {
+          "text": "He's alive. ",
+          "translation": "他还活着"
+        },
+        {
+          "text": "No. ",
+          "translation": "不"
+        },
+        {
+          "text": "Romania was not Accords-sanctioned. ",
+          "translation": "罗马尼亚的行动未经协定核准"
+        },
+        {
+          "text": "Colonel Rhodes is supervising cleanup.",
+          "translation": "罗德斯上校正在监督善后工作"
+        },
+        {
+          "text": "Try not to break anything while we fix this. Consequences? You bet there'll be consequences. ",
+          "translation": "在我们解决问题时别轻举妄动 后果？当然会有后果"
+        },
+        {
+          "text": "Obviously you can quote me on that, because I just said it. Anything else? ",
+          "translation": "我当然保证，我刚刚说了 还有问题吗？"
+        },
+        {
+          "text": "Thank you, sir. ",
+          "translation": "谢谢"
+        },
+        {
+          "text": "\"Consequences\"? ",
+          "translation": "后果？"
+        },
+        {
+          "text": "Secretary Ross wants you both prosecuted. ",
+          "translation": "罗斯国务卿想起诉你们两个"
+        },
+        {
+          "text": "Had to give him something.",
+          "translation": "我总得跟他谈条件"
+        },
+        {
+          "text": "I'm not getting that shield back, am I? ",
+          "translation": "我盾牌拿不回来了？"
+        },
+        {
+          "text": "Technically, it's the government's property. Wings, too. ",
+          "translation": "严格说来它是政府资产 那对翅膀也是"
+        },
+        {
+          "text": "That's cold. ",
+          "translation": "冷酷无情"
+        },
+        {
+          "text": "Warmer than jail. ",
+          "translation": "比监狱温暖"
+        },
+        {
+          "text": "Hey, you wanna see something cool? ",
+          "translation": "想看点刺激的吗？"
+        },
+        {
+          "text": "I pulled something from Dad's archives. ",
+          "translation": "从我爸收藏柜里拿的"
+        },
+        {
+          "text": "Felt timely. ",
+          "translation": "感觉时机正好"
+        },
+        {
+          "text": "FDR signed the Lend-Lease bill with these in 1941.",
+          "translation": "罗斯福总统在1941年 用这些笔签租借法案"
+        },
+        {
+          "text": "Provided support to the Allies when they needed it most. ",
+          "translation": "在同盟国最需要时提供支援"
+        },
+        {
+          "text": "Some would say it brought our country closer to war. ",
+          "translation": "有人说它让美国更接近战争"
+        },
+        {
+          "text": "See? If not for these, you wouldn't be here. ",
+          "translation": "看吧？要不是这些笔 你也不会在这"
+        },
+        {
+          "text": "I'm trying to... What do you call it? ",
+          "translation": "我试著，怎么说呢…"
+        },
+        {
+          "text": "That's an olive branch. ",
+          "translation": "递出橄榄枝"
+        },
+        {
+          "text": "Is that what you call it? ",
+          "translation": "是这么说吗？"
+        },
+        {
+          "text": "Is Pepper here? I didn't see her. ",
+          "translation": "小辣椒在吗？我没看到她"
+        },
+        {
+          "text": "We're kinda...",
+          "translation": "我们算是…"
+        },
+        {
+          "text": "Well, not kinda... Pregnant? ",
+          "translation": "-不算是… -怀孕了？"
+        },
+        {
+          "text": "No. Definitely not. ",
+          "translation": "当然不是"
+        },
+        {
+          "text": "We're taking a break. ",
+          "translation": "彼此冷静一下"
+        },
+        {
+          "text": "It's nobody's fault. ",
+          "translation": "没有谁对谁错"
+        },
+        {
+          "text": "I'm so sorry, Tony. I didn't know. ",
+          "translation": "真遗憾，我不知道"
+        },
+        {
+          "text": "A few years ago, I almost lost her, so I trashed all my suits. ",
+          "translation": "几年前我差点失去她 所以摧毁所有钢铁侠装"
+        },
+        {
+          "text": "Then, we had to mop up HYDRA... ",
+          "translation": "后来我们得除掉九头蛇集团"
+        },
+        {
+          "text": "and then Ultron. My fault. ",
+          "translation": "再来是奥创，那是我的错"
+        },
+        {
+          "text": "And then, and then, and then, I never stopped.",
+          "translation": "然后接二连三，我始终没停手"
+        },
+        {
+          "text": "Because the truth is I don't wanna stop. ",
+          "translation": "因为我根本不想停"
+        },
+        {
+          "text": "I don't wanna lose her. ",
+          "translation": "我不想失去她"
+        },
+        {
+          "text": "I thought maybe the Accords could split the difference. ",
+          "translation": "我想这协定或许是折衷方案"
+        },
+        {
+          "text": "In her defense, I'm a handful. ",
+          "translation": "站在她的立场想，我实在很难搞"
+        },
+        {
+          "text": "Yet, Dad was a pain in the ass, but he and Mom always made it work. ",
+          "translation": "我爸也很机车 但和我妈一直很速配"
+        },
+        {
+          "text": "I'm glad Howard got married. ",
+          "translation": "我很高兴霍华结婚了"
+        },
+        {
+          "text": "I only knew him when he was young and single.",
+          "translation": "我认识他时他既年轻又单身"
+        },
+        {
+          "text": "Oh, really? You two knew each other? He never mentioned that. ",
+          "translation": "是喔，你们认识？他没提过"
+        },
+        {
+          "text": "Maybe only a thousand times. ",
+          "translation": "大概只提过一千次吧"
+        },
+        {
+          "text": "God, I hated you. ",
+          "translation": "天啊，我恨你"
+        },
+        {
+          "text": "I don't mean to make things difficult. ",
+          "translation": "我无意让情况变得这么僵"
+        },
+        {
+          "text": "I know, because you're a very polite person. ",
+          "translation": "我知道，因为你温文有礼"
+        },
+        {
+          "text": "If I see a situation pointed south... ",
+          "translation": "看到情势逐渐恶化"
+        },
+        {
+          "text": "I can't ignore it. ",
+          "translation": "我无法坐视不管"
+        },
+        {
+          "text": "Sometimes I wish I could. ",
+          "translation": "有时候我真希望自己可以"
+        },
+        {
+          "text": "No, you don't.",
+          "translation": "才怪"
+        },
+        {
+          "text": "No, I don't. ",
+          "translation": "对，我非管不可"
+        },
+        {
+          "text": "Sometimes... ",
+          "translation": "有时候…"
+        },
+        {
+          "text": "Sometimes I wanna punch you in your perfect teeth. ",
+          "translation": "有时候我真想揍爆你的一口白牙"
+        },
+        {
+          "text": "But I don't wanna see you gone. ",
+          "translation": "但我不希望你不在"
+        },
+        {
+          "text": "We need you, Cap. ",
+          "translation": "我们需要你，队长"
+        },
+        {
+          "text": "So far, nothing's happened that can't be undone, if you sign. ",
+          "translation": "还不到无法挽回的地步 只要你签约"
+        },
+        {
+          "text": "We can make the last 24 hours legit. ",
+          "translation": "我们能让过去24小时变合法"
+        },
+        {
+          "text": "Barnes gets transferred to an American psych-center...",
+          "translation": "巴恩斯就能被移送到 美国精神疗养机构"
+        },
+        {
+          "text": "instead of a Wakandan prison. ",
+          "translation": "而不是瓦干达监狱"
+        },
+        {
+          "text": "I'm not saying it's impossible... ",
+          "translation": "我不是说不可行"
+        },
+        {
+          "text": "but there would have to be safeguards. ",
+          "translation": "但必须有防范机制"
+        },
+        {
+          "text": "Sure. ",
+          "translation": "那当然"
+        },
+        {
+          "text": "Once we put out the PR fire, those documents can be amended. ",
+          "translation": "只要解除公关危机 协定内容可以修订"
+        },
+        {
+          "text": "I'd file a motion to have you and Wanda reinstated... ",
+          "translation": "我提出动议，让你和汪达归队…"
+        },
+        {
+          "text": "Wanda? What about Wanda?",
+          "translation": "汪达，她怎么了？"
+        },
+        {
+          "text": "She's fine. She's confined to the compound, currently. ",
+          "translation": "她很好，目前被留在总部"
+        },
+        {
+          "text": "Vision's keeping her company. ",
+          "translation": "幻视陪著她"
+        },
+        {
+          "text": "Oh, God, Tony. ",
+          "translation": "天啊，东尼"
+        },
+        {
+          "text": "Every time I think you see things the right way... ",
+          "translation": "每次我以为你看清楚了…"
+        },
+        {
+          "text": "It's 100 acres with a lap pool. It's got a screening room. ",
+          "translation": "那里有40公顷，有泳池和电影院"
+        },
+        {
+          "text": "There's worse ways to protect people. Protection?",
+          "translation": "-这种保护措施很不错了 -保护？"
+        },
+        {
+          "text": "Is that how you see this? This is protection? It's internment, Tony. ",
+          "translation": "你觉得那叫保护？ 根本是坐牢，东尼"
+        },
+        {
+          "text": "She's not a US citizen. Oh, come on, Tony. ",
+          "translation": "-她不是美国公民 -拜托，东尼"
+        },
+        {
+          "text": "And they don't grant visas to weapons of mass destruction. ",
+          "translation": "政府不会发签证给 大规模毁灭性武器"
+        },
+        {
+          "text": "She's a kid! ",
+          "translation": "她还是个孩子"
+        },
+        {
+          "text": "Give me a break! ",
+          "translation": "饶了我吧！"
+        },
+        {
+          "text": "I'm doing what has to be done. ",
+          "translation": "情非得已"
+        },
+        {
+          "text": "To stave off something worse. ",
+          "translation": "我是为了避免事态扩大"
+        },
+        {
+          "text": "You keep telling yourself that.",
+          "translation": "你就继续这么想吧"
+        },
+        {
+          "text": "Hate to break up the set. ",
+          "translation": "我不想拆散这套笔"
+        },
+        {
+          "text": "Hello, Mr. Barnes. ",
+          "translation": "你好，巴恩斯先生"
+        },
+        {
+          "text": "I've been sent by the United Nations to evaluate you. ",
+          "translation": "联合国请我来评估你的状况"
+        },
+        {
+          "text": "Do you mind if I sit? ",
+          "translation": "介意我坐下吗？"
+        },
+        {
+          "text": "Your first name is James? ",
+          "translation": "你的名字叫詹姆斯？"
+        },
+        {
+          "text": "The receipt for your gear. ",
+          "translation": "这是你配备的保管收据"
+        },
+        {
+          "text": "\"Bird costume\"? Come on. ",
+          "translation": "鸟装？不会吧"
+        },
+        {
+          "text": "I didn't write it. ",
+          "translation": "不是我写的"
+        },
+        {
+          "text": "I'm not here to judge you. ",
+          "translation": "我不是来批判你的"
+        },
+        {
+          "text": "I just want to ask you a few questions.",
+          "translation": "我只想问你几个问题"
+        },
+        {
+          "text": "Do you know where you are, James? ",
+          "translation": "知道这是什么地方吗，詹姆斯？"
+        },
+        {
+          "text": "I can't help you if you don't talk to me, James. ",
+          "translation": "你不开口的话我无法帮你，詹姆斯"
+        },
+        {
+          "text": "My name is Bucky. ",
+          "translation": "我叫巴奇"
+        },
+        {
+          "text": "Hello? ",
+          "translation": "有人在吗？"
+        },
+        {
+          "text": "Hey! ",
+          "translation": "嘿"
+        },
+        {
+          "text": "Why would the Task Force release this photo to begin with? ",
+          "translation": "反恐特遣队何必释出这照片？"
+        },
+        {
+          "text": "Get the word out, involve as many eyes as we can? ",
+          "translation": "公开讯息，让更多人帮忙"
+        },
+        {
+          "text": "Right. It's a good way to flush a guy out of hiding.",
+          "translation": "真是把人逼出来的好办法"
+        },
+        {
+          "text": "Set off a bomb, get your picture taken. ",
+          "translation": "引爆炸弹，拍照片"
+        },
+        {
+          "text": "Get seven billion people looking for the Winter Soldier. ",
+          "translation": "发动70亿人搜寻酷寒战士"
+        },
+        {
+          "text": "You're saying someone framed him to find him? ",
+          "translation": "你是说有人为了找他而陷害他？"
+        },
+        {
+          "text": "Steve, we looked for the guy for two years and found nothing. ",
+          "translation": "史帝夫，我们找他两年一无所获"
+        },
+        {
+          "text": "We didn't bomb the UN. That turns a lot of heads.",
+          "translation": "我们没轰炸联合国 那可会大大引人注目"
+        },
+        {
+          "text": "Yeah, but that doesn't guarantee that whoever framed him would get him. It guarantees that we would. ",
+          "translation": "陷害他的人不见得能因此逮到他 却能确保我们找到他"
+        },
+        {
+          "text": "Yeah. ",
+          "translation": "是啊"
+        },
+        {
+          "text": "Tell me, Bucky. ",
+          "translation": "说说看，巴奇"
+        },
+        {
+          "text": "You've seen a great deal, haven't you? ",
+          "translation": "你见过不少惨剧，是吧？"
+        },
+        {
+          "text": "I don't wanna talk about it. ",
+          "translation": "我不想谈"
+        },
+        {
+          "text": "You fear that if you open your mouth, the horrors might never stop. ",
+          "translation": "你担心一旦开口 恐怖的梦魇将挥之不去"
+        },
+        {
+          "text": "Don't worry.",
+          "translation": "别担心"
+        },
+        {
+          "text": "We only have to talk about one. ",
+          "translation": "我们只要谈一件事就好"
+        },
+        {
+          "text": "Come on, guys, get me eyes on Barnes. ",
+          "translation": "快恢复巴恩斯的监视画面"
+        },
+        {
+          "text": "Friday, get me a source on that outage. ",
+          "translation": "星期五，查出停电的来源"
+        },
+        {
+          "text": "Sub-level five, East Wing. ",
+          "translation": "地下五楼，东翼"
+        },
+        {
+          "text": "What the hell is this? ",
+          "translation": "这是什么状况？"
+        },
+        {
+          "text": "Why don't we discuss your home? ",
+          "translation": "来聊聊你家乡吧"
+        },
+        {
+          "text": "Not Romania. Certainly not Brooklyn, no. ",
+          "translation": "不是罗马尼亚，更不是布鲁克林"
+        },
+        {
+          "text": "I mean your real home. ",
+          "translation": "我是指你真正的家乡"
+        },
+        {
+          "text": "Longing No. Rusted ",
+          "translation": "期盼 不 生锈"
+        },
+        {
+          "text": "Stop. ",
+          "translation": "停"
+        },
+        {
+          "text": "Seventeen ",
+          "translation": "十七"
+        },
+        {
+          "text": "Stop.",
+          "translation": "快停止"
+        },
+        {
+          "text": "Daybreak ",
+          "translation": "破晓"
+        },
+        {
+          "text": "Furnace ",
+          "translation": "熔炉"
+        },
+        {
+          "text": "Nine ",
+          "translation": "九"
+        },
+        {
+          "text": "Benign ",
+          "translation": "仁慈"
+        },
+        {
+          "text": "Homecoming One ",
+          "translation": "返乡 一"
+        },
+        {
+          "text": "Freight car ",
+          "translation": "货车"
+        },
+        {
+          "text": "Soldier? ",
+          "translation": "战士？"
+        },
+        {
+          "text": "Ready to comply. ",
+          "translation": "准备执行指令"
+        },
+        {
+          "text": "Mission report. December 16, 1991. ",
+          "translation": "任务报告，1991年12月16日"
+        },
+        {
+          "text": "Help me. ",
+          "translation": "救救我"
+        },
+        {
+          "text": "Help. ",
+          "translation": "救命"
+        },
+        {
+          "text": "Get up.",
+          "translation": "起来"
+        },
+        {
+          "text": "Who are you? What do you want? ",
+          "translation": "你是谁？你想干嘛？"
+        },
+        {
+          "text": "To see an empire fall. ",
+          "translation": "见证一个帝国殒落"
+        },
+        {
+          "text": "Hey. ",
+          "translation": "嘿"
+        },
+        {
+          "text": "Evac all civilians. ",
+          "translation": "撤离所有平民"
+        },
+        {
+          "text": "Get me a perimeter around the building, and gunships in the air. ",
+          "translation": "大楼周围戒备，出动武装直升机"
+        },
+        {
+          "text": "Please tell me you brought a suit. ",
+          "translation": "你最好带了那套服装"
+        },
+        {
+          "text": "Sure did. It's a lovely Tom Ford, three-piece, two-button. ",
+          "translation": "当然，高级名牌，三件式双扣西装"
+        },
+        {
+          "text": "I'm an active-duty non-combatant. ",
+          "translation": "我今天可没有收到战斗指示"
+        },
+        {
+          "text": "Follow me.",
+          "translation": "跟我来"
+        },
+        {
+          "text": "We're in position. ",
+          "translation": "我们就位了"
+        },
+        {
+          "text": "You could at least recognize me. ",
+          "translation": "你至少该认得我"
+        },
+        {
+          "text": "Damn it. ",
+          "translation": "可恶"
+        },
+        {
+          "text": "He asked me again if you were going to be there. ",
+          "translation": "他又问我你会不会到"
+        },
+        {
+          "text": "I said I wasn't sure. ",
+          "translation": "我说我不确定"
+        },
+        {
+          "text": "You should have seen his little face. Just try, okay? ",
+          "translation": "你该看看他的小脸，尽量赶过来吧"
+        },
+        {
+          "text": "I'm going to bed. ",
+          "translation": "我要睡了"
+        },
+        {
+          "text": "I love you. ",
+          "translation": "我爱你"
+        },
+        {
+          "text": "James Barnes the suspect in the UN Vienna bombing... ",
+          "translation": "维也纳联合国爆炸案嫌犯 詹姆斯巴恩斯"
+        },
+        {
+          "text": "...escaped custody today.",
+          "translation": "今天脱逃"
+        },
+        {
+          "text": "...also missing Avenger Captain Steve Rogers... ",
+          "translation": "复仇者联盟史帝夫罗杰斯 和山姆威尔逊"
+        },
+        {
+          "text": "and Sam Wilson. ",
+          "translation": "也不见踪影"
+        },
+        {
+          "text": "Hey, Cap! ",
+          "translation": "队长"
+        },
+        {
+          "text": "Steve. ",
+          "translation": "史帝夫"
+        },
+        {
+          "text": "Which Bucky am I talking to? ",
+          "translation": "你是哪个巴奇？"
+        },
+        {
+          "text": "Your mom's name was Sarah. ",
+          "translation": "你妈妈的名字叫莎拉"
+        },
+        {
+          "text": "You used to wear newspapers in your shoes. ",
+          "translation": "你以前鞋子里会塞报纸"
+        },
+        {
+          "text": "Can't read that in a museum. ",
+          "translation": "博物馆里看不到这些资料"
+        },
+        {
+          "text": "Just like that, we're supposed to be cool? ",
+          "translation": "所以我们没事了？"
+        },
+        {
+          "text": "What did I do? ",
+          "translation": "我做了什么？"
+        },
+        {
+          "text": "Enough.",
+          "translation": "够多了"
+        },
+        {
+          "text": "Oh, God, I knew this would happen. ",
+          "translation": "我就知道会发生这种事"
+        },
+        {
+          "text": "Everything HYDRA put inside me is still there. ",
+          "translation": "九头蛇设定的程式还在我脑袋内"
+        },
+        {
+          "text": "All he had to do was say the goddamn words. ",
+          "translation": "他只要动动嘴巴就行了"
+        },
+        {
+          "text": "Who was he? I don't know. ",
+          "translation": "-他是谁？ -我不知道"
+        },
+        {
+          "text": "People are dead. The bombing, the setup... ",
+          "translation": "有人无辜丧命，炸弹、陷害…"
+        },
+        {
+          "text": "the doctor did all that just to get 10 minutes with you. ",
+          "translation": "那医生跟你谈十分钟就得逞"
+        },
+        {
+          "text": "I need you to do better than \"I don't know.\"",
+          "translation": "你不能只说你不知道"
+        },
+        {
+          "text": "He wanted to know about Siberia. ",
+          "translation": "他想知道西伯利亚的事"
+        },
+        {
+          "text": "Where I was kept. ",
+          "translation": "我被冷冻的地方"
+        },
+        {
+          "text": "He wanted to know exactly where. ",
+          "translation": "他想知道确切地点"
+        },
+        {
+          "text": "Why would he need to know that? ",
+          "translation": "他为什么非知道不可？"
+        },
+        {
+          "text": "Because I'm not the only Winter Soldier. ",
+          "translation": "因为我不是唯一的酷寒战士"
+        },
+        {
+          "text": "It hurts! ",
+          "translation": "好痛"
+        },
+        {
+          "text": "Good work. ",
+          "translation": "干得好。"
+        },
+        {
+          "text": "Get me out of here. ",
+          "translation": "带我出去"
+        },
+        {
+          "text": "Who were they? ",
+          "translation": "他们是谁？"
+        },
+        {
+          "text": "Their most elite death squad. ",
+          "translation": "他们最菁英的敢死队"
+        },
+        {
+          "text": "More kills than anyone in HYDRA history.",
+          "translation": "杀人数目是九头蛇集团之最"
+        },
+        {
+          "text": "And that was before the serum. ",
+          "translation": "那还是注射血清前的事"
+        },
+        {
+          "text": "They all turn out like you? Worse. ",
+          "translation": "-他们都变得跟你一样？ -更糟"
+        },
+        {
+          "text": "The doctor, could he control them? ",
+          "translation": "那个医生能控制他们吗？"
+        },
+        {
+          "text": "Enough. ",
+          "translation": "绰绰有余"
+        },
+        {
+          "text": "Said he wanted to see an empire fall. ",
+          "translation": "他说他想见到一个帝国殒落"
+        },
+        {
+          "text": "With these guys, he could do it. They speak 30 languages, can hide in plain sight... ",
+          "translation": "只要掌控那些人，他办得到 他们会说30国语言，能隐身…"
+        },
+        {
+          "text": "infiltrate, assassinate, destabilize.",
+          "translation": "渗透，刺杀，颠覆"
+        },
+        {
+          "text": "They can take a whole country down in one night, you'd never see them coming. ",
+          "translation": "一夜之间就能攻下一个国家 根本无从防范"
+        },
+        {
+          "text": "This would have been a lot easier a week ago. ",
+          "translation": "要是在一周之前就好办多了"
+        },
+        {
+          "text": "If we call Tony... No, he won't believe us. ",
+          "translation": "如果通知东尼… 不，他不会相信我们"
+        },
+        {
+          "text": "Even if he did... ",
+          "translation": "就算他相信…"
+        },
+        {
+          "text": "Who knows if the Accords would let him help. ",
+          "translation": "谁晓得协定是否允许他帮忙"
+        },
+        {
+          "text": "We're on our own. ",
+          "translation": "我们只能靠自己了"
+        },
+        {
+          "text": "Maybe not. ",
+          "translation": "不一定"
+        },
+        {
+          "text": "I know a guy.",
+          "translation": "我认识一个人"
+        },
+        {
+          "text": "I don't suppose you have any idea where they are? ",
+          "translation": "我想你们不知道他们的下落吧？"
+        },
+        {
+          "text": "We will. ",
+          "translation": "我们会找到他们"
+        },
+        {
+          "text": "GSG 9's got the borders covered. ",
+          "translation": "德国特战部队在边界监视"
+        },
+        {
+          "text": "Recon's flying 24/7. ",
+          "translation": "侦察机全天候巡逻"
+        },
+        {
+          "text": "They'll get a hit. We'll handle it. ",
+          "translation": "他们一有消息我们就会处理"
+        },
+        {
+          "text": "You don't get it, Stark. It's not yours to handle. ",
+          "translation": "你不懂，斯塔克，由不得你们处理"
+        },
+        {
+          "text": "It's clear you can't be objective. ",
+          "translation": "显然你们无法保持客观"
+        },
+        {
+          "text": "I'm putting Special Ops on this.",
+          "translation": "我派特种部队去处理"
+        },
+        {
+          "text": "What happens when the shooting starts? ",
+          "translation": "枪战开始后会怎样？"
+        },
+        {
+          "text": "What, do you kill Steve Rogers? ",
+          "translation": "杀掉史帝夫罗杰斯吗？"
+        },
+        {
+          "text": "If we're provoked. ",
+          "translation": "如果我们受到挑衅的话"
+        },
+        {
+          "text": "Barnes would've been eliminated in Romania if it wasn't for Rogers. ",
+          "translation": "要不是罗杰斯 巴恩斯在罗马尼亚就解决掉了"
+        },
+        {
+          "text": "There are dead people who would be alive now. ",
+          "translation": "有些人可以不必白白送命"
+        },
+        {
+          "text": "Feel free to check my math.",
+          "translation": "尽管去查证我的说法"
+        },
+        {
+          "text": "All due respect, you're not gonna solve this with boys and bullets, Ross. ",
+          "translation": "恕我直言 军人和武器无法解决这件事"
+        },
+        {
+          "text": "You gotta let us bring them in. ",
+          "translation": "你得让我们介入"
+        },
+        {
+          "text": "How would that end any differently than last time? ",
+          "translation": "那跟上次有什么不同？"
+        },
+        {
+          "text": "Because this time, I won't be wearing loafers and a silk shirt. ",
+          "translation": "因为这次我不会做这身雅痞打扮"
+        },
+        {
+          "text": "72 hours, guaranteed. ",
+          "translation": "给我们72小时，保证解决"
+        },
+        {
+          "text": "36 hours. ",
+          "translation": "36小时"
+        },
+        {
+          "text": "Barnes. ",
+          "translation": "逮到巴恩斯"
+        },
+        {
+          "text": "Rogers. ",
+          "translation": "罗杰斯"
+        },
+        {
+          "text": "Wilson. ",
+          "translation": "还有威尔逊"
+        },
+        {
+          "text": "Thank you, sir.",
+          "translation": "谢谢国务卿"
+        },
+        {
+          "text": "My left arm is numb. Is that normal? ",
+          "translation": "我左手臂麻痺了，这样正常吗？"
+        },
+        {
+          "text": "You all right? Always. ",
+          "translation": "你还好吗？ 一向都很好"
+        },
+        {
+          "text": "36 hours. Jeez. ",
+          "translation": "36小时，天啊"
+        },
+        {
+          "text": "We're seriously understaffed. ",
+          "translation": "我们人手严重不足"
+        },
+        {
+          "text": "Oh, yeah. ",
+          "translation": "是啊"
+        },
+        {
+          "text": "It'd be great if we had a Hulk right about now. Any shot? ",
+          "translation": "能找来浩克就太好了，有机会吗？"
+        },
+        {
+          "text": "You really think he'd be on our side? ",
+          "translation": "你真以为他会加入我们这边？"
+        },
+        {
+          "text": "No. ",
+          "translation": "不"
+        },
+        {
+          "text": "I have an idea. ",
+          "translation": "我有人选"
+        },
+        {
+          "text": "Me, too. Where's yours? ",
+          "translation": "我也有，妳的在哪？"
+        },
+        {
+          "text": "Downstairs. ",
+          "translation": "楼下"
+        },
+        {
+          "text": "Where's yours?",
+          "translation": "你的呢？"
+        },
+        {
+          "text": "Hey, May. ",
+          "translation": "嗨，梅婶"
+        },
+        {
+          "text": "Mmm. Hey. ",
+          "translation": "嘿"
+        },
+        {
+          "text": "How was school today? ",
+          "translation": "学校今天还好吗？"
+        },
+        {
+          "text": "It was okay. ",
+          "translation": "还可以"
+        },
+        {
+          "text": "This crazy car parked outside. ",
+          "translation": "外面停了一辆超贵的车"
+        },
+        {
+          "text": "Oh, Mr. Parker. Um... ",
+          "translation": "帕克先生"
+        },
+        {
+          "text": "What are you doing... ",
+          "translation": "你怎么…"
+        },
+        {
+          "text": "Hey! Uh, I'm Peter. ",
+          "translation": "我是彼得"
+        },
+        {
+          "text": "Tony. ",
+          "translation": "东尼"
+        },
+        {
+          "text": "What are you doing here? ",
+          "translation": "你怎么在这里？"
+        },
+        {
+          "text": "It's about time we met. ",
+          "translation": "我们也该见面了"
+        },
+        {
+          "text": "You've been getting my emails, right?",
+          "translation": "有收到我的电子邮件吧？"
+        },
+        {
+          "text": "Yeah. Yeah. Right? ",
+          "translation": "-有 -有吧？"
+        },
+        {
+          "text": "Regarding the... You didn't even tell me about the grant. ",
+          "translation": "-关于… -你没跟我说奖助金的事"
+        },
+        {
+          "text": "About the grant. The September Foundation. ",
+          "translation": "-奖助金 -九月基金会"
+        },
+        {
+          "text": "Right. Yeah. ",
+          "translation": "-对 -是"
+        },
+        {
+          "text": "Remember when you applied? Yeah. ",
+          "translation": "-记得你有申请吗？ -记得"
+        },
+        {
+          "text": "I approved, so now we're in business. ",
+          "translation": "我核准了，现在可以合作啰"
+        },
+        {
+          "text": "But you didn't tell me anything. What's up with that? ",
+          "translation": "你什么都没讲，怎么回事？"
+        },
+        {
+          "text": "You keeping secrets from me now?",
+          "translation": "你开始有事瞒著我了？"
+        },
+        {
+          "text": "I just know how much you love surprises so I thought I would let you know... ",
+          "translation": "我知道妳喜欢惊喜，想说等到…"
+        },
+        {
+          "text": "Anyway, what did I apply for? ",
+          "translation": "我申请的是什么？"
+        },
+        {
+          "text": "That's what I'm here to hash out. ",
+          "translation": "我就是来找你详谈的"
+        },
+        {
+          "text": "Okay. Hash it out, okay. ",
+          "translation": "详谈，好"
+        },
+        {
+          "text": "It's so hard for me to believe that she's someone's aunt. ",
+          "translation": "我不敢相信她已经当人家的婶婶了"
+        },
+        {
+          "text": "Yeah, well, we come in all shapes and sizes, you know?",
+          "translation": "婶婶有很多种，环肥燕瘦"
+        },
+        {
+          "text": "This walnut date loaf is exceptional. ",
+          "translation": "这胡桃枣面包超好吃"
+        },
+        {
+          "text": "Let me just stop you there. Yeah. ",
+          "translation": "-让我说句话 -好"
+        },
+        {
+          "text": "Is this grant got money involved or whatever? No? ",
+          "translation": "这奖助金里面有钱吗？"
+        },
+        {
+          "text": "Yeah, it's pretty well funded. Yeah? Wow. ",
+          "translation": "-有，还不少 -哇"
+        },
+        {
+          "text": "Look who you're talking to. ",
+          "translation": "富豪榜我可是名列前茅"
+        },
+        {
+          "text": "Can I have five minutes with him? Sure. ",
+          "translation": "-我能跟他谈一下吗？ -好"
+        },
+        {
+          "text": "As walnut date loaves go, that wasn't bad.",
+          "translation": "就胡桃枣面包来说，还不错吃"
+        },
+        {
+          "text": "Whoa, what have we here? Retro tech, huh? ",
+          "translation": "你瞧瞧，复古科技产品"
+        },
+        {
+          "text": "Thrift store? Salvation Army? ",
+          "translation": "从二手店还是救世军弄来的？"
+        },
+        {
+          "text": "Uh, the garbage, actually. You're a dumpster diver? ",
+          "translation": "其实是垃圾堆 你喜欢在垃圾中挖宝？"
+        },
+        {
+          "text": "Yeah, I was... ",
+          "translation": "对，我以前…"
+        },
+        {
+          "text": "Anyway, look, um, I definitely did not apply for your grant... ",
+          "translation": "我绝对没申请你们的奖助金"
+        },
+        {
+          "text": "Ah-ah! Me first. Okay. ",
+          "translation": "-我先讲 -好"
+        },
+        {
+          "text": "Quick question of the rhetorical variety. ",
+          "translation": "简单反问一个问题"
+        },
+        {
+          "text": "That's you, right? ",
+          "translation": "这是你吧？"
+        },
+        {
+          "text": "Um, no.",
+          "translation": "不是"
+        },
+        {
+          "text": "What do you mean? Yeah. ",
+          "translation": "-什么意思？ -就是"
+        },
+        {
+          "text": "Look at you go. ",
+          "translation": "瞧你身手多矫健"
+        },
+        {
+          "text": "Wow! Nice catch. 3,000 pounds, 40 miles an hour. ",
+          "translation": "接得真漂亮 一吨多重，时速65公里"
+        },
+        {
+          "text": "That's not easy. You got mad skills. ",
+          "translation": "不简单，身怀绝技喔"
+        },
+        {
+          "text": "That's all on YouTube, though, right? That's where you found that? ",
+          "translation": "你在影音网站找到的吧？"
+        },
+        {
+          "text": "Because you know that's all fake. It's all done on the computer. ",
+          "translation": "那都是假的，用电脑就能搞定"
+        },
+        {
+          "text": "Mmm-hmm. ",
+          "translation": "嗯哼。"
+        },
+        {
+          "text": "It's like that video. What is it?",
+          "translation": "-就像那支影片 -对"
+        },
+        {
+          "text": "Yeah. Oh, you mean like those UFOs over Phoenix? ",
+          "translation": "你是说凤凰城的幽浮？"
+        },
+        {
+          "text": "Exactly. ",
+          "translation": "没错"
+        },
+        {
+          "text": "Oh, what have we here? ",
+          "translation": "这是什么东东？"
+        },
+        {
+          "text": "Uh... ",
+          "translation": "那个是"
+        },
+        {
+          "text": "You're the Spider-ling. ",
+          "translation": "你是蜘蛛…侠"
+        },
+        {
+          "text": "Crime-fighting spider. You're Spider-Boy? ",
+          "translation": "打击犯罪的蜘蛛，你是蜘蛛男孩？"
+        },
+        {
+          "text": "Spider-Man. ",
+          "translation": "蜘蛛侠"
+        },
+        {
+          "text": "Not in that onesie, you're not. ",
+          "translation": "穿这套连身包屁衣根本不像"
+        },
+        {
+          "text": "It's not a onesie. ",
+          "translation": "它不是连身包屁衣"
+        },
+        {
+          "text": "I don't believe this. I was actually having a really good day today, Mr. Stark.",
+          "translation": "我今天过得很顺利，斯塔克先生"
+        },
+        {
+          "text": "Didn't miss my train, this perfectly good ",
+          "translation": "没错过火车"
+        },
+        {
+          "text": "DVD player was just sitting there... ",
+          "translation": "捡到一台很棒的DVD光碟机"
+        },
+        {
+          "text": "and Algebra test, nailed it. ",
+          "translation": "代数也考得很好"
+        },
+        {
+          "text": "Who else knows? Anybody? ",
+          "translation": "还有别人知道吗？"
+        },
+        {
+          "text": "Nobody. ",
+          "translation": "没有"
+        },
+        {
+          "text": "Not even your unusually attractive aunt? ",
+          "translation": "连你的辣婶婶都不知道"
+        },
+        {
+          "text": "No. No. ",
+          "translation": "不知道"
+        },
+        {
+          "text": "No! If she knew, she would freak out. ",
+          "translation": "不行，她知道会抓狂的"
+        },
+        {
+          "text": "And when she freaks out, I freak out.",
+          "translation": "她抓狂我就抓狂"
+        },
+        {
+          "text": "You know what I think is really cool? This webbing. ",
+          "translation": "我觉得最酷的是发射蜘蛛网"
+        },
+        {
+          "text": "That tensile strength is off the charts. Who manufactured that? ",
+          "translation": "它的张力超乎想像，谁制造的？"
+        },
+        {
+          "text": "I did. ",
+          "translation": "我"
+        },
+        {
+          "text": "Climbing walls, how you doing that? ",
+          "translation": "你怎么爬墙？"
+        },
+        {
+          "text": "Adhesive gloves? ",
+          "translation": "靠黏性手套吗？"
+        },
+        {
+          "text": "It's a long story. I was... ",
+          "translation": "说来话长，我…"
+        },
+        {
+          "text": "Lordy! Can you even see in these? ",
+          "translation": "哇靠，戴这个看得见吗？"
+        },
+        {
+          "text": "Yes, I can. ",
+          "translation": "我可以"
+        },
+        {
+          "text": "I'm blind! ",
+          "translation": "我瞎了"
+        },
+        {
+          "text": "I can see in those. ",
+          "translation": "我戴看得见"
+        },
+        {
+          "text": "Okay?",
+          "translation": "懂吗？"
+        },
+        {
+          "text": "It's just that when whatever happened, happened... ",
+          "translation": "当事情发生时"
+        },
+        {
+          "text": "it's like my senses have been dialed to 11. ",
+          "translation": "我的感官仿佛超越极限"
+        },
+        {
+          "text": "There's way too much input, so they just kinda help me focus. ",
+          "translation": "有太多能量，帮助我更专注"
+        },
+        {
+          "text": "You're in dire need of an upgrade. ",
+          "translation": "你绝对需要升级"
+        },
+        {
+          "text": "Systemic, top to bottom, hundred-point restoration. ",
+          "translation": "从头到脚大改造"
+        },
+        {
+          "text": "That's why I'm here. ",
+          "translation": "这是我来的目的"
+        },
+        {
+          "text": "Why you doing this?",
+          "translation": "你为什么这么做？"
+        },
+        {
+          "text": "I gotta know, what's your MO? ",
+          "translation": "我得知道你的动机"
+        },
+        {
+          "text": "What gets you outta that twin bed in the morning? ",
+          "translation": "每天让你起床的动力是什么？"
+        },
+        {
+          "text": "Because... ",
+          "translation": "因为…"
+        },
+        {
+          "text": "Because I've been me my whole life, and I've had these powers for six months. ",
+          "translation": "我从小都是个书呆子 拥有这些能力半年了"
+        },
+        {
+          "text": "Mmm-hmm. ",
+          "translation": "嗯哼。"
+        },
+        {
+          "text": "I read books, I build computers. ",
+          "translation": "我喜欢看书，组电脑"
+        },
+        {
+          "text": "Yeah, I would love to play football, but I couldn't then, so I shouldn't now.",
+          "translation": "我想打球，但以前不会打 所以现在也不该打"
+        },
+        {
+          "text": "Sure, because you're different. ",
+          "translation": "-当然，因为你与众不同 -没错"
+        },
+        {
+          "text": "Exactly. But I can't tell anybody that, so I'm not. ",
+          "translation": "但我不能告诉别人，也不会说"
+        },
+        {
+          "text": "When you can do the things that I can, but you don't... ",
+          "translation": "当你拥有我这种能力却不去用…"
+        },
+        {
+          "text": "and then the bad things happen... ",
+          "translation": "然后坏事…"
+        },
+        {
+          "text": "they happen because of you. ",
+          "translation": "却因你而发生"
+        },
+        {
+          "text": "So you wanna look out for the little guy, you wanna do your part?",
+          "translation": "所以你想保护弱小，尽一己之力？"
+        },
+        {
+          "text": "Make the world a better place, all that, right? ",
+          "translation": "让世界更美好，对不对？"
+        },
+        {
+          "text": "Yeah, just looking out for the little guy. ",
+          "translation": "对，保护弱小"
+        },
+        {
+          "text": "That's what it is. ",
+          "translation": "没错"
+        },
+        {
+          "text": "I'm gonna sit here, so you move the leg. ",
+          "translation": "我要坐这里，腿移开"
+        },
+        {
+          "text": "You got a passport? ",
+          "translation": "你有护照吗？"
+        },
+        {
+          "text": "No, I don't even have a driver's license. ",
+          "translation": "没有，连驾照都没有"
+        },
+        {
+          "text": "You ever been to Germany? No. ",
+          "translation": "-去过德国吗？ -没有"
+        },
+        {
+          "text": "Oh, you'll love it. ",
+          "translation": "你会很喜欢那里"
+        },
+        {
+          "text": "I can't go to Germany. Why?",
+          "translation": "-我不能去德国 -为什么？"
+        },
+        {
+          "text": "I got homework. ",
+          "translation": "我有功课要做"
+        },
+        {
+          "text": "I'm gonna pretend you didn't say that. ",
+          "translation": "我假装你没说这句话"
+        },
+        {
+          "text": "No, I'm being serious. I can't just drop out of school. ",
+          "translation": "我说真的，我不能休学"
+        },
+        {
+          "text": "Might be a little dangerous. ",
+          "translation": "可能有点危险"
+        },
+        {
+          "text": "Better tell Aunt Hottie I'm taking you on a field trip. ",
+          "translation": "最好告诉辣婶婶 我要带你去校外教学"
+        },
+        {
+          "text": "Don't tell Aunt May. ",
+          "translation": "别告诉梅婶"
+        },
+        {
+          "text": "All right, Spider-Man. ",
+          "translation": "好啦，蜘蛛侠"
+        },
+        {
+          "text": "Get me out of this. ",
+          "translation": "帮我解开"
+        },
+        {
+          "text": "Sorry. I'll get the... ",
+          "translation": "抱歉，我来"
+        },
+        {
+          "text": "What is it?",
+          "translation": "怎么了？"
+        },
+        {
+          "text": "Stay here, please. ",
+          "translation": "拜托妳待在这里"
+        },
+        {
+          "text": "Guess I shoulda knocked. ",
+          "translation": "我好像应该先敲门"
+        },
+        {
+          "text": "Oh, my God! What are you doing here? ",
+          "translation": "天啊，你来做什么？"
+        },
+        {
+          "text": "Disappointing my kids. ",
+          "translation": "让我的孩子失望"
+        },
+        {
+          "text": "I'm supposed to go waterskiing. ",
+          "translation": "我们本来要去滑水的"
+        },
+        {
+          "text": "Cap needs our help. Come on. ",
+          "translation": "队长需要我们帮忙，走吧"
+        },
+        {
+          "text": "Clint! ",
+          "translation": "克林特"
+        },
+        {
+          "text": "You should not be here. ",
+          "translation": "你不该来的"
+        },
+        {
+          "text": "Really? ",
+          "translation": "是吗？"
+        },
+        {
+          "text": "I retire for, what, like five minutes, and it all goes to shit.",
+          "translation": "我才退休五分钟就天下大乱"
+        },
+        {
+          "text": "Please consider the consequences of your actions. ",
+          "translation": "请你考虑你行动的后果"
+        },
+        {
+          "text": "Okay, they're considered. ",
+          "translation": "好，考虑完毕"
+        },
+        {
+          "text": "Okay, we gotta go. ",
+          "translation": "我们快闪"
+        },
+        {
+          "text": "It's this way. ",
+          "translation": "这边"
+        },
+        {
+          "text": "I've caused enough problems. ",
+          "translation": "我惹的麻烦够多了"
+        },
+        {
+          "text": "You gotta help me, Wanda. ",
+          "translation": "妳非帮我不可，汪达"
+        },
+        {
+          "text": "Look, you wanna mope, you can go to high school. ",
+          "translation": "想搞忧郁可以去念高中"
+        },
+        {
+          "text": "You wanna make amends, you get off your ass. ",
+          "translation": "想弥补过错就采取行动"
+        },
+        {
+          "text": "Shit. ",
+          "translation": "惨了"
+        },
+        {
+          "text": "I knew I should've stretched.",
+          "translation": "我应该先热身的"
+        },
+        {
+          "text": "Clint, you can't overpower me. ",
+          "translation": "克林特，你拿我没辄"
+        },
+        {
+          "text": "I know I can't. ",
+          "translation": "我知道"
+        },
+        {
+          "text": "But she can. ",
+          "translation": "但是她可以"
+        },
+        {
+          "text": "Vision, that's enough. Let him go. ",
+          "translation": "幻视，够了，放开他"
+        },
+        {
+          "text": "I'm leaving. ",
+          "translation": "我要离开了"
+        },
+        {
+          "text": "I can't let you. ",
+          "translation": "我不能让妳走"
+        },
+        {
+          "text": "I'm sorry. ",
+          "translation": "对不起"
+        },
+        {
+          "text": "If you do this... ",
+          "translation": "妳要是这么做…"
+        },
+        {
+          "text": "they will never stop being afraid of you. ",
+          "translation": "别人永远都会怕妳"
+        },
+        {
+          "text": "I can't control their fear, only my own. ",
+          "translation": "我控制不了别人的恐惧 只能控制自己"
+        },
+        {
+          "text": "Oh... ",
+          "translation": "哦……"
+        },
+        {
+          "text": "Come on. We got one more stop.",
+          "translation": "走吧，还有一站"
+        },
+        {
+          "text": "It's just a matter of time. ",
+          "translation": "只是时间早晚的问题"
+        },
+        {
+          "text": "Our satellites are running facial, biometric, and behavioral pattern scans. ",
+          "translation": "我们的卫星能进行脸部、生物特征 和行为模式扫描"
+        },
+        {
+          "text": "Move or you will be moved. ",
+          "translation": "让开，不然等着被移走"
+        },
+        {
+          "text": "As entertaining as that would be... ",
+          "translation": "虽然那样会很精彩…"
+        },
+        {
+          "text": "You really think you can find him? ",
+          "translation": "你们真以为能找到他？"
+        },
+        {
+          "text": "My resources are considerable. ",
+          "translation": "我资源充沛"
+        },
+        {
+          "text": "Yeah, it took the world 70 years to find Barnes...",
+          "translation": "对，全世界花了70年才找到巴恩斯"
+        },
+        {
+          "text": "so you could probably do that in about half the time. ",
+          "translation": "你们大概只需要一半时间"
+        },
+        {
+          "text": "You know where they are. ",
+          "translation": "妳知道他们的下落"
+        },
+        {
+          "text": "I know someone who does. ",
+          "translation": "我知道有人知道"
+        },
+        {
+          "text": "Not sure you understand the concept of a getaway car. ",
+          "translation": "你还真会挑逃亡车"
+        },
+        {
+          "text": "It's low profile. ",
+          "translation": "这辆比较低调"
+        },
+        {
+          "text": "Good, because this stuff tends to draw a crowd. ",
+          "translation": "很好，这些东西实在太吸睛"
+        },
+        {
+          "text": "Can you move your seat up? ",
+          "translation": "椅子能往前移吗？"
+        },
+        {
+          "text": "No. ",
+          "translation": "不行"
+        },
+        {
+          "text": "I owe you again. ",
+          "translation": "我又欠妳一次"
+        },
+        {
+          "text": "Keeping a list.",
+          "translation": "我有记下来"
+        },
+        {
+          "text": "You know, he kinda tried to kill me. ",
+          "translation": "他似乎想干掉我"
+        },
+        {
+          "text": "Sorry. I'll put it on the list, too. ",
+          "translation": "抱歉，这我也会记下来"
+        },
+        {
+          "text": "They're going to come looking for you. ",
+          "translation": "他们会来找你们"
+        },
+        {
+          "text": "I know. ",
+          "translation": "我知道"
+        },
+        {
+          "text": "Thank you, Sharon. ",
+          "translation": "谢谢妳，雪伦"
+        },
+        {
+          "text": "That was... Late. ",
+          "translation": "-这… -太迟了"
+        },
+        {
+          "text": "Damn right. ",
+          "translation": "就是说嘛"
+        },
+        {
+          "text": "I should go. Okay. ",
+          "translation": "-我该走了 -好"
+        },
+        {
+          "text": "Cap. ",
+          "translation": "队长"
+        },
+        {
+          "text": "You know I wouldn't have called if I had any other choice. ",
+          "translation": "我逼不得已才找上你"
+        },
+        {
+          "text": "Hey, man, you're doing me a favor.",
+          "translation": "你是在帮我忙"
+        },
+        {
+          "text": "Besides, I owe a debt. ",
+          "translation": "何况我欠人恩情"
+        },
+        {
+          "text": "Thanks for having my back. ",
+          "translation": "谢谢妳支持我"
+        },
+        {
+          "text": "It was time to get off my ass. ",
+          "translation": "我也该出来走动了"
+        },
+        {
+          "text": "How about our other recruit? ",
+          "translation": "还有另一位呢？"
+        },
+        {
+          "text": "He's rarin' to go. ",
+          "translation": "他兴奋得不得了"
+        },
+        {
+          "text": "Had to put a little coffee in him... ",
+          "translation": "得把他叫醒"
+        },
+        {
+          "text": "but he should be good. ",
+          "translation": "应该没问题"
+        },
+        {
+          "text": "What time zone is this? ",
+          "translation": "这什么地方？"
+        },
+        {
+          "text": "Come on. Come on. ",
+          "translation": "去啊，过去"
+        },
+        {
+          "text": "Captain America! Mr. Lang. ",
+          "translation": "美国队长 朗恩先生"
+        },
+        {
+          "text": "It's an honor.",
+          "translation": "真是荣幸"
+        },
+        {
+          "text": "I'm shaking your hand too long. ",
+          "translation": "我握手握太久了"
+        },
+        {
+          "text": "Wow! This is awesome! ",
+          "translation": "真是帅呆了"
+        },
+        {
+          "text": "Captain America. I know you, too. You're great! ",
+          "translation": "美国队长，我也认识妳，妳很赞"
+        },
+        {
+          "text": "Jeez. ",
+          "translation": "好大"
+        },
+        {
+          "text": "Ah, look, I wanna say, I know you know a lot of super people, so... ",
+          "translation": "我想说，我知道你认识 很多超级英雄"
+        },
+        {
+          "text": "thinks for thanking of me. ",
+          "translation": "想到你谢谢我"
+        },
+        {
+          "text": "Hey, man! What's up, Tic Tac? ",
+          "translation": "-兄弟 -你好，小不点"
+        },
+        {
+          "text": "Uh, good to see you. Look, what happened last time when I...",
+          "translation": "很高兴见到你，上次那件事…"
+        },
+        {
+          "text": "It was a great audition, but it'll never happen again. ",
+          "translation": "那段开场戏很精彩，但下不为例"
+        },
+        {
+          "text": "They tell you what we're up against? ",
+          "translation": "他们有说我们的计划吗？"
+        },
+        {
+          "text": "Something about some psycho-assassins? ",
+          "translation": "好像有个变态杀手？"
+        },
+        {
+          "text": "We're outside the law on this one. ",
+          "translation": "这次行动并不合法"
+        },
+        {
+          "text": "So if you come with us, you're a wanted man. ",
+          "translation": "如果你加入，就成了通缉犯"
+        },
+        {
+          "text": "Yeah, well, what else is new? ",
+          "translation": "这我经验丰富"
+        },
+        {
+          "text": "We should get moving. ",
+          "translation": "我们该动身了"
+        },
+        {
+          "text": "We got a chopper lined up.",
+          "translation": "有一架直升机在等着"
+        },
+        {
+          "text": "They're evacuating the airport. ",
+          "translation": "他们要撤离机场人员"
+        },
+        {
+          "text": "Stark. ",
+          "translation": "斯塔克"
+        },
+        {
+          "text": "Stark? ",
+          "translation": "斯塔克？"
+        },
+        {
+          "text": "Suit up. ",
+          "translation": "著装吧"
+        },
+        {
+          "text": "Wow, it's so weird how you run into people at the airport. ",
+          "translation": "哇，这样在机场碰面还真怪"
+        },
+        {
+          "text": "Don't you think that's weird? Definitely weird. ",
+          "translation": "-你不觉得怪吗？ -怪到爆"
+        },
+        {
+          "text": "Hear me out, Tony. ",
+          "translation": "听我说，东尼"
+        },
+        {
+          "text": "That doctor, the psychiatrist, he's behind all of this. ",
+          "translation": "那个精神科医师才是幕后主谋"
+        },
+        {
+          "text": "Captain. ",
+          "translation": "队长"
+        },
+        {
+          "text": "Your Highness. ",
+          "translation": "殿下"
+        },
+        {
+          "text": "Anyway...",
+          "translation": "废话少说"
+        },
+        {
+          "text": "Ross gave me 36 hours to bring you in. ",
+          "translation": "罗斯给我36小时带你回去"
+        },
+        {
+          "text": "That was 24 hours ago. Can you help a brother out? ",
+          "translation": "那是24小时前，能帮个忙吗？"
+        },
+        {
+          "text": "You're after the wrong guy. ",
+          "translation": "你追错人了"
+        },
+        {
+          "text": "Your judgment is askew. ",
+          "translation": "你的判断力才扭曲了"
+        },
+        {
+          "text": "Your old war buddy killed innocent people yesterday. ",
+          "translation": "你的老战友昨天杀死无辜民众"
+        },
+        {
+          "text": "And there are five more super soldiers just like him.",
+          "translation": "外面还有五个跟他一样的超级战士"
+        },
+        {
+          "text": "I can't let the doctor find them first, Tony. I can't. Steve... ",
+          "translation": "我不能让那医生先找到他们 绝对不能 史帝夫"
+        },
+        {
+          "text": "you know what's about to happen. ",
+          "translation": "你知道会发生什么事"
+        },
+        {
+          "text": "Do you really wanna punch your way out of this one? ",
+          "translation": "你真的想要杀出一条血路吗？"
+        },
+        {
+          "text": "All right, I've run out of patience. ",
+          "translation": "好吧，我没耐心了"
+        },
+        {
+          "text": "Underoos! ",
+          "translation": "穿紧身衣的小伙子"
+        },
+        {
+          "text": "Nice job, kid. Thanks. ",
+          "translation": "漂亮，小子 谢了"
+        },
+        {
+          "text": "I could have stuck the landing a little better, it's just...",
+          "translation": "我落地姿势可以更漂亮，只是…"
+        },
+        {
+          "text": "New suit. It's nothing, Mr. Stark. ",
+          "translation": "新服装不习惯… 没关系，斯塔克先生"
+        },
+        {
+          "text": "It's perfect. Thank you. ",
+          "translation": "十分完美，谢谢"
+        },
+        {
+          "text": "Yeah, we don't really need to start a conversation. ",
+          "translation": "没事不必硬聊"
+        },
+        {
+          "text": "Okay. Cap. Captain. ",
+          "translation": "好吧，队长"
+        },
+        {
+          "text": "Big fan. I'm Spider-Man. ",
+          "translation": "我是你的铁粉，蜘蛛侠"
+        },
+        {
+          "text": "Yeah, we'll talk about it later. ",
+          "translation": "这事晚点再说"
+        },
+        {
+          "text": "Hey, everyone. Good job. ",
+          "translation": "-嘿 大家好 -干得好"
+        },
+        {
+          "text": "You've been busy. ",
+          "translation": "你最近很忙喔"
+        },
+        {
+          "text": "And you've been a complete idiot. ",
+          "translation": "你最近很白痴"
+        },
+        {
+          "text": "Dragging in Clint...",
+          "translation": "把克林特扯进来"
+        },
+        {
+          "text": "\"Rescuing\" Wanda from a place she doesn't even want to leave, a safe place. ",
+          "translation": "把汪达从她不想离开的安全地点 救出来"
+        },
+        {
+          "text": "I'm trying to keep... ",
+          "translation": "我一直努力…"
+        },
+        {
+          "text": "I'm trying to keep you from tearing the Avengers apart. ",
+          "translation": "努力不让你拆散复仇者联盟"
+        },
+        {
+          "text": "You did that when you signed. ",
+          "translation": "你签协定时就把联盟毁了"
+        },
+        {
+          "text": "All right, we're done. ",
+          "translation": "没什么好说了"
+        },
+        {
+          "text": "You're gonna turn Barnes over, you're gonna come with us, now, because it's us...",
+          "translation": "快把巴恩斯交出来，跟我们走 因为我们还算客气"
+        },
+        {
+          "text": "or a squad of J-SOC guys... ",
+          "translation": "否则反恐特遣队那些人"
+        },
+        {
+          "text": "with no compunction about being impolite. ",
+          "translation": "绝对不会手下留情"
+        },
+        {
+          "text": "Come on. ",
+          "translation": "拜托"
+        },
+        {
+          "text": "We found it. ",
+          "translation": "找到了"
+        },
+        {
+          "text": "Their Quinjet's in hangar five, north runway. ",
+          "translation": "他们的昆式战机在五号机棚 北跑道"
+        },
+        {
+          "text": "All right, Lang. ",
+          "translation": "好，朗恩"
+        },
+        {
+          "text": "Hey, guys, something... ",
+          "translation": "各位，有东西…"
+        },
+        {
+          "text": "Whoa. What the hell was that? ",
+          "translation": "什么鬼东西？"
+        },
+        {
+          "text": "I believe this is yours, Captain America. ",
+          "translation": "物归原主，美国队长"
+        },
+        {
+          "text": "Oh, great.",
+          "translation": "这下精彩了"
+        },
+        {
+          "text": "All right, there's two on the parking deck. ",
+          "translation": "停车场有两个人"
+        },
+        {
+          "text": "One of them's Maximoff, I'm gonna grab her. ",
+          "translation": "一个是麦西莫夫，我去抓她"
+        },
+        {
+          "text": "Rhodey, you wanna take Cap? ",
+          "translation": "罗德，队长交给你"
+        },
+        {
+          "text": "Got two in the terminal, Wilson and Barnes. ",
+          "translation": "航厦里有两个，威尔逊和巴恩斯"
+        },
+        {
+          "text": "Barnes is mine. ",
+          "translation": "巴恩斯是我的"
+        },
+        {
+          "text": "Hey, Mr. Stark, what should I do? ",
+          "translation": "斯塔克先生，我该怎么做？"
+        },
+        {
+          "text": "What we discussed. Keep your distance, web them up. ",
+          "translation": "我们讨论过了，保持距离 用蜘蛛网缠住他们"
+        },
+        {
+          "text": "Okay, copy that. ",
+          "translation": "好，了解"
+        },
+        {
+          "text": "Move, Captain.",
+          "translation": "让开，队长"
+        },
+        {
+          "text": "I won't ask a second time. ",
+          "translation": "我不会讲第二次"
+        },
+        {
+          "text": "Look, I really don't want to hurt you. ",
+          "translation": "听好，我真的不想伤害妳"
+        },
+        {
+          "text": "I wouldn't stress about it. ",
+          "translation": "我根本不担心"
+        },
+        {
+          "text": "What the hell is that? ",
+          "translation": "那是什么东西？"
+        },
+        {
+          "text": "Everyone's got a gimmick now. ",
+          "translation": "现在人人都有秘密武器"
+        },
+        {
+          "text": "You have a metal arm? ",
+          "translation": "你有金属手臂？"
+        },
+        {
+          "text": "That is awesome, dude. ",
+          "translation": "酷毙了，老兄"
+        },
+        {
+          "text": "You have the right to remain silent! ",
+          "translation": "你有权保持缄默"
+        },
+        {
+          "text": "Sorry, Cap, this won't kill you... ",
+          "translation": "抱歉，队长，这不会要你的命"
+        },
+        {
+          "text": "but it ain't gonna tickle either.",
+          "translation": "但也不是搔痒就是了"
+        },
+        {
+          "text": "Wanda, I think you hurt Vision's feelings. ",
+          "translation": "汪达，妳伤到幻视的感情了"
+        },
+        {
+          "text": "You locked me in my room. ",
+          "translation": "你把我锁在房间里"
+        },
+        {
+          "text": "Okay, first, that's an exaggeration. ",
+          "translation": "第一，这样讲太夸张"
+        },
+        {
+          "text": "Second, I did it to protect you. ",
+          "translation": "第二，我是为了保护妳"
+        },
+        {
+          "text": "Hey, Clint. Hey, man. ",
+          "translation": "-克林特 -兄弟"
+        },
+        {
+          "text": "Clearly, retirement doesn't suit you. ",
+          "translation": "看来你还不适合退休"
+        },
+        {
+          "text": "You got tired of shooting golf? ",
+          "translation": "高尔夫打腻了？"
+        },
+        {
+          "text": "Well, I played 18, shot 18. ",
+          "translation": "18洞打18杆"
+        },
+        {
+          "text": "Just can't seem to miss.",
+          "translation": "老是一杆进洞"
+        },
+        {
+          "text": "First time for everything. ",
+          "translation": "凡事都有第一次"
+        },
+        {
+          "text": "Made you look. ",
+          "translation": "至少引起你的注意"
+        },
+        {
+          "text": "Multiple contusions detected. ",
+          "translation": "发现多处挫伤"
+        },
+        {
+          "text": "Yeah, I detected that, too. ",
+          "translation": "妳不说我也知道"
+        },
+        {
+          "text": "Oh, God! ",
+          "translation": "天啊"
+        },
+        {
+          "text": "Hey, buddy, I think you lost this! ",
+          "translation": "大哥，你有东西掉了"
+        },
+        {
+          "text": "Ahh! ",
+          "translation": "啊！"
+        },
+        {
+          "text": "Those wings carbon fiber? ",
+          "translation": "翅膀是碳纤维做的吗？"
+        },
+        {
+          "text": "Is this stuff coming out of you? ",
+          "translation": "这玩意是你射的？"
+        },
+        {
+          "text": "That would explain the rigidity-flexibility ratio, which, gotta say, that's awesome, man.",
+          "translation": "难怪刚度弹性这么好，帅呆了"
+        },
+        {
+          "text": "I don't know if you've been in a fight before... ",
+          "translation": "我不知道你有没有跟人对打过"
+        },
+        {
+          "text": "but there's usually not this much talking. ",
+          "translation": "通常没这么多废话"
+        },
+        {
+          "text": "All right, sorry. My bad. ",
+          "translation": "歹势，我的错"
+        },
+        {
+          "text": "Guys, look, I'd love to keep this up, but I've only got one job here today... ",
+          "translation": "两位，我很想继续 但我今天只有一项任务"
+        },
+        {
+          "text": "and I gotta impress Mr. Stark, so, I'm really sorry. ",
+          "translation": "非得让斯塔克先生刮目相看不可 真的很抱歉"
+        },
+        {
+          "text": "You couldn't have done that earlier? ",
+          "translation": "你就不能早点出招吗？"
+        },
+        {
+          "text": "I hate you.",
+          "translation": "我恨你"
+        },
+        {
+          "text": "Great. ",
+          "translation": "太好了"
+        },
+        {
+          "text": "Hey, Cap, heads-up! ",
+          "translation": "队长，注意"
+        },
+        {
+          "text": "Throw it at this. ",
+          "translation": "往这玩意丢过去"
+        },
+        {
+          "text": "Now! ",
+          "translation": "开始"
+        },
+        {
+          "text": "Oh, come on! ",
+          "translation": "不会吧"
+        },
+        {
+          "text": "Oh, man, I thought it was a water truck. ",
+          "translation": "靠，我以为那是运水车"
+        },
+        {
+          "text": "Uh, sorry. ",
+          "translation": "抱歉"
+        },
+        {
+          "text": "All right, now I'm pissed. ",
+          "translation": "我真的火大了"
+        },
+        {
+          "text": "Is this part of the plan? ",
+          "translation": "这有照计划进行吗？"
+        },
+        {
+          "text": "Well, my plan was go easy on them. You wanna switch it up? ",
+          "translation": "我本来想走斯文路线 想换换口味吗？"
+        },
+        {
+          "text": "There's our ride. ",
+          "translation": "那是我们的飞机"
+        },
+        {
+          "text": "Come on!",
+          "translation": "快点"
+        },
+        {
+          "text": "Captain Rogers... ",
+          "translation": "罗杰斯队长"
+        },
+        {
+          "text": "I know you believe what you're doing is right. ",
+          "translation": "我知道你自认现在的作法正确"
+        },
+        {
+          "text": "But for the collective good... ",
+          "translation": "但是为了大局著想"
+        },
+        {
+          "text": "you must surrender now. ",
+          "translation": "你必须立刻投降"
+        },
+        {
+          "text": "What do we do, Cap? ",
+          "translation": "怎么办，队长？"
+        },
+        {
+          "text": "We fight. ",
+          "translation": "我们战斗"
+        },
+        {
+          "text": "This is gonna end well. ",
+          "translation": "这下可精彩了"
+        },
+        {
+          "text": "They're not stopping. ",
+          "translation": "他们没有要停下来的意思欸"
+        },
+        {
+          "text": "Neither are we. ",
+          "translation": "我们也没有"
+        },
+        {
+          "text": "We're still friends, right? ",
+          "translation": "我们还是朋友吧？"
+        },
+        {
+          "text": "Depends on how hard you hit me.",
+          "translation": "看妳下手有多狠"
+        },
+        {
+          "text": "You were pulling your punches. ",
+          "translation": "你没使出全力"
+        },
+        {
+          "text": "I didn't kill your father. ",
+          "translation": "你父亲不是我杀的"
+        },
+        {
+          "text": "Then why did you run? ",
+          "translation": "那你为什么逃跑？"
+        },
+        {
+          "text": "That thing does not obey the laws of physics at all. ",
+          "translation": "那玩意根本不符物理定律"
+        },
+        {
+          "text": "Look, kid, there's a lot going on here that you don't understand. ",
+          "translation": "小子，你不懂我们之间的恩怨"
+        },
+        {
+          "text": "Mr. Stark said you'd say that. Wow. ",
+          "translation": "斯塔克先生说你会这么说"
+        },
+        {
+          "text": "He also said to go for your legs. ",
+          "translation": "他还说要攻击你的腿"
+        },
+        {
+          "text": "Ahhh!",
+          "translation": "啊！"
+        },
+        {
+          "text": "Clint, can you get him off me? ",
+          "translation": "克林特，能帮我摆脱他吗？"
+        },
+        {
+          "text": "Buckled in? ",
+          "translation": "站稳了吗？"
+        },
+        {
+          "text": "Yeah. No, I'm good. ",
+          "translation": "我准备好了"
+        },
+        {
+          "text": "I'm good, Arrow Guy. Let's go! ",
+          "translation": "可以了，神射手，出发"
+        },
+        {
+          "text": "Stark tell you anything else? ",
+          "translation": "斯塔克还说了别的吗？"
+        },
+        {
+          "text": "That you're wrong. You think you're right. ",
+          "translation": "他说你错了，却自认没错"
+        },
+        {
+          "text": "That makes you dangerous. ",
+          "translation": "所以你成了危险人物"
+        },
+        {
+          "text": "Guess he had a point. ",
+          "translation": "我想他说得有道理"
+        },
+        {
+          "text": "You got heart, kid. Where you from? ",
+          "translation": "你很有种，小子，哪里人？"
+        },
+        {
+          "text": "Queens. ",
+          "translation": "皇后区"
+        },
+        {
+          "text": "Brooklyn. ",
+          "translation": "我布鲁克林"
+        },
+        {
+          "text": "Friday?",
+          "translation": "星期五？"
+        },
+        {
+          "text": "We have some weapon systems offline. What? ",
+          "translation": "-有些武器系统停摆 -什么？"
+        },
+        {
+          "text": "Oh, you're gonna have to take this into the shop. ",
+          "translation": "这东西得进厂维修了"
+        },
+        {
+          "text": "Who's speaking? ",
+          "translation": "谁在说话？"
+        },
+        {
+          "text": "It's your conscience. We don't talk a lot these days. ",
+          "translation": "你的良心，我们近来很少聊天"
+        },
+        {
+          "text": "Friday? Deploying fire suppression system. ",
+          "translation": "-星期五？ -启动灭火系统"
+        },
+        {
+          "text": "Uh-oh. ",
+          "translation": "糟了。"
+        },
+        {
+          "text": "Oh, boy! ",
+          "translation": "糟了"
+        },
+        {
+          "text": "Whoa! ",
+          "translation": "哇！"
+        },
+        {
+          "text": "We gotta go. That guy's probably in Siberia by now.",
+          "translation": "我们该走了 那家伙大概到西伯利亚了"
+        },
+        {
+          "text": "We gotta draw out the flyers. ",
+          "translation": "我们得甩开这些会飞的家伙"
+        },
+        {
+          "text": "I'll take Vision, you get to the jet. ",
+          "translation": "我来对付幻视，你到战机上去"
+        },
+        {
+          "text": "No, you get to the jet! ",
+          "translation": "不，你到战机上去"
+        },
+        {
+          "text": "Both of you! ",
+          "translation": "你们两个都去"
+        },
+        {
+          "text": "The rest of us aren't getting out of here. ",
+          "translation": "我们其他人无法离开这里了"
+        },
+        {
+          "text": "As much as I hate to admit it... ",
+          "translation": "我实在不愿意承认"
+        },
+        {
+          "text": "if we're gonna win this one, some of us might have to lose it. ",
+          "translation": "如果要赢，我们有人得投降"
+        },
+        {
+          "text": "This isn't the real fight, Steve.",
+          "translation": "这不是真的战斗，史帝夫"
+        },
+        {
+          "text": "All right, Sam. What's the play? ",
+          "translation": "好吧，山姆，有什么计划？"
+        },
+        {
+          "text": "We need a diversion. Something big. ",
+          "translation": "转移对方注意力，搞个大噱头"
+        },
+        {
+          "text": "I got something kinda big. ",
+          "translation": "我可以弄个超大噱头"
+        },
+        {
+          "text": "But I can't hold it very long. ",
+          "translation": "不过撑不了太久"
+        },
+        {
+          "text": "On my signal, run like hell. ",
+          "translation": "注意我的暗号，死命地跑"
+        },
+        {
+          "text": "And if I tear myself in half... ",
+          "translation": "要是我劈成两半"
+        },
+        {
+          "text": "don't come back for me. ",
+          "translation": "别回来救我"
+        },
+        {
+          "text": "He's gonna tear himself in half? ",
+          "translation": "他要把自己劈成两半？"
+        },
+        {
+          "text": "You sure about this, Scott? ",
+          "translation": "你确定吗，史考特？"
+        },
+        {
+          "text": "I do it all the time.",
+          "translation": "我常用这一招"
+        },
+        {
+          "text": "I mean, once. In a lab. ",
+          "translation": "其实只在实验室试过一次啦"
+        },
+        {
+          "text": "Then I passed out. ",
+          "translation": "然后就昏倒了"
+        },
+        {
+          "text": "I'm the boss, I'm the boss, I'm the boss. ",
+          "translation": "我是老大…"
+        },
+        {
+          "text": "Holy shit! ",
+          "translation": "哇靠"
+        },
+        {
+          "text": "Okay, tiny dude is big now. He's big now. ",
+          "translation": "迷你马变大了，变超大"
+        },
+        {
+          "text": "I guess that's the signal. ",
+          "translation": "我猜这就是暗号"
+        },
+        {
+          "text": "Way to go, Tic Tac! ",
+          "translation": "干得好，小不点"
+        },
+        {
+          "text": "Give me back my Rhodey. ",
+          "translation": "把罗德还给我"
+        },
+        {
+          "text": "I got him.",
+          "translation": "我来救他"
+        },
+        {
+          "text": "Okay, anybody on our side hiding any shocking and fantastic abilities they'd like to disclose... ",
+          "translation": "我们这边有谁要公开超炫密技"
+        },
+        {
+          "text": "I'm open to suggestions. ",
+          "translation": "尽管提出来"
+        },
+        {
+          "text": "You wanna get to them... ",
+          "translation": "想逮到他们"
+        },
+        {
+          "text": "you gotta go through me. ",
+          "translation": "先过我这一关"
+        },
+        {
+          "text": "Uh-huh. ",
+          "translation": "嗯哼。"
+        },
+        {
+          "text": "We haven't met yet. ",
+          "translation": "我们还没见过"
+        },
+        {
+          "text": "I'm Clint. I don't care. ",
+          "translation": "我是克林特 管你什么特"
+        },
+        {
+          "text": "Whoa! ",
+          "translation": "哇！"
+        },
+        {
+          "text": "Ahhh! ",
+          "translation": "啊！"
+        },
+        {
+          "text": "Get off! ",
+          "translation": "下去"
+        },
+        {
+          "text": "Something just flew in me! ",
+          "translation": "有东西飞进我身体里了"
+        },
+        {
+          "text": "You're not gonna stop.",
+          "translation": "你真的不肯罢休"
+        },
+        {
+          "text": "You know I can't. ",
+          "translation": "妳明知我没办法"
+        },
+        {
+          "text": "I'm gonna regret this. ",
+          "translation": "我一定会后悔的"
+        },
+        {
+          "text": "Go. ",
+          "translation": "快走"
+        },
+        {
+          "text": "Hey, guys, you ever see that really old movie, ",
+          "translation": "你们有看过一部老片"
+        },
+        {
+          "text": "Empire Strikes Back? ",
+          "translation": "《帝国大反击》吗？"
+        },
+        {
+          "text": "Jesus, Tony, how old is this guy? ",
+          "translation": "天啊，东尼，这家伙几岁？"
+        },
+        {
+          "text": "I don't know, I didn't carbon-date him. ",
+          "translation": "不晓得，没帮他测碳定年"
+        },
+        {
+          "text": "He's on the young side. ",
+          "translation": "算是年轻人吧"
+        },
+        {
+          "text": "You know that part where they're on the snow planet... ",
+          "translation": "他们在白雪行星上"
+        },
+        {
+          "text": "with the walking thingies?",
+          "translation": "不是有一种会走路的交通工具吗？"
+        },
+        {
+          "text": "Maybe the kid's onto something. ",
+          "translation": "这小子说不定想到什么点子"
+        },
+        {
+          "text": "High now, Tony. Go high. ",
+          "translation": "东尼，飞往高处"
+        },
+        {
+          "text": "Yes! ",
+          "translation": "赞啦"
+        },
+        {
+          "text": "That was awesome! ",
+          "translation": "酷毙了"
+        },
+        {
+          "text": "Does anyone have any orange slices? ",
+          "translation": "谁给我一罐蛮牛？"
+        },
+        {
+          "text": "Kid, you all right? ",
+          "translation": "小子，你还好吗？"
+        },
+        {
+          "text": "Whoa! ",
+          "translation": "嘿"
+        },
+        {
+          "text": "Same side. Guess who. Hi. It's me. ",
+          "translation": "同一队的，嗨，是我"
+        },
+        {
+          "text": "Hey, man. Yeah. ",
+          "translation": "-大哥 -嗯"
+        },
+        {
+          "text": "That was scary. Yeah. ",
+          "translation": "-刚才好恐怖 -是啊"
+        },
+        {
+          "text": "You're done, all right? ",
+          "translation": "你完成任务了"
+        },
+        {
+          "text": "What? I'm good, I'm fine. You did a good job. Stay down.",
+          "translation": "-我没事 -表现得很棒，休息一下"
+        },
+        {
+          "text": "No, it's good. I gotta get him back. ",
+          "translation": "没关系，我得抓他回来"
+        },
+        {
+          "text": "You're going home or I'll call Aunt May! ",
+          "translation": "回家去，不然我通知梅婶"
+        },
+        {
+          "text": "Dude. You're done! ",
+          "translation": "-大哥 -回去吧"
+        },
+        {
+          "text": "Wait. ",
+          "translation": "等一下"
+        },
+        {
+          "text": "Mr. Stark, wait. I'm not done. I'm not... ",
+          "translation": "斯塔克先生，不，我还没…"
+        },
+        {
+          "text": "Okay, I'm done. I'm done. ",
+          "translation": "好啦，我累瘫了"
+        },
+        {
+          "text": "I said I'd help you find him, not catch him. ",
+          "translation": "我说会帮你找到他，不是抓到他"
+        },
+        {
+          "text": "There's a difference. ",
+          "translation": "有差别"
+        },
+        {
+          "text": "I'm sorry. ",
+          "translation": "对不起"
+        },
+        {
+          "text": "Me, too. ",
+          "translation": "我也很抱歉"
+        },
+        {
+          "text": "It's as I said. ",
+          "translation": "我说过"
+        },
+        {
+          "text": "Catastrophe.",
+          "translation": "这是灾难"
+        },
+        {
+          "text": "Vision, I got a bandit on my six. ",
+          "translation": "幻视，我后方有敌人"
+        },
+        {
+          "text": "Vision! You copy? ",
+          "translation": "幻视，听到了吗？"
+        },
+        {
+          "text": "Target his thruster, turn him into a glider. ",
+          "translation": "瞄准他的推进器，让他变滑翔机"
+        },
+        {
+          "text": "Rhodey! ",
+          "translation": "罗德"
+        },
+        {
+          "text": "Tony, I'm flying dead stick. ",
+          "translation": "东尼，我失去动力了"
+        },
+        {
+          "text": "Rhodes! ",
+          "translation": "罗德"
+        },
+        {
+          "text": "Read vitals. ",
+          "translation": "侦测生命征象"
+        },
+        {
+          "text": "Heartbeat detected. ",
+          "translation": "侦测到心跳"
+        },
+        {
+          "text": "Emergency medical is on its way. ",
+          "translation": "救护人员即将抵达"
+        },
+        {
+          "text": "I'm sorry. ",
+          "translation": "对不起"
+        },
+        {
+          "text": "this is room 201... ",
+          "translation": "这是201号房"
+        },
+        {
+          "text": "Bacon and black coffee again today?",
+          "translation": "今天还是要培根和黑咖啡？"
+        },
+        {
+          "text": "You know me so well... ",
+          "translation": "妳真了解我"
+        },
+        {
+          "text": "Hello? Your breakfast is here. May I let myself in? ",
+          "translation": "你好，早餐送来了 我可以进来吗？"
+        },
+        {
+          "text": "What's gonna happen to your friends? ",
+          "translation": "你的朋友会怎么样？"
+        },
+        {
+          "text": "Whatever it is... ",
+          "translation": "不管怎么样"
+        },
+        {
+          "text": "I'll deal with it. ",
+          "translation": "我都会去面对它"
+        },
+        {
+          "text": "I don't know if I'm worth all this, Steve. ",
+          "translation": "我不知道自己是否值得你们这么做"
+        },
+        {
+          "text": "What you did all those years... ",
+          "translation": "这些年你的所作所为…"
+        },
+        {
+          "text": "It wasn't you. ",
+          "translation": "不是真实的你"
+        },
+        {
+          "text": "You didn't have a choice. ",
+          "translation": "你身不由己"
+        },
+        {
+          "text": "I know. ",
+          "translation": "我知道"
+        },
+        {
+          "text": "But I did it.",
+          "translation": "但我还是做了"
+        },
+        {
+          "text": "How did this happen? ",
+          "translation": "怎么会发生这种事？"
+        },
+        {
+          "text": "I became distracted. ",
+          "translation": "我一时分神"
+        },
+        {
+          "text": "I didn't think that was possible. ",
+          "translation": "我以为你不可能出错"
+        },
+        {
+          "text": "Neither did I. ",
+          "translation": "我也没想到"
+        },
+        {
+          "text": "The doctors say he shattered L4 through S1. ",
+          "translation": "医生说第四节腰椎到 第一节荐椎都断了"
+        },
+        {
+          "text": "Extreme laceration to the spinal cord. ",
+          "translation": "脊椎神经严重断裂"
+        },
+        {
+          "text": "Probably looking at some form of paralysis. ",
+          "translation": "大概会瘫痪"
+        },
+        {
+          "text": "Steve's not gonna stop. ",
+          "translation": "史帝夫不会罢手"
+        },
+        {
+          "text": "If you don't either,",
+          "translation": "如果你也不肯停止"
+        },
+        {
+          "text": "Rhodey's gonna be the best case scenario. ",
+          "translation": "罗德就是血淋淋的例子"
+        },
+        {
+          "text": "You let them go, Nat. ",
+          "translation": "妳放他们走，娜塔莉"
+        },
+        {
+          "text": "We played this wrong. ",
+          "translation": "我们的作法有问题"
+        },
+        {
+          "text": "\"We\"? ",
+          "translation": "我们？"
+        },
+        {
+          "text": "Boy, it must be hard to shake the whole double agent thing, huh? ",
+          "translation": "不当双面间谍一定很痛苦吧"
+        },
+        {
+          "text": "It sticks in the DNA. ",
+          "translation": "江山易改，本性难移"
+        },
+        {
+          "text": "Are you incapable of letting go of your ego... ",
+          "translation": "你难道不能暂时放下你的自大..."
+        },
+        {
+          "text": "for one goddamn second? ",
+          "translation": "一秒钟也好？"
+        },
+        {
+          "text": "T'Challa told Ross what you did, so...",
+          "translation": "帝查拉跟罗斯说了妳干的好事"
+        },
+        {
+          "text": "they're coming for you. ",
+          "translation": "他们要来抓妳了"
+        },
+        {
+          "text": "I'm not the one that needs to watch their back. ",
+          "translation": "需要注意自身安危的不是我"
+        },
+        {
+          "text": "What am I looking at, Friday? ",
+          "translation": "这是什么，星期五？"
+        },
+        {
+          "text": "Priority upload from Berlin police. ",
+          "translation": "柏林警方上传的重要资料"
+        },
+        {
+          "text": "Fire up the chopper. ",
+          "translation": "出动直升机"
+        },
+        {
+          "text": "The Task Force called for a psychiatrist as soon as Barnes was captured. ",
+          "translation": "巴恩斯一被逮 特遣队就要求找精神科医师"
+        },
+        {
+          "text": "The UN dispatched Doctor Theo Broussard from Geneva within the hour.",
+          "translation": "联合国随即派出 日内瓦的柏萨德医师"
+        },
+        {
+          "text": "He was met by this man. ",
+          "translation": "他跟这个人见了面"
+        },
+        {
+          "text": "Did you run facial recognition yet? ",
+          "translation": "做过脸部辨识了吗？"
+        },
+        {
+          "text": "What do I look like? ",
+          "translation": "你以为我是金发傻妞吗？"
+        },
+        {
+          "text": "Uh, I don't know. I've been picturing a redhead. ",
+          "translation": "我都想像妳有一头红发"
+        },
+        {
+          "text": "You must be thinking of someone else. Must be. ",
+          "translation": "-你想成别人了 -一定是"
+        },
+        {
+          "text": "The fake doctor is actually Colonel Helmut Zemo. ",
+          "translation": "这个冒牌医师其实是赫穆齐莫上校"
+        },
+        {
+          "text": "Sokovian Intelligence. ",
+          "translation": "苏科维亚情报员"
+        },
+        {
+          "text": "Zemo ran Echo Scorpion...",
+          "translation": "齐莫领导天蝎回声"
+        },
+        {
+          "text": "a Sokovian covert kill squad. ",
+          "translation": "苏科维亚的秘密刺杀小队"
+        },
+        {
+          "text": "What happened to the real Broussard? ",
+          "translation": "正牌的柏萨德医师呢？"
+        },
+        {
+          "text": "He was found dead in a Berlin hotel room. ",
+          "translation": "他陈尸在柏林一家旅馆房间里"
+        },
+        {
+          "text": "Where police also found a wig and facial prosthesis... ",
+          "translation": "警方也发现一顶假发和脸部植入物"
+        },
+        {
+          "text": "approximating the appearance of one James Buchanan Barnes. ",
+          "translation": "近似詹姆斯巴奇巴恩斯的容貌"
+        },
+        {
+          "text": "Son of a bitch. ",
+          "translation": "王八蛋"
+        },
+        {
+          "text": "Get this to Ross. Yes, boss. ",
+          "translation": "-传给罗斯 -是，老板"
+        },
+        {
+          "text": "This is Raft Prison Control.",
+          "translation": "这是拉夫特监狱控制室"
+        },
+        {
+          "text": "You're cleared for landing, Mr. Stark. ",
+          "translation": "你可以降落了，斯塔克先生"
+        },
+        {
+          "text": "So? You got the files? ",
+          "translation": "如何，收到档案了吗？"
+        },
+        {
+          "text": "Let's reroute the satellites, start facial scanning for this Zemo guy. ",
+          "translation": "更正卫星路线 开始以脸部扫描齐莫"
+        },
+        {
+          "text": "You seriously think I'm gonna listen to you after that fiasco in Leipzig? ",
+          "translation": "经过莱比锡的教训 你真以为我会听你的？"
+        },
+        {
+          "text": "You're lucky you're not in one of these cells. ",
+          "translation": "你没蹲在里面里算你好运"
+        },
+        {
+          "text": "The Futurist, gentlemen! ",
+          "translation": "未来大师驾到，各位"
+        },
+        {
+          "text": "The Futurist is here!",
+          "translation": "未来大师大驾光临"
+        },
+        {
+          "text": "He sees all! ",
+          "translation": "他高瞻远瞩"
+        },
+        {
+          "text": "He knows what's best for you, whether you like it or not. ",
+          "translation": "他完全为你设想，无论你喜不喜欢"
+        },
+        {
+          "text": "Give me a break, Barton. ",
+          "translation": "少来了，巴顿"
+        },
+        {
+          "text": "I had no idea they'd put you here. Come on. ",
+          "translation": "我不知道他们会把你们关在这里"
+        },
+        {
+          "text": "Yeah, well, you knew they'd put us somewhere, Tony. ",
+          "translation": "你总知道他们会把我们关起来吧"
+        },
+        {
+          "text": "Yeah, but not some super-max floating ocean pokey. ",
+          "translation": "但没料到是最高戒备的海上监狱"
+        },
+        {
+          "text": "This place is for maniacs. This is a place for...",
+          "translation": "这里是关疯子的，专门关…"
+        },
+        {
+          "text": "Criminals? ",
+          "translation": "罪犯？"
+        },
+        {
+          "text": "Criminals, Tony. ",
+          "translation": "罪犯，东尼"
+        },
+        {
+          "text": "Think that's the word you're looking for. ",
+          "translation": "你想讲的是这个字眼"
+        },
+        {
+          "text": "Right? ",
+          "translation": "对吧？"
+        },
+        {
+          "text": "That didn't used to mean me. ",
+          "translation": "我以前不是这身分"
+        },
+        {
+          "text": "Or Sam, or Wanda. ",
+          "translation": "山姆和汪达也不是"
+        },
+        {
+          "text": "But here we are. ",
+          "translation": "但我们却在这里"
+        },
+        {
+          "text": "Because you broke the law. Yeah. ",
+          "translation": "-因为你们犯法 -对"
+        },
+        {
+          "text": "I didn't make you. ",
+          "translation": "我可没强迫你们"
+        },
+        {
+          "text": "La, la, la, la, la... You read it, you broke it. ",
+          "translation": "你们看过协定内容却没遵守"
+        },
+        {
+          "text": "You're all grown up, you got a wife and kids.",
+          "translation": "你是成年人，有老婆小孩"
+        },
+        {
+          "text": "I don't understand, why didn't you think about them before you chose the wrong side? ",
+          "translation": "我不懂 选错边之前没想到他们吗？"
+        },
+        {
+          "text": "You gotta watch your back with this guy. ",
+          "translation": "小心这家伙"
+        },
+        {
+          "text": "There's a chance he's gonna break it. ",
+          "translation": "他可能在背后捅你一刀"
+        },
+        {
+          "text": "Hank Pym always said you never can trust a Stark. ",
+          "translation": "汉克皮姆常说别信任姓斯塔克的"
+        },
+        {
+          "text": "Who are you? ",
+          "translation": "你哪位？"
+        },
+        {
+          "text": "Come on, man. ",
+          "translation": "拜托"
+        },
+        {
+          "text": "How's Rhodes?",
+          "translation": "罗德还好吗？"
+        },
+        {
+          "text": "They're flying him to Columbia Medical tomorrow... ",
+          "translation": "他们明天会载他去哥大医院"
+        },
+        {
+          "text": "so fingers crossed. ",
+          "translation": "为他祈祷吧"
+        },
+        {
+          "text": "What do you need? They feed you yet? ",
+          "translation": "你需要什么？他们放饭了吗？"
+        },
+        {
+          "text": "You're the good cop, now? ",
+          "translation": "现在你来扮白脸吗？"
+        },
+        {
+          "text": "I'm just the guy who needs to know where Steve went. ",
+          "translation": "我只想知道史帝夫去哪里"
+        },
+        {
+          "text": "Well, you better go get a bad cop... ",
+          "translation": "你最好找个黑脸来"
+        },
+        {
+          "text": "because you're gonna have to go Mark Fuhrman on my ass...",
+          "translation": "为达目的不择手段的恶警"
+        },
+        {
+          "text": "to get information out of me. Well, I just knocked the A out of their AV. ",
+          "translation": "才能从我这里挖到消息 我刚刚帮监视系统消音了"
+        },
+        {
+          "text": "We got about 30 seconds before they realize it's not their equipment. ",
+          "translation": "30秒后他们才会发现设备出状况"
+        },
+        {
+          "text": "What'd you do? ",
+          "translation": "你做了什么？"
+        },
+        {
+          "text": "Get it back up! ",
+          "translation": "赶快恢复正常"
+        },
+        {
+          "text": "Just look. ",
+          "translation": "看一下"
+        },
+        {
+          "text": "Because that... ",
+          "translation": "因为这个人…"
+        },
+        {
+          "text": "is the fellow who was supposed to interrogate Barnes. ",
+          "translation": "才应该去讯问巴恩斯"
+        },
+        {
+          "text": "Clearly, I made a mistake. Sam, I was wrong.",
+          "translation": "显然我误判了，山姆，我错了"
+        },
+        {
+          "text": "That's a first. ",
+          "translation": "你竟然低头认错"
+        },
+        {
+          "text": "Cap is definitely off the reservation... ",
+          "translation": "队长确实违法犯纪"
+        },
+        {
+          "text": "but he's about to need all the help he can get. ",
+          "translation": "但他即将需要全力协助"
+        },
+        {
+          "text": "We don't know each other very well. You don't have to... ",
+          "translation": "我们不太熟，你不必…"
+        },
+        {
+          "text": "Hey, it's all right. ",
+          "translation": "没关系"
+        },
+        {
+          "text": "Look, I'll tell you... ",
+          "translation": "我愿意告诉你"
+        },
+        {
+          "text": "but you have to go alone and as a friend. ",
+          "translation": "但你必须以朋友的身分单独前往"
+        },
+        {
+          "text": "Easy. ",
+          "translation": "这简单"
+        },
+        {
+          "text": "Stark? ",
+          "translation": "斯塔克？"
+        },
+        {
+          "text": "Did he give you anything on Rogers?",
+          "translation": "他给了你罗杰斯的消息吗？"
+        },
+        {
+          "text": "Nope. Told me to go to hell. ",
+          "translation": "没有，他叫我去死"
+        },
+        {
+          "text": "I'm going back to the compound instead, but you can call me anytime. ",
+          "translation": "我回总部，随时打给我"
+        },
+        {
+          "text": "I'll put you on hold. I like to watch the line blink. ",
+          "translation": "我会让你在线上等 我喜欢看电话闪灯"
+        },
+        {
+          "text": "You remember that time we had to ride back from Rockaway Beach in the back of that freezer truck?",
+          "translation": "记得那次我们搭冷冻车 从海边回家吗？"
+        },
+        {
+          "text": "Was that the time we used our train money to buy hot dogs? ",
+          "translation": "我们拿车钱去买热狗那次吗？"
+        },
+        {
+          "text": "You blew three bucks trying to win that stuffed bear for a redhead. ",
+          "translation": "你花三块钱想赢那只绒毛熊 送给一个红发妹"
+        },
+        {
+          "text": "What was her name, again? ",
+          "translation": "她叫什么名字？"
+        },
+        {
+          "text": "Dolores. You called her Dot. ",
+          "translation": "桃乐丝，你都叫她小桃子"
+        },
+        {
+          "text": "She's gotta be a hundred years old right now. ",
+          "translation": "她现在一定当阿祖了"
+        },
+        {
+          "text": "So are we, pal. ",
+          "translation": "我们也是啊"
+        },
+        {
+          "text": "He can't have been here more than a few hours.",
+          "translation": "他到这里顶多几小时"
+        },
+        {
+          "text": "Long enough to wake them up. ",
+          "translation": "足以把他们叫醒了"
+        },
+        {
+          "text": "You ready? ",
+          "translation": "准备好了吗？"
+        },
+        {
+          "text": "Yeah. ",
+          "translation": "好了"
+        },
+        {
+          "text": "You seem a little defensive. ",
+          "translation": "你看起来有点紧绷"
+        },
+        {
+          "text": "It's been a long day. ",
+          "translation": "今天发生太多事了"
+        },
+        {
+          "text": "At ease, Soldier. I'm not currently after you. ",
+          "translation": "放轻松，战士，我不是来追你"
+        },
+        {
+          "text": "Then why are you here? ",
+          "translation": "那你来做什么？"
+        },
+        {
+          "text": "Could be your story's not so crazy. ",
+          "translation": "我发现你的说法没那么不可理喻"
+        },
+        {
+          "text": "Maybe. ",
+          "translation": "或许吧"
+        },
+        {
+          "text": "Ross has no idea I'm here. I'd like to keep it that way. ",
+          "translation": "罗斯不知道我在这里 最好继续瞒著他"
+        },
+        {
+          "text": "Otherwise, I gotta arrest myself.",
+          "translation": "不然就换我被捕了"
+        },
+        {
+          "text": "Well, that sounds like a lot of paperwork. ",
+          "translation": "听起来手续挺麻烦的"
+        },
+        {
+          "text": "It's good to see you, Tony. ",
+          "translation": "很高兴见到你，东尼"
+        },
+        {
+          "text": "You too, Cap. ",
+          "translation": "我也一样，队长"
+        },
+        {
+          "text": "Hey, Manchurian Candidate, you're killing me. ",
+          "translation": "神枪手，你会杀死我"
+        },
+        {
+          "text": "There's a truce here. You can drop... ",
+          "translation": "我们休战了，放下…"
+        },
+        {
+          "text": "I got heat signatures. ",
+          "translation": "有生命迹象"
+        },
+        {
+          "text": "How many? ",
+          "translation": "几个？"
+        },
+        {
+          "text": "Uh, one. ",
+          "translation": "一个"
+        },
+        {
+          "text": "If it's any comfort, they died in their sleep. ",
+          "translation": "值得安慰的是，他们在睡梦中死去"
+        },
+        {
+          "text": "Did you really think I wanted more of you?",
+          "translation": "你们真以为我要更多的战士吗？"
+        },
+        {
+          "text": "What the hell? ",
+          "translation": "搞什么？"
+        },
+        {
+          "text": "I'm grateful to them, though. ",
+          "translation": "不过我很感激他们"
+        },
+        {
+          "text": "They brought you here. ",
+          "translation": "他们把你们引来"
+        },
+        {
+          "text": "Please, Captain. ",
+          "translation": "拜托，队长"
+        },
+        {
+          "text": "The Soviets built this chamber to withstand the launch blast of UR-100 rockets. ",
+          "translation": "这地方是苏联建的 能抵挡UR-100火箭的发射威力"
+        },
+        {
+          "text": "I'm betting I could beat that. ",
+          "translation": "我绝对可以轰掉它"
+        },
+        {
+          "text": "Oh, I'm sure you could, Mr. Stark. ",
+          "translation": "我相信你可以，斯塔克先生"
+        },
+        {
+          "text": "Given time. ",
+          "translation": "如果你有时间的话"
+        },
+        {
+          "text": "But then you'd never know why you came.",
+          "translation": "但那样你就无法得知你为何而来"
+        },
+        {
+          "text": "You killed innocent people in Vienna just to bring us here? ",
+          "translation": "你在维也纳滥杀无辜 就为了把我们引来？"
+        },
+        {
+          "text": "I've thought about nothing else for over a year. ",
+          "translation": "一年多来我心无旁骛"
+        },
+        {
+          "text": "I studied you. ",
+          "translation": "专心研究你"
+        },
+        {
+          "text": "I followed you. ",
+          "translation": "跟踪你"
+        },
+        {
+          "text": "But now that you're standing here... ",
+          "translation": "但现在你站在这里"
+        },
+        {
+          "text": "I just realized... ",
+          "translation": "我才明白"
+        },
+        {
+          "text": "there's a bit of green in the blue of your eyes. ",
+          "translation": "你的蓝眼珠里掺杂了一点绿色"
+        },
+        {
+          "text": "How nice to find a flaw. ",
+          "translation": "发现瑕疵的感觉真爽"
+        },
+        {
+          "text": "You're Sokovian.",
+          "translation": "你是苏科维亚人"
+        },
+        {
+          "text": "Is that what this is about? ",
+          "translation": "搞了半天就是为了这个？"
+        },
+        {
+          "text": "Sokovia was a failed state long before you blew it to hell. ",
+          "translation": "苏科维亚早在你毁掉它之前 就已瓦解"
+        },
+        {
+          "text": "No. ",
+          "translation": "不"
+        },
+        {
+          "text": "I'm here because I made a promise. ",
+          "translation": "我来是因为我许下一个承诺"
+        },
+        {
+          "text": "You lost someone? ",
+          "translation": "你失去了某个心爱的人？"
+        },
+        {
+          "text": "I lost everyone. ",
+          "translation": "我失去了所有人"
+        },
+        {
+          "text": "And so will you. ",
+          "translation": "你也会一样"
+        },
+        {
+          "text": "An empire toppled by its enemies can rise again. ",
+          "translation": "被外敌推翻的帝国能再崛起"
+        },
+        {
+          "text": "But one which crumbles from within? ",
+          "translation": "但若是因内斗而衰败..."
+        },
+        {
+          "text": "That's dead. ",
+          "translation": "那就死路一条"
+        },
+        {
+          "text": "Forever.",
+          "translation": "永不得再起"
+        },
+        {
+          "text": "I know that road. ",
+          "translation": "我认得这条路"
+        },
+        {
+          "text": "What is this? ",
+          "translation": "这是什么？"
+        },
+        {
+          "text": "Help my wife. ",
+          "translation": "救我太太"
+        },
+        {
+          "text": "Please. Help. ",
+          "translation": "拜托，救命"
+        },
+        {
+          "text": "Sergeant Barnes? ",
+          "translation": "巴恩斯中士？"
+        },
+        {
+          "text": "Howard! ",
+          "translation": "霍华"
+        },
+        {
+          "text": "Howard! ",
+          "translation": "霍华"
+        },
+        {
+          "text": "No, Tony. ",
+          "translation": "不，东尼"
+        },
+        {
+          "text": "Did you know? ",
+          "translation": "你知道吗？"
+        },
+        {
+          "text": "I didn't know it was him. ",
+          "translation": "我不知道是他"
+        },
+        {
+          "text": "Don't bullshit me, Rogers. Did you know? ",
+          "translation": "少唬弄我，罗杰斯，你知道吗？"
+        },
+        {
+          "text": "Yes.",
+          "translation": "知道"
+        },
+        {
+          "text": "Get out of here! ",
+          "translation": "快出去"
+        },
+        {
+          "text": "It wasn't him, Tony. ",
+          "translation": "凶手不是他，东尼"
+        },
+        {
+          "text": "HYDRA had control of his mind! Move! ",
+          "translation": "-九头蛇集团控制了他的心智 -让开"
+        },
+        {
+          "text": "It wasn't him! ",
+          "translation": "不是他干的"
+        },
+        {
+          "text": "Left boot jet failing. ",
+          "translation": "左脚喷射器失灵"
+        },
+        {
+          "text": "Flight systems compromised. ",
+          "translation": "飞行系统受损"
+        },
+        {
+          "text": "Ah, crap. ",
+          "translation": "搞屁啊"
+        },
+        {
+          "text": "He's not gonna stop. Go. ",
+          "translation": "他不会善罢甘休，快走"
+        },
+        {
+          "text": "Come on, come on. ",
+          "translation": "快啊"
+        },
+        {
+          "text": "Targeting system's knackered, boss. ",
+          "translation": "瞄准系统严重受损，老板"
+        },
+        {
+          "text": "I'm eyeballing it. ",
+          "translation": "我用肉眼瞄准"
+        },
+        {
+          "text": "Do you even remember them?",
+          "translation": "你记得他们吗？"
+        },
+        {
+          "text": "I remember all of them. ",
+          "translation": "他们每个人我都记得"
+        },
+        {
+          "text": "This isn't gonna change what happened. ",
+          "translation": "这样也改变不了已经发生的事"
+        },
+        {
+          "text": "I don't care. ",
+          "translation": "我不管"
+        },
+        {
+          "text": "He killed my mom. ",
+          "translation": "他杀了我妈"
+        },
+        {
+          "text": "You should have seen his little face. Just try, okay? ",
+          "translation": "你该看看他的小脸蛋 尽快赶过来吧"
+        },
+        {
+          "text": "I'm going to bed. ",
+          "translation": "我要睡了"
+        },
+        {
+          "text": "I love you. ",
+          "translation": "我爱你"
+        },
+        {
+          "text": "I almost killed the wrong man. ",
+          "translation": "我差点杀错人"
+        },
+        {
+          "text": "Hardly an innocent one. ",
+          "translation": "他也不算无辜"
+        },
+        {
+          "text": "This is all you wanted? ",
+          "translation": "这就是你要的 （讯息已删除）"
+        },
+        {
+          "text": "To see them rip each other apart.",
+          "translation": "看他们自相残杀"
+        },
+        {
+          "text": "My father lived outside the city. ",
+          "translation": "我父亲住在郊外"
+        },
+        {
+          "text": "I thought we would be safe there. ",
+          "translation": "我以为在那里很安全"
+        },
+        {
+          "text": "My son was excited. ",
+          "translation": "我儿子好兴奋"
+        },
+        {
+          "text": "He could see the Iron Man from the car window. ",
+          "translation": "他能从车窗里看到钢铁侠"
+        },
+        {
+          "text": "I told my wife, \"Don't worry. ",
+          "translation": "我跟我老婆说，别担心"
+        },
+        {
+          "text": "\"They're fighting in the city. We're miles from harm.\" ",
+          "translation": "他们在城市里打，我们离得很远"
+        },
+        {
+          "text": "When the dust cleared... ",
+          "translation": "当混战结束"
+        },
+        {
+          "text": "and the screaming stopped...",
+          "translation": "尖叫声停歇"
+        },
+        {
+          "text": "it took me two days until I found their bodies. ",
+          "translation": "我花了两天才找到他们的遗体"
+        },
+        {
+          "text": "My father... ",
+          "translation": "我父亲…"
+        },
+        {
+          "text": "still holding my wife and son in his arms. ",
+          "translation": "怀里还抱著我老婆和儿子"
+        },
+        {
+          "text": "And the Avengers? ",
+          "translation": "复仇者联盟呢？"
+        },
+        {
+          "text": "They went home. ",
+          "translation": "他们拍拍屁股回家"
+        },
+        {
+          "text": "I knew I couldn't kill them. ",
+          "translation": "我知道我杀不了他们"
+        },
+        {
+          "text": "More powerful men than me have tried. ",
+          "translation": "能力比我强的人都无能为力了"
+        },
+        {
+          "text": "But, if I could get them to kill each other... ",
+          "translation": "但我如果能让他们自相残杀…"
+        },
+        {
+          "text": "I'm sorry about your father.",
+          "translation": "很遗憾令尊死了"
+        },
+        {
+          "text": "He seemed a good man. ",
+          "translation": "他看来是个好人"
+        },
+        {
+          "text": "With a dutiful son. ",
+          "translation": "有个孝顺的儿子"
+        },
+        {
+          "text": "Vengeance has consumed you. ",
+          "translation": "仇恨让你丧心病狂"
+        },
+        {
+          "text": "It's consuming them. ",
+          "translation": "也害他们失去理智"
+        },
+        {
+          "text": "I am done letting it consume me. ",
+          "translation": "我不要重蹈覆辙"
+        },
+        {
+          "text": "Justice will come soon enough. ",
+          "translation": "正义很快就会实现"
+        },
+        {
+          "text": "Tell that to the dead. ",
+          "translation": "去跟死掉的人说吧"
+        },
+        {
+          "text": "The living are not done with you, yet. ",
+          "translation": "活人还没跟你算帐"
+        },
+        {
+          "text": "You can't beat him hand-to-hand. ",
+          "translation": "你徒手打不赢他"
+        },
+        {
+          "text": "Analyze his fight pattern. ",
+          "translation": "分析他的打斗模式"
+        },
+        {
+          "text": "Scanning.",
+          "translation": "扫描中"
+        },
+        {
+          "text": "Countermeasures ready. ",
+          "translation": "反抗程式就绪"
+        },
+        {
+          "text": "Let's kick his ass. ",
+          "translation": "我们来海扁他一顿"
+        },
+        {
+          "text": "He's my friend. ",
+          "translation": "他是我朋友"
+        },
+        {
+          "text": "So was I. ",
+          "translation": "我原本也是啊"
+        },
+        {
+          "text": "Stay down. Final warning. ",
+          "translation": "别再反抗，最后警告"
+        },
+        {
+          "text": "I could do this all day. ",
+          "translation": "我可以陪你耗一整天"
+        },
+        {
+          "text": "That shield doesn't belong to you. ",
+          "translation": "那块盾牌不属于你"
+        },
+        {
+          "text": "You don't deserve it. ",
+          "translation": "你不配"
+        },
+        {
+          "text": "My father made that shield! ",
+          "translation": "那盾牌是我父亲做的"
+        },
+        {
+          "text": "Meals at 8 and 5. ",
+          "translation": "早上8点和下午5点用餐"
+        },
+        {
+          "text": "Toilet privileges twice a day. ",
+          "translation": "一天上两次厕所"
+        },
+        {
+          "text": "Raise your voice, zap.",
+          "translation": "敢给我大小声，电击伺候"
+        },
+        {
+          "text": "Touch the glass, zap. ",
+          "translation": "触摸玻璃，电击伺候"
+        },
+        {
+          "text": "You step out of line, you deal with me. ",
+          "translation": "敢动歪脑筋，我就亲自处置你"
+        },
+        {
+          "text": "Please, step out of line, hmm? ",
+          "translation": "有种放马过来"
+        },
+        {
+          "text": "So how does it feel? ",
+          "translation": "感觉怎么样？"
+        },
+        {
+          "text": "To spend all that time, all that effort... ",
+          "translation": "耗尽时间与精力…"
+        },
+        {
+          "text": "to see it fail so spectacularly? ",
+          "translation": "却输得如此凄惨？"
+        },
+        {
+          "text": "Did it? ",
+          "translation": "有吗？"
+        },
+        {
+          "text": "It's just the first pass. Yeah. ",
+          "translation": "-这只是原型 -嗯"
+        },
+        {
+          "text": "Give me some feedback, anything you think of.",
+          "translation": "尽管提出你的需求"
+        },
+        {
+          "text": "Shock absorption, lateral movement. ",
+          "translation": "像是强化震力吸收，横向动作"
+        },
+        {
+          "text": "Cup holder? ",
+          "translation": "还是加个置杯架？"
+        },
+        {
+          "text": "You may wanna think about some AC down in... ",
+          "translation": "可以装个冷气…"
+        },
+        {
+          "text": "Ow. ",
+          "translation": "哎哟。"
+        },
+        {
+          "text": "Let's go. I'll give you a hand. ",
+          "translation": "起来，我扶你"
+        },
+        {
+          "text": "No. Don't help me. ",
+          "translation": "不，别帮我"
+        },
+        {
+          "text": "Ah. ",
+          "translation": "啊。"
+        },
+        {
+          "text": "138. ",
+          "translation": "138次"
+        },
+        {
+          "text": "138 combat missions. That's how many I've flown, Tony. ",
+          "translation": "我飞了138次战斗任务，东尼"
+        },
+        {
+          "text": "Every one of them could've been my last, but I flew them.",
+          "translation": "每次都可能是最后一次 但我还是挺身而出"
+        },
+        {
+          "text": "Because the fight needed to be fought. ",
+          "translation": "因为非战不可"
+        },
+        {
+          "text": "It's the same with these Accords. ",
+          "translation": "这项协定也一样"
+        },
+        {
+          "text": "I signed because it was the right thing to do. ",
+          "translation": "我签是因为它是对的"
+        },
+        {
+          "text": "And yeah, this sucks. This is, uh... ",
+          "translation": "不过这样实在太惨了"
+        },
+        {
+          "text": "This is a bad beat. ",
+          "translation": "让人深感挫折"
+        },
+        {
+          "text": "But it hasn't changed my mind. ",
+          "translation": "但我没改变心意"
+        },
+        {
+          "text": "I don't think. ",
+          "translation": "没有"
+        },
+        {
+          "text": "You okay? Oh, yeah. ",
+          "translation": "-还好吗？ -还好"
+        },
+        {
+          "text": "Are you Tony Stank?",
+          "translation": "你是东尼史坦克吗？"
+        },
+        {
+          "text": "Yes, this is Tony Stank. You're in the right place. ",
+          "translation": "对，这是东尼史坦克，就是这里"
+        },
+        {
+          "text": "Thank you for that! ",
+          "translation": "谢谢你喔"
+        },
+        {
+          "text": "Never dropping that, by the way. ",
+          "translation": "千万别忘记"
+        },
+        {
+          "text": "\"Table for one, Mr. Stank. \"Please, by the bathroom.\" ",
+          "translation": "“屎坦克先生一位 请坐厕所外面”"
+        },
+        {
+          "text": "Tony... ",
+          "translation": "东尼"
+        },
+        {
+          "text": "I'm glad you're back at the compound. ",
+          "translation": "很高兴你回到总部"
+        },
+        {
+          "text": "I don't like the idea of you rattling around a mansion by yourself. ",
+          "translation": "我不希望你独自在豪宅里闲晃"
+        },
+        {
+          "text": "We all need family.",
+          "translation": "我们都需要家人"
+        },
+        {
+          "text": "The Avengers are yours. Maybe more so than mine. ",
+          "translation": "复仇者联盟是你的 比起我更是如此"
+        },
+        {
+          "text": "I've been on my own since I was 18. ",
+          "translation": "我18岁起就自立更生"
+        },
+        {
+          "text": "I never really fit in anywhere, even in the Army. ",
+          "translation": "始终缺乏归属感 就连在军队也一样"
+        },
+        {
+          "text": "My faith's in people, I guess. ",
+          "translation": "我想我对人有信心"
+        },
+        {
+          "text": "Individuals. ",
+          "translation": "不同的人"
+        },
+        {
+          "text": "And I'm happy to say that, for the most part... ",
+          "translation": "我很高兴，大致上…"
+        },
+        {
+          "text": "they haven't let me down. ",
+          "translation": "他们都没让我失望"
+        },
+        {
+          "text": "Which is why I can't let them down either.",
+          "translation": "所以我也不能让他们失望"
+        },
+        {
+          "text": "Locks can be replaced, but maybe they shouldn't. ",
+          "translation": "锁固然能换，但或许不应该换"
+        },
+        {
+          "text": "I know I hurt you, Tony. ",
+          "translation": "我知道我伤害了你，东尼"
+        },
+        {
+          "text": "I guess I thought by not telling you about your parents... ",
+          "translation": "我以为不跟你说你父母的死因"
+        },
+        {
+          "text": "I was sparing you... ",
+          "translation": "是在保护你"
+        },
+        {
+          "text": "but I can see now that I was really sparing myself. ",
+          "translation": "现在才明白，我是想保护自己"
+        },
+        {
+          "text": "And I'm sorry. ",
+          "translation": "我很抱歉"
+        },
+        {
+          "text": "Hopefully one day you can understand.",
+          "translation": "希望有一天你能理解"
+        },
+        {
+          "text": "I wish we agreed on the Accords. I really do. ",
+          "translation": "真希望我们对协定的看法一致 真的"
+        },
+        {
+          "text": "I know you're doing what you believe in, and that's all any of us can do. ",
+          "translation": "我知道你在捍卫自己的信念 我们都一样"
+        },
+        {
+          "text": "That's all any of us should. ",
+          "translation": "我们都应该那么做"
+        },
+        {
+          "text": "Priority call from Secretary Ross. ",
+          "translation": "罗斯国务卿紧急来电"
+        },
+        {
+          "text": "There's been a breach at the Raft prison. ",
+          "translation": "拉夫特监狱遭人入侵"
+        },
+        {
+          "text": "Yeah, put him through. ",
+          "translation": "好，转过来"
+        },
+        {
+          "text": "Tony, we have a problem.",
+          "translation": "东尼，我们碰上麻烦了"
+        },
+        {
+          "text": "Uh, please hold. No, don't. ",
+          "translation": "-请稍等 -不，不要"
+        },
+        {
+          "text": "So no matter what... ",
+          "translation": "无论如何"
+        },
+        {
+          "text": "I promise you... ",
+          "translation": "我向你保证"
+        },
+        {
+          "text": "if you need us... ",
+          "translation": "如果你需要我们"
+        },
+        {
+          "text": "if you need me... ",
+          "translation": "如果你需要我"
+        },
+        {
+          "text": "I'll be there. ",
+          "translation": "我都会挺身而出"
+        },
+        {
+          "text": "You sure about this? ",
+          "translation": "你确定吗？"
+        },
+        {
+          "text": "I can't trust my own mind. ",
+          "translation": "我无法相信自己的心智"
+        },
+        {
+          "text": "So, until they figure out how to get this stuff out of my head... ",
+          "translation": "在有人能破解我脑袋里的程式之前"
+        },
+        {
+          "text": "I think going back under is the best thing. ",
+          "translation": "回去冬眠是最好的办法"
+        },
+        {
+          "text": "For everybody.",
+          "translation": "对大家都好"
+        },
+        {
+          "text": "Thank you for this. ",
+          "translation": "谢谢你帮忙"
+        },
+        {
+          "text": "Your friend and my father... ",
+          "translation": "你朋友和我父亲…"
+        },
+        {
+          "text": "they were both victims. ",
+          "translation": "都是受害者"
+        },
+        {
+          "text": "If I can help one of them find peace... ",
+          "translation": "如果能帮他们求得平静…"
+        },
+        {
+          "text": "You know, if they find out he's here... ",
+          "translation": "要是他们发现他在这里"
+        },
+        {
+          "text": "they'll come for him. ",
+          "translation": "就会来抓他"
+        },
+        {
+          "text": "Let them try. ",
+          "translation": "他们尽管试试看"
+        },
+        {
+          "text": "Hey, shady baby I'm hot like the prodigal son ",
+          "translation": "嘿，神秘的宝贝，我像浪子一样热血沸腾。"
+        },
+        {
+          "text": "Pick a petal Eenie, meenie, miney, moe",
+          "translation": "摘下一片花瓣，点兵点将。"
+        },
+        {
+          "text": "And flower You're the chosen one ",
+          "translation": "花儿啊，你是被选中的那一个。"
+        },
+        {
+          "text": "Well, your left hand's free And your right's in a grip ",
+          "translation": "你的左手空着，右手却攥紧了。"
+        },
+        {
+          "text": "With another left hand Watch his right hand slip ",
+          "translation": "又一只左手伸出，看他的右手滑开。"
+        },
+        {
+          "text": "Towards his gun ",
+          "translation": "朝他的枪伸去。"
+        },
+        {
+          "text": "Oh, no ",
+          "translation": "哦，不。"
+        },
+        {
+          "text": "I tackle, we tussle Oh, my days, we're rolling ",
+          "translation": "我扑上去，我们扭作一团。天哪，我们滚倒在地。"
+        },
+        {
+          "text": "My right hand's gripped on his Colt Single Action Army ",
+          "translation": "我的右手攥着他那把柯尔特单动陆军左轮。"
+        },
+        {
+          "text": "Oh, no",
+          "translation": "哦，不。"
+        },
+        {
+          "text": "Well, your left hand's free And your right's in a grip ",
+          "translation": "你的左手空着，右手却攥紧了。"
+        },
+        {
+          "text": "With another left hand Watch his right hand slip ",
+          "translation": "又一只左手伸出，看他的右手滑开。"
+        },
+        {
+          "text": "Towards his gun ",
+          "translation": "朝他的枪伸去。"
+        },
+        {
+          "text": "Oh, no ",
+          "translation": "哦，不。"
+        },
+        {
+          "text": "N-E-O, O-M-G Gee whiz ",
+          "translation": "N-E-O，天哪，我的天。"
+        },
+        {
+          "text": "Girl, you're the one for me ",
+          "translation": "姑娘，你是我的意中人。"
+        },
+        {
+          "text": "Though your man's bigger than I am ",
+          "translation": "虽然你的男人比我高大。"
+        },
+        {
+          "text": "Oh, my days He disagrees ",
+          "translation": "天哪，他不同意。"
+        },
+        {
+          "text": "Oh, no ",
+          "translation": "哦，不。"
+        },
+        {
+          "text": "Speak easy ",
+          "translation": "放轻松说。"
+        },
+        {
+          "text": "Well, my left hand's free ",
+          "translation": "我的左手还空着。"
+        },
+        {
+          "text": "Oh",
+          "translation": "哦。"
+        },
+        {
+          "text": "Well, my left hand's free ",
+          "translation": "我的左手还空着。"
+        },
+        {
+          "text": "Oh ",
+          "translation": "哦。"
+        },
+        {
+          "text": "Well, my left hand's free ",
+          "translation": "我的左手还空着。"
+        },
+        {
+          "text": "Oh ",
+          "translation": "哦。"
+        },
+        {
+          "text": "Oh, no ",
+          "translation": "哦，不。"
+        },
+        {
+          "text": "Hey, shady baby I'm hot like the prodigal son ",
+          "translation": "嘿，神秘的宝贝，我像浪子一样热血沸腾。"
+        },
+        {
+          "text": "Pick a petal Eenie, meenie, miney, moe ",
+          "translation": "摘下一片花瓣，点兵点将。"
+        },
+        {
+          "text": "And flower You're the chosen one ",
+          "translation": "花儿啊，你是被选中的那一个。"
+        },
+        {
+          "text": "Well, your left hand's free ",
+          "translation": "你的左手还空着。"
+        },
+        {
+          "text": "Oh ",
+          "translation": "哦。"
+        },
+        {
+          "text": "Well, my left hand's free ",
+          "translation": "我的左手还空着。"
+        },
+        {
+          "text": "Oh",
+          "translation": "哦。"
+        },
+        {
+          "text": "Well, my left hand's free ",
+          "translation": "我的左手还空着。"
+        },
+        {
+          "text": "Oh ",
+          "translation": "哦。"
+        },
+        {
+          "text": "Well, my left hand's free ",
+          "translation": "我的左手还空着。"
+        },
+        {
+          "text": "Oh ",
+          "translation": "哦。"
+        },
+        {
+          "text": "Well, my left hand's free ",
+          "translation": "我的左手还空着。"
+        },
+        {
+          "text": "Oh ",
+          "translation": "哦。"
+        },
+        {
+          "text": "Oh, no ",
+          "translation": "哦，不。"
+        },
+        {
+          "text": "Who was it? Who hit you? ",
+          "translation": "是谁打你？"
+        },
+        {
+          "text": "Some guy. ",
+          "translation": "一个人"
+        },
+        {
+          "text": "So itchy, man, God. ",
+          "translation": "靠，痒死了"
+        },
+        {
+          "text": "What's \"some guy's\" name? Uh, Steve. ",
+          "translation": "那个人叫什么？ 史帝夫"
+        },
+        {
+          "text": "Steve? From 12-C?",
+          "translation": "史帝夫？住12-C的那个吗？"
+        },
+        {
+          "text": "With the overbite? No, no, no. ",
+          "translation": "-牙齿咬合不正那个？ -不是…"
+        },
+        {
+          "text": "You don't know him. He's from Brooklyn. ",
+          "translation": "妳不认识啦，他布鲁克林人"
+        },
+        {
+          "text": "Ouch. ",
+          "translation": "好疼"
+        },
+        {
+          "text": "Well... ",
+          "translation": "好吧"
+        },
+        {
+          "text": "I hope you got a few good licks in. ",
+          "translation": "希望你也赏了他几拳"
+        },
+        {
+          "text": "Yeah, I got quite a few in, actually. ",
+          "translation": "有啊，卯起来扁"
+        },
+        {
+          "text": "His friend was huge. Like huge. ",
+          "translation": "他朋友好大只，无敌大只佬"
+        },
+        {
+          "text": "That's way better. Thank you. ",
+          "translation": "好多了，谢谢"
+        },
+        {
+          "text": "Okay, tough guy. ",
+          "translation": "不客气，小猛男"
+        },
+        {
+          "text": "Love you, May. Hey, can you shut the door?",
+          "translation": "我爱妳，梅婶 可以关门吗？"
+        }
+      ]
+    }
+  ]
+}

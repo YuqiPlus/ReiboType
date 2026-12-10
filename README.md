@@ -30,6 +30,18 @@ ReiboType 是一款面向简体中文、英语、日语和韩语的 Windows 打�
 
 构建安装包时，在编译程序后用 [Inno Setup](https://jrsoftware.org/inno-setup/downloads) 的 `ISCC.exe` 编译 `Installer.iss`，产物在 `releases` 目录。若编译器的 `Languages` 目录没有 `ChineseSimplified.isl`，可从 [Inno Setup 6.7.4 的简体中文语言文件](https://raw.githubusercontent.com/jrsoftware/issrc/is-6_7_4/Files/Languages/Unofficial/ChineseSimplified.isl) 下载。
 
+## 网页版
+
+Vue 版本在 `web/`。使用 [Node.js](https://nodejs.org/) 22.18 以上的 22.x 版本，或 24.12 及以上版本。从仓库根目录运行以下命令。
+
+```sh
+cd web
+npm ci
+npm run dev
+```
+
+`npm run build` 生成 `web/dist/`，可部署到 HTTPS 静态站点。用 `npm run preview` 可在本机检查构建和离线功能。网页版共用 `materials/` 目录格式和素材源。导入素材、下载缓存和偏好保存在当前浏览器，清除站点数据会清除本地副本。
+
 ## 许可与商业授权
 
 ReiboType 的自有程序代码采用 [Sustainable Use License 1.0（SUL-1.0）](LICENSE)。

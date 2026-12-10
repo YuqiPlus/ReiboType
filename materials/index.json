@@ -1092,6 +1092,755 @@
       "category": "漫威",
       "title": "蜘蛛侠：崭新之日",
       "sha256": "e0700c052bf0d679727d0c88f024aafab5b54af96e26eabd7333e502c2620bbd"
+    },
+    {
+      "id": "attack-on-titan-episode-001",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 01 集",
+      "sha256": "c5359a0f16ed51ac6b0bec6b1d95a362b08d4274f700865491b3b653156a1b88"
+    },
+    {
+      "id": "attack-on-titan-episode-002",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 02 集",
+      "sha256": "67001f870b626b5bbeea0a6b46343746b30466a07b674bd9053b7d2f1c5233ea"
+    },
+    {
+      "id": "attack-on-titan-episode-003",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 03 集",
+      "sha256": "c0dd1f61d8e4df27d5f48e5f991df94bf478bc9337692d46937ef20520a7786f"
+    },
+    {
+      "id": "attack-on-titan-episode-004",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 04 集",
+      "sha256": "8fe058424824c12ba26ba934b2047e67abcea5820fc25d1c35cd38e10b3750fe"
+    },
+    {
+      "id": "attack-on-titan-episode-005",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 05 集",
+      "sha256": "7b7655ea036e6c6e9835e581b525c9a1a84f6dafa57f3eb835012d50b18464f4"
+    },
+    {
+      "id": "attack-on-titan-episode-006",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 06 集",
+      "sha256": "5645da555a300e9aee3f93cc46f2dfdfcbdb61fa0d1dea1620780fa009418250"
+    },
+    {
+      "id": "attack-on-titan-episode-007",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 07 集",
+      "sha256": "a89ff441066c0dee359b9e20e7531693cf10bde635784ca19c1fabfc7584334e"
+    },
+    {
+      "id": "attack-on-titan-episode-008",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 08 集",
+      "sha256": "4b7d90bb84e07f63a74a623fe00e81bfeae5c21a2cf123ae73472eb1a31de283"
+    },
+    {
+      "id": "attack-on-titan-episode-009",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 09 集",
+      "sha256": "ee3693b54d5dd7a5bf2557b8eb3b4dca81b5eb3130fb4c45d335e87e5dedd44e"
+    },
+    {
+      "id": "attack-on-titan-episode-010",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 10 集",
+      "sha256": "f9d9b3c7a2fd8dd0f4906925a7b2bd7e46e2649879cfd50565df569d8ae1bbb8"
+    },
+    {
+      "id": "attack-on-titan-episode-011",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 11 集",
+      "sha256": "f42be616c0d1f96401d37e727a707bfbba62f62a70e3cccad91c0b19a1bb93f1"
+    },
+    {
+      "id": "attack-on-titan-episode-012",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 12 集",
+      "sha256": "19dfc40604f42e347fd31f6e7594126e330f9edcf00f990d2e32f85e30826552"
+    },
+    {
+      "id": "attack-on-titan-episode-013",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 13 集",
+      "sha256": "6c2f3fc0e7f09d215770673a0f118eacfa2954fcc3d8fb8332d5c22ed52b4074"
+    },
+    {
+      "id": "attack-on-titan-episode-014",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 14 集",
+      "sha256": "6021669fdf8018b3d3fef957e330362fc8b581c5be0dd4c1b155a59c9077037d"
+    },
+    {
+      "id": "attack-on-titan-episode-015",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 15 集",
+      "sha256": "083f3b0d9d9934c312fb224e36bffe9b6099b235aa4975275459228adca215a4"
+    },
+    {
+      "id": "attack-on-titan-episode-016",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 16 集",
+      "sha256": "03721fd00bfbfc2f2cb5221ca41ccf3662d83b163a8ca42403cb8445e17266f7"
+    },
+    {
+      "id": "attack-on-titan-episode-017",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 17 集",
+      "sha256": "3257a440c2b4a68946fd47740fe312d7b073ee1fe1f71336c1d268525226f4c3"
+    },
+    {
+      "id": "attack-on-titan-episode-018",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 18 集",
+      "sha256": "67b3ab3186c236fd5b2468ed91c7cc12312c8f9c162434c8a41aa2c9ef95c91a"
+    },
+    {
+      "id": "attack-on-titan-episode-019",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 19 集",
+      "sha256": "7bb7827a88b88b7d1277639fae2bada7ee5bbd803169d0be77cceae82dc6d49c"
+    },
+    {
+      "id": "attack-on-titan-episode-020",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 20 集",
+      "sha256": "bbca4b4e4dba540ca63e6fb6aab75a3c85992e51f9e70c20be37a1f51c768015"
+    },
+    {
+      "id": "attack-on-titan-episode-021",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 21 集",
+      "sha256": "32c0ed84d96e7fa2ff70de6860496ab1b11608d57f99d6a286965cd2dd18c91f"
+    },
+    {
+      "id": "attack-on-titan-episode-022",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 22 集",
+      "sha256": "ee1a576ef26276109314b1e3cfb5b696e5a5f59259f68c856f9308a91727be1a"
+    },
+    {
+      "id": "attack-on-titan-episode-023",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 23 集",
+      "sha256": "4d70b4c6a846a932563e05e76f0bcd354123bfffce45b5403f04ba863c4296b0"
+    },
+    {
+      "id": "attack-on-titan-episode-024",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 24 集",
+      "sha256": "cc86428e010d2f0cdef83fbe8b4bd3aaa8719b6ca43efac8032e09bac7ec7a0e"
+    },
+    {
+      "id": "attack-on-titan-episode-025",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 25 集",
+      "sha256": "9c19744393fc56bc2ccc36252709aacca1c1939bf941e6bbd2520f23645e52c8"
+    },
+    {
+      "id": "attack-on-titan-episode-026",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 26 集",
+      "sha256": "d48dc5b1b91ede90ee20f4f9117d5ee3b79b5b0221f3245f934eae1e8e931b1f"
+    },
+    {
+      "id": "attack-on-titan-episode-027",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 27 集",
+      "sha256": "e7f00aeaab9349d23a5e327727b154698e0e64ef60110ec004f5a80da19a7b25"
+    },
+    {
+      "id": "attack-on-titan-episode-028",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 28 集",
+      "sha256": "1881fbcd7283f5fb15d276325b78897d4bd96963f78e0d76a563c19d7b455035"
+    },
+    {
+      "id": "attack-on-titan-episode-029",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 29 集",
+      "sha256": "4613b1d185330338d4c5f83cea029b5ead242c52fefc9c6f6d72b168f98f1eb7"
+    },
+    {
+      "id": "attack-on-titan-episode-030",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 30 集",
+      "sha256": "7db657533957a3adaf06f54d8c88ea793cf9282f3433d6809b9592c7dac3bcfb"
+    },
+    {
+      "id": "attack-on-titan-episode-031",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 31 集",
+      "sha256": "36a51db5397fed374b91eebbb9421f12e0a97a38e18c3f378e3f28ddd1c95c8c"
+    },
+    {
+      "id": "attack-on-titan-episode-032",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 32 集",
+      "sha256": "b478d6003f191620b1f9fc7a70ded5d166511da30afa17832b598a5d2b7e387d"
+    },
+    {
+      "id": "attack-on-titan-episode-033",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 33 集",
+      "sha256": "4f67daef0c7991cc00fa5ae7a609e3d893ccd893cdef5ec0e9a432b6e44759eb"
+    },
+    {
+      "id": "attack-on-titan-episode-034",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 34 集",
+      "sha256": "27cc579e1fa3bc97f66417db54269855c1b466860f204dc8129d3a61425aa44a"
+    },
+    {
+      "id": "attack-on-titan-episode-035",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 35 集",
+      "sha256": "b9b604cfc7b18b6de33b611c8d9aae3b758f0bcc47f21d7752e1b9091209fd57"
+    },
+    {
+      "id": "attack-on-titan-episode-036",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 36 集",
+      "sha256": "de39142aabe82169395dad540a99c48e651530b90f6d8c7844209784f51c8332"
+    },
+    {
+      "id": "attack-on-titan-episode-037",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 37 集",
+      "sha256": "ee80f93193174cef6f59f00f050f614cf0e829c3fb5764386d3bb4c07610c299"
+    },
+    {
+      "id": "attack-on-titan-episode-038",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 38 集",
+      "sha256": "761af74322f276476b96b182107545ce71fd5cf2f27f713d8ac20e1c7ac1801b"
+    },
+    {
+      "id": "attack-on-titan-episode-039",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 39 集",
+      "sha256": "1f460e94c194ed670bea6426c10581fcc78b2290c6aab2f2df4ba2ffc3865484"
+    },
+    {
+      "id": "attack-on-titan-episode-040",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 40 集",
+      "sha256": "9d28ec4451592d3f3ed87c08e8256bc2e357c37d50bb21d223d1d5dd72f905bb"
+    },
+    {
+      "id": "attack-on-titan-episode-041",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 41 集",
+      "sha256": "7d3501e8504550225e28075a1e4d6f69255d5f6bca781f46f9dff0f4147e3fd1"
+    },
+    {
+      "id": "attack-on-titan-episode-042",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 42 集",
+      "sha256": "9436aa97e6837f5cc55145ff2ccb51bc25e7ed8e31cd2ca0675b711d6e64aeea"
+    },
+    {
+      "id": "attack-on-titan-episode-043",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 43 集",
+      "sha256": "68d503a3facce8e08ef592f35d313a7f07b47664783aaf24d45fecc203ac8471"
+    },
+    {
+      "id": "attack-on-titan-episode-044",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 44 集",
+      "sha256": "9495d768744894d7cb2ede2c2d4c8b4c40a9d9a89d95a5fbe88330c3e98e086f"
+    },
+    {
+      "id": "attack-on-titan-episode-045",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 45 集",
+      "sha256": "0620d45ff1e76b5f05c8abd32b2a946608857d713d589745dbd1e5088cd02bb4"
+    },
+    {
+      "id": "attack-on-titan-episode-046",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 46 集",
+      "sha256": "dbbafdceecfb318a4bfb9a07d5737dca747c24d2f228b05d6531d45ec6f6ae29"
+    },
+    {
+      "id": "attack-on-titan-episode-047",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 47 集",
+      "sha256": "767fb3ba1d3c8f80fc32e46cac274a2e15d940a4f3e5f4427bd3f9ae33b95277"
+    },
+    {
+      "id": "attack-on-titan-episode-048",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 48 集",
+      "sha256": "32a7c320a858fc642ed6fe54973da525ff2909d843c0645c64c4db7b1b9c8c9e"
+    },
+    {
+      "id": "attack-on-titan-episode-049",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 49 集",
+      "sha256": "5634c18404fcf0ab05b6bcb37a041af20db59cc775e5f8466147179b8083274b"
+    },
+    {
+      "id": "attack-on-titan-episode-050",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 50 集",
+      "sha256": "0b457a7b1801d1b6173f63be229f371812bcef5c0f3e7d59a1b151dc07c7dfde"
+    },
+    {
+      "id": "attack-on-titan-episode-051",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 51 集",
+      "sha256": "d2e6109e02ea9ec5fbe1780d544bb6741ed8593aba50edc1855ef9ab08f204eb"
+    },
+    {
+      "id": "attack-on-titan-episode-052",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 52 集",
+      "sha256": "2590dcb24b00d4a2605c910fc1bdc32d6c4a7b2d982184ac70516cc92e16ff45"
+    },
+    {
+      "id": "attack-on-titan-episode-053",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 53 集",
+      "sha256": "2f214f4d2fe0901d4d9b3e22eaa9b65e03c4df24bcae769f69ee436eddcfdd83"
+    },
+    {
+      "id": "attack-on-titan-episode-054",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 54 集",
+      "sha256": "f5c620b438025e6bbf85783eddc0f381f9470ae0c216a6c8e275a19c1d24c20c"
+    },
+    {
+      "id": "attack-on-titan-episode-055",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 55 集",
+      "sha256": "2db672c15eb859882f5f38e1194588fa3ac3f037fa66c60ac4016fa12ef7160d"
+    },
+    {
+      "id": "attack-on-titan-episode-056",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 56 集",
+      "sha256": "17b0a7fbbffbffa9d2cf9d99793f902a6b63dbf19a5da244522db9cd0279a3b2"
+    },
+    {
+      "id": "attack-on-titan-episode-057",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 57 集",
+      "sha256": "68e285c0f28a86ec8ac369c6860c70ef69aae268d67c2f416db088f3092fc09e"
+    },
+    {
+      "id": "attack-on-titan-episode-058",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 58 集",
+      "sha256": "b817d54f5323e1b9d07e38af4381bc26ca508de102b73933cd3f952ee6f99a02"
+    },
+    {
+      "id": "attack-on-titan-episode-059",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 59 集",
+      "sha256": "ddd92a8bfe3156577abb2dd8276821bb571db91a791c37684991800c7984a644"
+    },
+    {
+      "id": "attack-on-titan-episode-060",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 60 集",
+      "sha256": "07df363e7e09f9928a8bc09f8f47ecfd703e6964c22013df2a4d2cf908fcb16a"
+    },
+    {
+      "id": "attack-on-titan-episode-061",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 61 集",
+      "sha256": "373af62689a8e5b72f4a8949dde47b6274be013a7102e47b3b92edffacae945f"
+    },
+    {
+      "id": "attack-on-titan-episode-062",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 62 集",
+      "sha256": "d31ef493ea28359ba3eb3ae93a8dece1b31100122da9455d5f31e4362a7919e9"
+    },
+    {
+      "id": "attack-on-titan-episode-063",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 63 集",
+      "sha256": "ea81edfaafd8d2a443ad814aba5bfa05d1a3880858974b3e4ad39045070b7cbf"
+    },
+    {
+      "id": "attack-on-titan-episode-064",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 64 集",
+      "sha256": "f612d61c3077589a9f1daa9fbf56288b71b335a0b7eada86218929ddb85e8552"
+    },
+    {
+      "id": "attack-on-titan-episode-065",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 65 集",
+      "sha256": "fa6b82ef1f1d66d8f4bb7387dc481eb09bfdf160ce619a03f9580dc488c23411"
+    },
+    {
+      "id": "attack-on-titan-episode-066",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 66 集",
+      "sha256": "cd2785b6bd2b5e99374be45a597f3ee63cd7ae7101eb16f666a48785dc13de16"
+    },
+    {
+      "id": "attack-on-titan-episode-067",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 67 集",
+      "sha256": "56d4408343743c96e7a0ba3b73490ba0ef402fa4dcefd5f57d6b232712e6ca66"
+    },
+    {
+      "id": "attack-on-titan-episode-068",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 68 集",
+      "sha256": "8108c8b53cd3312ff530c31fe636fd746ebdb64b018c14cd9eb1236c83af9776"
+    },
+    {
+      "id": "attack-on-titan-episode-069",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 69 集",
+      "sha256": "a90cde69a3dd3efd7ef02ca9e0c7b8cde4063c6b2e33d9aca52f4f7ed40b0aab"
+    },
+    {
+      "id": "attack-on-titan-episode-070",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 70 集",
+      "sha256": "0d4bf71d9c34d8691154d1b7f738cafe969e9ec9bd0bfae6cf0c5267529a7a6b"
+    },
+    {
+      "id": "attack-on-titan-episode-071",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 71 集",
+      "sha256": "b897fe2b65497b94d58dfa7beae2cce918946d0b5bcf9996a048a790664c841b"
+    },
+    {
+      "id": "attack-on-titan-episode-072",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 72 集",
+      "sha256": "cc3b1366dfeb84a2d4450cff621a0e07aa28831e4dd3317751d467e56a383dff"
+    },
+    {
+      "id": "attack-on-titan-episode-073",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 73 集",
+      "sha256": "2f0d2cb46a9156044b8fff58998854d324c84785967e8cc4e24ef2697433736c"
+    },
+    {
+      "id": "attack-on-titan-episode-074",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 74 集",
+      "sha256": "620e9e89a28000f9d3173eafc931332c68945a5043e862e6218fe126d6c2f2c7"
+    },
+    {
+      "id": "attack-on-titan-episode-075",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 75 集",
+      "sha256": "9ebe62bf78a0834c11029e70a90a24906ea7c6f5cae5a2e18c3df6a54a4571ce"
+    },
+    {
+      "id": "attack-on-titan-episode-076",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 76 集",
+      "sha256": "76cf818866801b216687b4350e9be9c6960d03cd31e999542696153b5938a7e4"
+    },
+    {
+      "id": "attack-on-titan-episode-077",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 77 集",
+      "sha256": "ce9157b9b7dbeb48e792b266742fb72a3325a14a64fbee60e5640650d1e83230"
+    },
+    {
+      "id": "attack-on-titan-episode-078",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 78 集",
+      "sha256": "22a9f6634c08d6dc709e83fee183af90843aa13e621d664b886dd9ec6f381cbd"
+    },
+    {
+      "id": "attack-on-titan-episode-079",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 79 集",
+      "sha256": "8869c05d5b096dc98505e6caae173907a11b0e9ff1611321ffd8ca771adea458"
+    },
+    {
+      "id": "attack-on-titan-episode-080",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 80 集",
+      "sha256": "e1a719b7c5b1772672f88d345fc5fa773a8c579c7f5ee4682a0ba8d6f501ce83"
+    },
+    {
+      "id": "attack-on-titan-episode-081",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 81 集",
+      "sha256": "5947104df7612099d49ceda29f19098e792eb3a27fb2c0490c3b4b06dfaeb84d"
+    },
+    {
+      "id": "attack-on-titan-episode-082",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 82 集",
+      "sha256": "933c53bb9070d491e17da6e0b956dd15f86b7988b0b09f4f58dd20bdc249460a"
+    },
+    {
+      "id": "attack-on-titan-episode-083",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 83 集",
+      "sha256": "e2f496e9d3557e5f3a2b2401fe26505aca6e5d10067e2f80c1faafdac8995914"
+    },
+    {
+      "id": "attack-on-titan-episode-084",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 84 集",
+      "sha256": "af59839116461d600b1f51feee37113d1508f2bf8efda93ab45f826a9f5cff68"
+    },
+    {
+      "id": "attack-on-titan-episode-085",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 85 集",
+      "sha256": "1ee98979ef8ac1c63fb5d92de86725d48ee64e1e4a1084a453cce8d9b7ec29cc"
+    },
+    {
+      "id": "attack-on-titan-episode-086",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 86 集",
+      "sha256": "d632ad72ec72369503831ddd36016d1ee202489f5627e747f388e89f61331340"
+    },
+    {
+      "id": "attack-on-titan-episode-087",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "第 87 集",
+      "sha256": "8699a3abbee4e20f8e705dccd9e6b348a860dc956b929525828833fc845d0787"
+    },
+    {
+      "id": "attack-on-titan-episode-088-090",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "完结篇 · 前篇",
+      "sha256": "9d418427b454e4d7df40efe588db4e34577573c67efc12fbd197662032011030"
+    },
+    {
+      "id": "attack-on-titan-episode-091-094",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "完结篇 · 后篇",
+      "sha256": "ee5e24f52b20b486259caa965183f76c8f6f6e89417075aef86316eb3f7b30a5"
+    },
+    {
+      "id": "attack-on-titan-oad-01",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "番外 · 伊尔泽的手记",
+      "sha256": "9bdcc5e9fe659408b7bb8d4c80e53e231186445460e2622d772643007bf70c16"
+    },
+    {
+      "id": "attack-on-titan-oad-02",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "番外 · 突然的来访者",
+      "sha256": "e000aed3575cfc6d5fca3921599e95ca6d90db31c23e11b0fd5da95ef36403a3"
+    },
+    {
+      "id": "attack-on-titan-oad-03",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "番外 · 困难",
+      "sha256": "1f393b37cf697de530f07262f8ae85dada8045919969df3c518c6d8e7090df4e"
+    },
+    {
+      "id": "attack-on-titan-oad-04",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "番外 · 无悔的选择（前篇）",
+      "sha256": "28b46a5e6d30c75262c17e6f0157efc628bc546216498a77be89e7666fff2445"
+    },
+    {
+      "id": "attack-on-titan-oad-05",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "番外 · 无悔的选择（后篇）",
+      "sha256": "7edf244f0e1a328269b823e8867f95d3c6766ba40cb6f691032f875dea6560d4"
+    },
+    {
+      "id": "attack-on-titan-short-s1-01",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "训练兵团小剧场 01",
+      "sha256": "82a42f4c95ce24320a94a23e1ad86183e4b33f03ae9d847f8fd85cfc227ab007"
+    },
+    {
+      "id": "attack-on-titan-short-s1-02",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "训练兵团小剧场 02",
+      "sha256": "d8693dd3bcaa24ec276b96020ca093ed9081badf9b8e4cd8c6b9c84df68cea1f"
+    },
+    {
+      "id": "attack-on-titan-short-s1-03",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "训练兵团小剧场 03",
+      "sha256": "a9e471291cf4c5d9197bb2a58e44d6d3a1943b6a503bf54a2d39315b750deb43"
+    },
+    {
+      "id": "attack-on-titan-short-s1-04",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "训练兵团小剧场 04",
+      "sha256": "3702eabf3162dd9634de32ff78951f7a8727102cd7dfe9de85aff9e05aacc244"
+    },
+    {
+      "id": "attack-on-titan-short-s1-05",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "训练兵团小剧场 05",
+      "sha256": "535e08410562e234f8af45d133db2b45727a9601fc297f0d6add65249f073793"
+    },
+    {
+      "id": "attack-on-titan-short-s1-06",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "训练兵团小剧场 06",
+      "sha256": "fdb611e855329cab71ad16999d47f4c014c1264414b057e5e82308db1798cfd5"
+    },
+    {
+      "id": "attack-on-titan-short-s1-07",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "训练兵团小剧场 07",
+      "sha256": "64fa578374db5e1c4d2228385bad68f99b26ef2c7078867bd449b21fc89eb2fb"
+    },
+    {
+      "id": "attack-on-titan-short-s1-08",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "训练兵团小剧场 08",
+      "sha256": "ebc801d5f85105e38070100e123dcfe133f5c69200cd70326299c7b6e33d88d5"
+    },
+    {
+      "id": "attack-on-titan-short-s1-09",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "训练兵团小剧场 09",
+      "sha256": "d2424921ed9ee23c737ed6155a1d2f2fe966eaef1a6d2f5de36c28f2ae674642"
+    },
+    {
+      "id": "attack-on-titan-short-s3-01",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "新生利威尔班小剧场 01",
+      "sha256": "852c3fc6c650337823293177659e519eed13535d9814a5d691b79bbfef18f425"
+    },
+    {
+      "id": "attack-on-titan-short-s3-02",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "新生利威尔班小剧场 02",
+      "sha256": "c21895c94ddf89a5df155d6becc5e703ce29945af249c62bd6fc4495071412e6"
+    },
+    {
+      "id": "attack-on-titan-short-s3-03",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "新生利威尔班小剧场 03",
+      "sha256": "e28bca9399cdab068defb1bc9759f6a719bbd543f017189412ecec492ab6892f"
+    },
+    {
+      "id": "attack-on-titan-short-s3-04",
+      "language": "ja",
+      "category": "进击的巨人",
+      "title": "新生利威尔班小剧场 04",
+      "sha256": "f3b481d372ba336e8f6c846f80e4f71d38492b834128f48271b78c56a9cd4d3b"
     }
   ]
 }

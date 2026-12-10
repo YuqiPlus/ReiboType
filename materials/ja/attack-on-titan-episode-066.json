@@ -1,0 +1,983 @@
+{
+  "language": "ja",
+  "category": "进击的巨人",
+  "items": [
+    {
+      "title": "第 66 集",
+      "lines": [
+        {
+          "text": "始祖を奪還する！",
+          "translation": "我要抢走始祖巨人"
+        },
+        {
+          "text": "エレン！",
+          "translation": "艾伦"
+        },
+        {
+          "text": "なんだ？",
+          "translation": "怎么回事"
+        },
+        {
+          "text": "今のは こいつが？",
+          "translation": "是他干的吗"
+        },
+        {
+          "text": "まさか…アッカーマン？",
+          "translation": "难道是…阿克曼？"
+        },
+        {
+          "text": "バカな",
+          "translation": "怎么回事"
+        },
+        {
+          "text": "俺は巨人だぞ",
+          "translation": "我可是巨人啊"
+        },
+        {
+          "text": "人間の姿のまま 俺を…殺す気か？",
+          "translation": "他们想凭人类之身杀死我吗"
+        },
+        {
+          "text": "これが パラディ島の悪魔！",
+          "translation": "这就是帕拉迪岛的恶魔"
+        },
+        {
+          "text": "後ろだ！ 回避 回避！",
+          "translation": "后面 躲开 快躲开"
+        },
+        {
+          "text": "クソ！ 振り切れねえ",
+          "translation": "可恶 甩不掉"
+        },
+        {
+          "text": "クソ こいつもかよ",
+          "translation": "可恶 怎么又来一个"
+        },
+        {
+          "text": "車力の巨人",
+          "translation": "车力巨人"
+        },
+        {
+          "text": "ピーク",
+          "translation": "皮克"
+        },
+        {
+          "text": "なんとか間に合った",
+          "translation": "还好赶上了"
+        },
+        {
+          "text": "やはり この重機関銃武装は立体機動にとって天敵",
+          "translation": "这重机枪武装就是立体机动的天敌"
+        },
+        {
+          "text": "時間を使った甲斐はある",
+          "translation": "不枉我们花时间装备上了"
+        },
+        {
+          "text": "エレン！",
+          "translation": "艾伦"
+        },
+        {
+          "text": "来やがった",
+          "translation": "来了"
+        },
+        {
+          "text": "獣の巨人",
+          "translation": "兽之巨人"
+        },
+        {
+          "text": "ジークさん",
+          "translation": "吉克前辈"
+        },
+        {
+          "text": "殺してやる エレン・イェーガー",
+          "translation": "我要杀了你 艾伦·耶格尔"
+        },
+        {
+          "text": "逃がすな",
+          "translation": "别让他们跑了"
+        },
+        {
+          "text": "殲滅しろ",
+          "translation": "歼灭他们"
+        },
+        {
+          "text": "死ぬな",
+          "translation": "别死掉了"
+        },
+        {
+          "text": "生き延びろ",
+          "translation": "活下去"
+        },
+        {
+          "text": "これは…",
+          "translation": "这是…"
+        },
+        {
+          "text": "あれが まさか…",
+          "translation": "难道那就是…"
+        },
+        {
+          "text": "クルーガーさん？",
+          "translation": "克鲁格先生？"
+        },
+        {
+          "text": "いや エレン・イェーガー",
+          "translation": "不对 艾伦·耶格尔"
+        },
+        {
+          "text": "よくも…",
+          "translation": "你居然骗我"
+        },
+        {
+          "text": "ブラウン副長",
+          "translation": "布朗副长"
+        },
+        {
+          "text": "副長！",
+          "translation": "副长"
+        },
+        {
+          "text": "副長",
+          "translation": "副长"
+        },
+        {
+          "text": "ごめんなさい 俺のせいで",
+          "translation": "对不起 都怪我"
+        },
+        {
+          "text": "生きてる でも…",
+          "translation": "还活着 可是…"
+        },
+        {
+          "text": "意識がない",
+          "translation": "没有意识"
+        },
+        {
+          "text": "巨人の力なら損傷した体は勝手に修復されるはず",
+          "translation": "巨人之力会自动修复损伤的身体"
+        },
+        {
+          "text": "生きる強い意志さえあればだけど",
+          "translation": "只要有强烈的求生欲"
+        },
+        {
+          "text": "これは…",
+          "translation": "难道…"
+        },
+        {
+          "text": "もう嫌なんだ 自分が",
+          "translation": "我受够自己了"
+        },
+        {
+          "text": "俺を殺してくれ",
+          "translation": "杀了我吧"
+        },
+        {
+          "text": "副長 助けを呼んできます",
+          "translation": "副长 我去求救"
+        },
+        {
+          "text": "外にいるのは敵ばかりじゃありません",
+          "translation": "外面并不是只有敌人"
+        },
+        {
+          "text": "俺も ガビも みんなあなたの味方ですから",
+          "translation": "还有我和贾碧 我们都是你的同伴"
+        },
+        {
+          "text": "待っていてください ブラウン副長",
+          "translation": "你等着 布朗副长"
+        },
+        {
+          "text": "来るぞ！",
+          "translation": "来了"
+        },
+        {
+          "text": "あの野郎！",
+          "translation": "那混蛋"
+        },
+        {
+          "text": "おい 待て！",
+          "translation": "喂 等等"
+        },
+        {
+          "text": "俺が仕留めてやる！",
+          "translation": "我来干掉他"
+        },
+        {
+          "text": "戦士長の背後は私たちが守るよ！",
+          "translation": "战士长的背后由我们来守护"
+        },
+        {
+          "text": "直上！",
+          "translation": "在正上方"
+        },
+        {
+          "text": "射角が",
+          "translation": "超出射击角度了"
+        },
+        {
+          "text": "ガリアード！ 助かったぜ",
+          "translation": "贾利亚德 得救了"
+        },
+        {
+          "text": "ありがとよ！",
+          "translation": "谢了"
+        },
+        {
+          "text": "ポッコ！",
+          "translation": "波波"
+        },
+        {
+          "text": "危なかった",
+          "translation": "好险"
+        },
+        {
+          "text": "ありがたい",
+          "translation": "谢了"
+        },
+        {
+          "text": "気をつけろ！ 追っていたアッカーマンを見失った",
+          "translation": "当心 我把阿克曼追丢了"
+        },
+        {
+          "text": "どこかに潜んでるぞ",
+          "translation": "那人肯定躲起来了"
+        },
+        {
+          "text": "なんだって？",
+          "translation": "你说什么"
+        },
+        {
+          "text": "ポルコ 戦鎚が…",
+          "translation": "波尔柯 战槌要被…"
+        },
+        {
+          "text": "アニと同じ水晶体",
+          "translation": "和亚妮一样的水晶体"
+        },
+        {
+          "text": "やはりこいつには歯が立たねえか",
+          "translation": "用牙齿果然咬不动"
+        },
+        {
+          "text": "でも お前は力を使い果たしている",
+          "translation": "不过你已经用尽了力量"
+        },
+        {
+          "text": "少しでも余力があるなら このまま俺ごとうなじを貫いてるはずだ",
+          "translation": "要是还有余力 早就把我连后颈一起刺穿了"
+        },
+        {
+          "text": "もうお前の手札は残っていない",
+          "translation": "你已经束手无策了"
+        },
+        {
+          "text": "俺はまだだけどな",
+          "translation": "可我还能继续"
+        },
+        {
+          "text": "クソ あの野郎",
+          "translation": "可恶 那混蛋"
+        },
+        {
+          "text": "まだ力を残していやがったか",
+          "translation": "居然还有力气"
+        },
+        {
+          "text": "ヤツさえ仕留めれば… 始祖さえ…",
+          "translation": "要是能干掉他 就能把始祖也…"
+        },
+        {
+          "text": "何をビビッてんの？ ポッコ",
+          "translation": "你在害怕什么 波波"
+        },
+        {
+          "text": "私たちが焦る必要はないよ",
+          "translation": "我们没必要心急"
+        },
+        {
+          "text": "今この戦場を支配しているのは私たち",
+          "translation": "现在支配这个战场的是我们"
+        },
+        {
+          "text": "端から敵は追い詰められてる",
+          "translation": "敌人一开始就没有退路"
+        },
+        {
+          "text": "敵は立体機動で乗り込んできたわけだから",
+          "translation": "敌人是使用立体机动攻进来的"
+        },
+        {
+          "text": "武器も燃料も大した物量じゃない",
+          "translation": "所以没有携带太多的武器和燃料"
+        },
+        {
+          "text": "つまり 補給線のない敵地のど真ん中で袋のネズミなわけ",
+          "translation": "也就是没有补给地闯入了敌地中央 成了瓮中之鳖"
+        },
+        {
+          "text": "今頃 マーレ軍がこの収容区を包囲してるころだから 敵に退路はない",
+          "translation": "马莱军正在包围这个收容区 敌人没有退路"
+        },
+        {
+          "text": "そもそも パラディ島勢力それ自体には",
+          "translation": "更何况 帕拉迪岛势力本身"
+        },
+        {
+          "text": "マーレ相手にまともに戦争できる体力はないんだよ",
+          "translation": "也没有能和马莱正面开战的体力"
+        },
+        {
+          "text": "だから始祖の巨人さえ押さえちまえば",
+          "translation": "那我们只要拿下始祖巨人"
+        },
+        {
+          "text": "ヤツらは地鳴らしの切り札を失うって話だろ",
+          "translation": "他们就会失去地鸣这张王牌了吧"
+        },
+        {
+          "text": "今その切り札が 目の前にあるんだぞ",
+          "translation": "这张王牌现在就在我们面前啊"
+        },
+        {
+          "text": "だから慎重に駒を進めようって話なの",
+          "translation": "所以才要慎重行事"
+        },
+        {
+          "text": "とにかく 私たちはアッカーマンから戦士長を守ればいいの",
+          "translation": "总而言之 我们只要保护战士长不被阿克曼袭击就好"
+        },
+        {
+          "text": "さすがピークちゃん そのとおりだよ",
+          "translation": "不愧是皮克 说得很对"
+        },
+        {
+          "text": "エレン・イェーガーは",
+          "translation": "艾伦·耶格尔"
+        },
+        {
+          "text": "俺の敵じゃない",
+          "translation": "并不是我的敌人"
+        },
+        {
+          "text": "まずはお前からだ",
+          "translation": "首先从你开始"
+        },
+        {
+          "text": "出てこいよ リヴァイ",
+          "translation": "出来吧 利威尔"
+        },
+        {
+          "text": "時間がないんだろ",
+          "translation": "不是没时间了吗"
+        },
+        {
+          "text": "すげえ ジーク戦士長",
+          "translation": "吉克战士长好厉害"
+        },
+        {
+          "text": "やっぱり圧倒的だ",
+          "translation": "果然是压倒性的力量"
+        },
+        {
+          "text": "グライス",
+          "translation": "格莱斯"
+        },
+        {
+          "text": "マガト隊長？",
+          "translation": "马迦特队长"
+        },
+        {
+          "text": "隊長 広場の奥に…",
+          "translation": "队长 广场最里面…"
+        },
+        {
+          "text": "何をしている",
+          "translation": "你在做什么"
+        },
+        {
+          "text": "大丈夫なのか ケガは",
+          "translation": "没事吧 受伤了吗"
+        },
+        {
+          "text": "あ ありません",
+          "translation": "没 没有"
+        },
+        {
+          "text": "ならば急いでここから離れろ！",
+          "translation": "那就快点离开这里"
+        },
+        {
+          "text": "あの ブラウン副長が広場の奥に",
+          "translation": "那个 布朗副长在广场最里面"
+        },
+        {
+          "text": "動けない状態で地中にいます",
+          "translation": "他在地下 无法动弹"
+        },
+        {
+          "text": "なんだと？",
+          "translation": "你说什么"
+        },
+        {
+          "text": "俺のせいで 俺をかばって…",
+          "translation": "都怪我 他为了保护我…"
+        },
+        {
+          "text": "誰にやられた？",
+          "translation": "是谁干的"
+        },
+        {
+          "text": "エレン・イェーガーに",
+          "translation": "艾伦·耶格尔"
+        },
+        {
+          "text": "着港急げ",
+          "translation": "快入港"
+        },
+        {
+          "text": "大至急レベリオ区へ兵を送る準備を",
+          "translation": "紧急往雷贝利欧收容区派遣兵力"
+        },
+        {
+          "text": "現場は壊滅的被害を受けている",
+          "translation": "现场遭到了毁灭性的打击"
+        },
+        {
+          "text": "おい そこの漁船 危ないぞ",
+          "translation": "喂 那边的渔船 这里很危险"
+        },
+        {
+          "text": "この艦隊が見えないのか？",
+          "translation": "没看到舰队吗"
+        },
+        {
+          "text": "お～い",
+          "translation": "喂"
+        },
+        {
+          "text": "軍…艦？",
+          "translation": "军…舰？"
+        },
+        {
+          "text": "ボサッとするな お前たちはここから逃げろ",
+          "translation": "别楞在这里 你们快逃"
+        },
+        {
+          "text": "マガト隊長 あれは…",
+          "translation": "马迦特队长 那是…"
+        },
+        {
+          "text": "軍港がやられた",
+          "translation": "军港被毁掉了"
+        },
+        {
+          "text": "あんなことができるのは…",
+          "translation": "能做到那种事的…"
+        },
+        {
+          "text": "超大型巨人だけ",
+          "translation": "只有超大型巨人"
+        },
+        {
+          "text": "ベルトルトは巨人を 奪われていた！",
+          "translation": "贝尔托特的巨人被夺走了"
+        },
+        {
+          "text": "クソが…",
+          "translation": "该死的"
+        },
+        {
+          "text": "やはり連中が無策でここまで攻め込んできたわけがねえ",
+          "translation": "他们果然是有备而来的"
+        },
+        {
+          "text": "やってみろよ 悪魔ども",
+          "translation": "尽管来啊 一群恶魔"
+        },
+        {
+          "text": "始祖を失えば 全てご破算だろうが",
+          "translation": "要是失去始祖 你们的得意算盘就打不成了"
+        },
+        {
+          "text": "もう１人のアッカーマン",
+          "translation": "还有一个阿克曼"
+        },
+        {
+          "text": "邪魔だ…",
+          "translation": "别碍事"
+        },
+        {
+          "text": "戦士長 敵の総攻撃が来ます",
+          "translation": "战士长 敌人的总攻要来了"
+        },
+        {
+          "text": "ジークさん！",
+          "translation": "吉克前辈"
+        },
+        {
+          "text": "下がれ ガビ",
+          "translation": "快后退 贾碧"
+        },
+        {
+          "text": "なっ…",
+          "translation": "什么"
+        },
+        {
+          "text": "ジーク？",
+          "translation": "吉克？"
+        },
+        {
+          "text": "ピークさん",
+          "translation": "皮克"
+        },
+        {
+          "text": "敵が来ます",
+          "translation": "敌人来了"
+        },
+        {
+          "text": "あっ…",
+          "translation": "什么"
+        },
+        {
+          "text": "どうした？",
+          "translation": "怎么了"
+        },
+        {
+          "text": "おい カルロ",
+          "translation": "喂 卡尔洛"
+        },
+        {
+          "text": "返事しろ おい",
+          "translation": "回句话啊 喂"
+        },
+        {
+          "text": "カルロ…",
+          "translation": "卡尔洛"
+        },
+        {
+          "text": "よくも…",
+          "translation": "混蛋"
+        },
+        {
+          "text": "あんときはどうも",
+          "translation": "上次真是多谢啊"
+        },
+        {
+          "text": "今だ 撃て",
+          "translation": "就是现在 发射"
+        },
+        {
+          "text": "ピークさん…",
+          "translation": "皮克"
+        },
+        {
+          "text": "みんな",
+          "translation": "大家"
+        },
+        {
+          "text": "ピーク",
+          "translation": "皮克"
+        },
+        {
+          "text": "これが… 君の見た景色なんだね",
+          "translation": "这就是你看到的风景吧"
+        },
+        {
+          "text": "ベルトルト",
+          "translation": "贝尔托特"
+        },
+        {
+          "text": "もう やめてくれ",
+          "translation": "够了"
+        },
+        {
+          "text": "急げ とどめだ",
+          "translation": "快 杀了她"
+        },
+        {
+          "text": "撃つな やめてくれ",
+          "translation": "别攻击 住手"
+        },
+        {
+          "text": "外した？",
+          "translation": "射偏了"
+        },
+        {
+          "text": "蒸気で逸れた？ それとも…",
+          "translation": "是蒸汽让轨道偏移了吗 还是…"
+        },
+        {
+          "text": "それとも… 俺が外した…のか？",
+          "translation": "我故意射偏的吗"
+        },
+        {
+          "text": "ピークさん",
+          "translation": "皮克前辈"
+        },
+        {
+          "text": "車力の本体だ",
+          "translation": "是车力巨人的本体"
+        },
+        {
+          "text": "逃げ…なさい",
+          "translation": "快逃"
+        },
+        {
+          "text": "ピークさん",
+          "translation": "皮克前辈"
+        },
+        {
+          "text": "早く…",
+          "translation": "快"
+        },
+        {
+          "text": "ピークを守れ",
+          "translation": "保护皮克"
+        },
+        {
+          "text": "ナメんな 悪魔ども",
+          "translation": "别小瞧了我们 恶魔"
+        },
+        {
+          "text": "ブラウン グライスに手を貸せ",
+          "translation": "布朗 去帮格莱斯一把"
+        },
+        {
+          "text": "了解です",
+          "translation": "好的"
+        },
+        {
+          "text": "ダメだ 距離を取れ",
+          "translation": "不行 拉开距离"
+        },
+        {
+          "text": "こっちだ 行け",
+          "translation": "这边 快走"
+        },
+        {
+          "text": "戦士長に ピークまでやられたのか",
+          "translation": "先是战士长 现在连皮克都被干掉了"
+        },
+        {
+          "text": "クソ クソ クソ",
+          "translation": "可恶 可恶 可恶"
+        },
+        {
+          "text": "クソが",
+          "translation": "可恶啊"
+        },
+        {
+          "text": "素早い",
+          "translation": "好敏捷"
+        },
+        {
+          "text": "ユミルの顎とはまるで違う",
+          "translation": "和尤弥尔的颚之巨人有天差地别"
+        },
+        {
+          "text": "これが顎の力か",
+          "translation": "这就是颚之巨人的力量吗"
+        },
+        {
+          "text": "なるほど",
+          "translation": "原来如此"
+        },
+        {
+          "text": "ひどい 体の修復が追いついてない",
+          "translation": "伤得好重 身体的修复赶不上"
+        },
+        {
+          "text": "巨人の力があるのに なんで…",
+          "translation": "明明有巨人之力 为什么会…"
+        },
+        {
+          "text": "車力の巨人は そこまで頑丈じゃない 鎧の巨人と違って",
+          "translation": "车力巨人没有那么坚硬 和铠之巨人不同"
+        },
+        {
+          "text": "ライナーは どこにいるの",
+          "translation": "莱纳呢 他在哪里"
+        },
+        {
+          "text": "あんたさっき エレン・イェーガーにやられて 動けないって",
+          "translation": "你刚才说了吧 他被艾伦·耶格尔攻击了 无法动弹"
+        },
+        {
+          "text": "戦えないの ねえ！",
+          "translation": "他没法战斗吗"
+        },
+        {
+          "text": "分かんねえよ",
+          "translation": "我不知道"
+        },
+        {
+          "text": "位置は舞台裏の建物の下",
+          "translation": "他在舞台后面的建筑物地下"
+        },
+        {
+          "text": "だけど 俺は…",
+          "translation": "可是 我…"
+        },
+        {
+          "text": "ライナーさんをそっとしておくことはできないかって思って…",
+          "translation": "不想打扰莱纳前辈"
+        },
+        {
+          "text": "何…言ってるの",
+          "translation": "你在说什么呢"
+        },
+        {
+          "text": "ウドもゾ フィアも",
+          "translation": "乌德和索菲亚"
+        },
+        {
+          "text": "大勢の人が みんなエレン・イェーガーに殺されたんだよ",
+          "translation": "还有好多人都被艾伦·耶格尔杀死了啊"
+        },
+        {
+          "text": "おい ガビ",
+          "translation": "喂 贾碧"
+        },
+        {
+          "text": "窓には近づくな 敵に見つかっちまうだろうが！",
+          "translation": "别靠近窗户 会被敌人发现的"
+        },
+        {
+          "text": "隊長？",
+          "translation": "队长"
+        },
+        {
+          "text": "なっ？",
+          "translation": "什么"
+        },
+        {
+          "text": "団長！ 光の道を確認いたしました！",
+          "translation": "团长 看到灯光通道了"
+        },
+        {
+          "text": "よかった ここまでは作戦どおり事が進んだようだ",
+          "translation": "太好了 到这一步为止都很顺利"
+        },
+        {
+          "text": "さっ 頼んだよ オニャンコポン",
+          "translation": "看你的了 欧良果彭"
+        },
+        {
+          "text": "任せてください ハンジさん",
+          "translation": "包在我身上 韩吉团长"
+        },
+        {
+          "text": "低速低空で収容区に侵入",
+          "translation": "低速从低空进入雷贝利欧收容区"
+        },
+        {
+          "text": "光の道に沿って みんなを回収する",
+          "translation": "沿着灯光通道回收所有人"
+        },
+        {
+          "text": "チャンスはその一度きりで 乗り遅れれば一巻の終わり",
+          "translation": "机会只有一次 要是没来得及上来就完蛋了"
+        },
+        {
+          "text": "この飛行船が撃ち落とされてもね",
+          "translation": "这艘飞艇被击落也一样完蛋"
+        },
+        {
+          "text": "まったく無茶を思いつくよ",
+          "translation": "真亏你能想出这么乱来的办法"
+        },
+        {
+          "text": "エルヴィンの亡霊にでも取りつかれたかい？",
+          "translation": "怕不是被艾尔文的亡灵附体了"
+        },
+        {
+          "text": "そうであってほしいですよ 僕らに力を下さるのなら",
+          "translation": "我倒希望是这样 只要能给我们力量"
+        },
+        {
+          "text": "こうなってしまった以上はもう…",
+          "translation": "事情已经变成这样了"
+        },
+        {
+          "text": "みんなとエレンを回収できなければ 僕らに未来はありません",
+          "translation": "要是不能回收大家和艾伦 我们就没有未来"
+        },
+        {
+          "text": "ジャン 来たぞ",
+          "translation": "让 来了"
+        },
+        {
+          "text": "ああ 時間どおりだ",
+          "translation": "嗯 很准时"
+        },
+        {
+          "text": "まさか あれで逃げるつもりか？",
+          "translation": "难道说 他们要乘飞艇逃跑吗"
+        },
+        {
+          "text": "させるかよ！",
+          "translation": "休想"
+        },
+        {
+          "text": "しまっ…",
+          "translation": "不好"
+        },
+        {
+          "text": "おっ おい…",
+          "translation": "喂 喂"
+        },
+        {
+          "text": "ウソだろ",
+          "translation": "不是吧"
+        },
+        {
+          "text": "よせ",
+          "translation": "住手"
+        },
+        {
+          "text": "やめろ やめろ",
+          "translation": "不要 不要"
+        },
+        {
+          "text": "やめてくれ！",
+          "translation": "不要啊"
+        },
+        {
+          "text": "何 あれ？",
+          "translation": "怎么回事"
+        },
+        {
+          "text": "戦鎚が食われたんだ",
+          "translation": "战槌巨人被吃掉了"
+        },
+        {
+          "text": "そして次は 顎だ",
+          "translation": "接着就是颚之巨人"
+        },
+        {
+          "text": "そんな…ガリアードさんまで…",
+          "translation": "不会吧 连贾利亚德前辈都…"
+        },
+        {
+          "text": "ダメ…ダメだ",
+          "translation": "不行 不行"
+        },
+        {
+          "text": "ライナー！",
+          "translation": "莱纳"
+        },
+        {
+          "text": "助けて！",
+          "translation": "救救我们"
+        },
+        {
+          "text": "おい",
+          "translation": "喂"
+        },
+        {
+          "text": "ガリアードさんが食べられる！",
+          "translation": "贾利亚德前辈要被吃掉了"
+        },
+        {
+          "text": "助けて！",
+          "translation": "快救救他"
+        },
+        {
+          "text": "ライナー！",
+          "translation": "莱纳"
+        },
+        {
+          "text": "うるさい",
+          "translation": "好吵"
+        },
+        {
+          "text": "ライナー！",
+          "translation": "莱纳"
+        },
+        {
+          "text": "静かにしてくれ",
+          "translation": "安静一点"
+        },
+        {
+          "text": "ライナー！",
+          "translation": "莱纳"
+        },
+        {
+          "text": "ライナー！",
+          "translation": "莱纳"
+        },
+        {
+          "text": "助けて！",
+          "translation": "救救我们"
+        },
+        {
+          "text": "頼む",
+          "translation": "拜托了"
+        },
+        {
+          "text": "ライナァァー！",
+          "translation": "莱纳"
+        },
+        {
+          "text": "静かに！",
+          "translation": "安静一点"
+        },
+        {
+          "text": "助けて！",
+          "translation": "救救我们"
+        },
+        {
+          "text": "ライナー！",
+          "translation": "莱纳"
+        },
+        {
+          "text": "おい やめろって",
+          "translation": "喂 快别喊了"
+        },
+        {
+          "text": "このガキども やめろって！",
+          "translation": "你们两个 别喊了"
+        },
+        {
+          "text": "ライナァァー！",
+          "translation": "莱纳"
+        },
+        {
+          "text": "助けて…！",
+          "translation": "救救我们"
+        },
+        {
+          "text": "どうして… お前らは…",
+          "translation": "你们为什么…"
+        },
+        {
+          "text": "俺を…",
+          "translation": "就是…"
+        },
+        {
+          "text": "死なせてくれないんだ",
+          "translation": "不让我死啊"
+        },
+        {
+          "text": "力尽き倒れる鎧の巨人",
+          "translation": "铠之巨人力竭倒地"
+        },
+        {
+          "text": "故郷を踏みにじられた怒りに",
+          "translation": "看着故乡遭到践踏"
+        },
+        {
+          "text": "ガビは一人銃を携え 飛び出していく",
+          "translation": "贾碧在愤怒的驱使下 一个人拿着枪冲了出去"
+        },
+        {
+          "text": "次回 「凶弾」",
+          "translation": "下集 「凶弹」"
+        }
+      ]
+    }
+  ]
+}

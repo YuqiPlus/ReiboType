@@ -12,13 +12,19 @@ $references = @(
     'System.Web.Extensions.dll'
 ) | ForEach-Object { '/reference:' + (Join-Path $frameworkDir $_) }
 
+$repoRoot = Split-Path -Parent $PSScriptRoot
+$assets = Join-Path $repoRoot 'assets'
 $launcherPath = Join-Path $PSScriptRoot 'ReiboType.exe'
-$iconPath = Join-Path $PSScriptRoot 'ReiboType.ico'
+$iconPath = Join-Path $assets 'ReiboType.ico'
 $sources = 'Practice.cs', 'KeyboardGuide.cs', 'AnnotatedPassage.cs', 'LanguageReadings.cs', 'MaterialContent.cs', 'MaterialImport.cs', 'OnlineMaterialLibrary.cs' | ForEach-Object {
     Join-Path $PSScriptRoot $_
 }
-$resources = 'Practice.xaml', 'Reibo.png', 'Pinyin.txt', 'Pinyin.LICENSE.txt', 'JapaneseReadings.tsv.gz', 'JapaneseReadings.LICENSE.txt', 'material-template.json' | ForEach-Object {
-    '/resource:' + (Join-Path $PSScriptRoot $_) + ',' + $_
+$resources = @(
+    '/resource:' + (Join-Path $PSScriptRoot 'Practice.xaml') + ',Practice.xaml'
+    '/resource:' + (Join-Path $repoRoot 'material-template.json') + ',material-template.json'
+)
+$resources += 'Reibo.png', 'Pinyin.txt', 'Pinyin.LICENSE.txt', 'JapaneseReadings.tsv.gz', 'JapaneseReadings.LICENSE.txt' | ForEach-Object {
+    '/resource:' + (Join-Path $assets $_) + ',' + $_
 }
 & (Join-Path $frameworkDir 'csc.exe') /nologo /target:winexe /platform:anycpu /optimize+ /codepage:65001 "/win32icon:$iconPath" "/out:$launcherPath" @resources @references @sources
 if ($LASTEXITCODE -ne 0) {

@@ -1,5 +1,5 @@
-import pinyinUrl from '../../Pinyin.txt?url'
-import japaneseUrl from '../../JapaneseReadings.tsv.gz?url'
+import pinyinUrl from '../../assets/Pinyin.txt?url'
+import japaneseUrl from '../../assets/JapaneseReadings.tsv.gz?url'
 
 const segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' })
 export const graphemes = text => Array.from(segmenter.segment(text.normalize('NFC')), part => part.segment)

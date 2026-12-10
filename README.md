@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="ReiboMark.png" alt="ReiboType" width="88">
+  <img src="assets/ReiboMark.png" alt="ReiboType" width="88">
 </p>
 
 <h1 align="center">ReiboType</h1>
@@ -24,11 +24,11 @@ ReiboType 是一款面向简体中文、英语、日语和韩语的 Windows 打�
 
 练习逻辑在本机运行。导入的素材保存在 `%LOCALAPPDATA%\QiaoZi\articles.json`，屏幕键盘和分段练习偏好也保存在同一目录。在线素材功能读取 [GitHub 上的目录和练习](materials)，并将下载结果存到 `%LOCALAPPDATA%\QiaoZi\OnlineMaterials`。应用不会上传本地素材、跟打内容或练习成绩。系统及第三方输入法的数据处理由各自的设置决定。
 
-## 从源码构建
+## 从源码构建 Windows 版
 
-在 Windows PowerShell 中运行 `.\Build.ps1`。脚本使用系统的 .NET Framework 编译器，在项目目录生成 `ReiboType.exe`。
+在仓库根目录运行 `powershell -NoProfile -ExecutionPolicy RemoteSigned -File .\windows\Build.ps1`。脚本使用系统的 .NET Framework 编译器，在 `windows/` 生成 `ReiboType.exe`。共用的图标、词表和词表许可位于 `assets/`。
 
-构建安装包时，在编译程序后用 [Inno Setup](https://jrsoftware.org/inno-setup/downloads) 的 `ISCC.exe` 编译 `Installer.iss`，产物在 `releases` 目录。若编译器的 `Languages` 目录没有 `ChineseSimplified.isl`，可从 [Inno Setup 6.7.4 的简体中文语言文件](https://raw.githubusercontent.com/jrsoftware/issrc/is-6_7_4/Files/Languages/Unofficial/ChineseSimplified.isl) 下载。
+构建安装包时，在编译程序后用 `ISCC.exe .\windows\Installer.iss` 生成安装包，产物在 `windows/releases/`。若编译器的 `Languages` 目录没有 `ChineseSimplified.isl`，可下载对应的简体中文文件。[Inno Setup 编译器](https://jrsoftware.org/inno-setup/downloads) · [Inno Setup 6.7.4 简体中文语言文件](https://raw.githubusercontent.com/jrsoftware/issrc/is-6_7_4/Files/Languages/Unofficial/ChineseSimplified.isl)
 
 ## 网页版
 
@@ -50,6 +50,6 @@ ReiboType 的自有程序代码采用 [Sustainable Use License 1.0（SUL-1.0）]
 - **对外商业分发需另行授权**。把 ReiboType 或基于它修改的版本作为收费软件出售，或将其代码集成到对外销售的产品中，须事先联系 [YuqiPlus](https://github.com/YuqiPlus) 获取单独的付费商业授权。
 - **免费非商业分享**。可按协议免费分享原版或改版，须保留原版权和许可声明，分发改版时须注明修改。
 
-中文拼音和日语假名词表沿用各自的第三方许可，详见 [拼音词表许可](Pinyin.LICENSE.txt) 和 [日语词表许可](JapaneseReadings.LICENSE.txt)。
+中文拼音和日语假名词表沿用各自的第三方许可。[拼音词表许可](assets/Pinyin.LICENSE.txt) · [日语词表许可](assets/JapaneseReadings.LICENSE.txt)
 
 安装版和便携版均附带日常练习和导入模板。分享自备练习文本时，请确认拥有相应的使用权限。

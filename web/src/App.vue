@@ -5,10 +5,10 @@ import {
   builtIn, cachedKeys, defaultProxy, fetchArticle, importFile, languages, normalizeProxy, readCatalog,
   readImports, refreshCatalog, saveImports,
 } from './materials.js'
-import logo from '../../ReiboType.ico?url'
+import logo from '../../assets/ReiboType.ico?url'
 import template from '../../material-template.json?url'
-import pinyinLicense from '../../Pinyin.LICENSE.txt?url'
-import japaneseLicense from '../../JapaneseReadings.LICENSE.txt?url'
+import pinyinLicense from '../../assets/Pinyin.LICENSE.txt?url'
+import japaneseLicense from '../../assets/JapaneseReadings.LICENSE.txt?url'
 
 function preferences() {
   try { return JSON.parse(localStorage.getItem('reibotype-preferences')) ?? {} } catch { return {} }

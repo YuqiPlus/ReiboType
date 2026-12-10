@@ -15,7 +15,7 @@ DefaultGroupName={#AppName}
 DisableProgramGroupPage=yes
 PrivilegesRequired=lowest
 UninstallDisplayIcon={app}\{#AppExe}
-SetupIconFile=ReiboType.ico
+SetupIconFile=..\assets\ReiboType.ico
 OutputDir=releases
 OutputBaseFilename={#AppName}-v{#AppVersion}-windows-setup
 VersionInfoVersion={#AppVersion}
@@ -33,10 +33,10 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 
 [Files]
 Source: "{#AppExe}"; DestDir: "{app}"; Flags: ignoreversion
-Source: "LICENSE"; DestDir: "{app}"; Flags: ignoreversion
-Source: "Pinyin.LICENSE.txt"; DestDir: "{app}"; Flags: ignoreversion
-Source: "JapaneseReadings.LICENSE.txt"; DestDir: "{app}"; Flags: ignoreversion
-Source: "material-template.json"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\LICENSE"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\assets\Pinyin.LICENSE.txt"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\assets\JapaneseReadings.LICENSE.txt"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\material-template.json"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
 Name: "{group}\{#AppName}"; Filename: "{app}\{#AppExe}"; WorkingDir: "{app}"

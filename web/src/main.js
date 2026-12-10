@@ -1,7 +1,7 @@
 import { createApp } from 'vue'
 import App from './App.vue'
 import './style.css'
-import icon from '../../ReiboType.ico?url'
+import icon from '../../assets/ReiboType.ico?url'
 
 const favicon = document.createElement('link')
 favicon.rel = 'icon'

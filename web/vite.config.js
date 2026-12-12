@@ -29,11 +29,11 @@ self.addEventListener('fetch', event => {
 })
 `
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   base: './',
   plugins: [vue(), {
     name: 'reibotype-offline',
-    apply: 'build',
+    apply: (_config, { command }) => command === 'build' && mode !== 'macos',
     enforce: 'post',
     generateBundle: {
       order: 'post',
@@ -50,5 +50,8 @@ export default defineConfig({
     },
   }],
   server: { fs: { allow: [fileURLToPath(new URL('..', import.meta.url))] } },
-  build: { assetsInlineLimit: 0 },
-})
+  build: {
+    assetsInlineLimit: 0,
+    ...(mode === 'macos' && { target: 'safari17' }),
+  },
+}))

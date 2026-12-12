@@ -4,15 +4,15 @@
 
 <h1 align="center">ReiboType</h1>
 
-ReiboType 是一款面向简体中文、英语、日语和韩语的 Windows 打字练习工具。你可以用熟悉的输入法练习整句，也可以跟着原文下方的提示练键位。
+ReiboType 是一款支持 Windows、macOS 和浏览器的打字练习工具。你可以用熟悉的输入法练习简体中文、英语、日语和韩语，也可以跟着原文下方的提示练键位。
 
-**[下载 Windows 安装版 v0.2.0](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-windows-setup.exe)** · [Windows 便携版](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-windows.zip) · [发布说明](https://github.com/YuqiPlus/ReiboType/releases/tag/v0.2.0) · [素材导入模板](material-template.json)
+**[下载 Windows 安装版 v0.2.0](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-windows-setup.exe)** · [Windows 便携版](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-windows.zip) · [下载 macOS 版 v0.3.0（Apple 芯片）](https://github.com/YuqiPlus/ReiboType/releases/download/v0.3.0/ReiboType-v0.3.0-macos-arm64.zip) · [发布说明](https://github.com/YuqiPlus/ReiboType/releases/tag/v0.3.0) · [素材导入模板](material-template.json)
 
-双击下载的安装程序后按向导操作，安装完成后可从开始菜单启动。便携版解压 ZIP 后双击 `ReiboType.exe`。打开软件后，从左侧选择语言和素材即可开始练习。
+Windows 用户双击下载的安装程序后按向导操作，安装完成后可从开始菜单启动。便携版解压 ZIP 后双击 `ReiboType.exe`。打开软件后，从左侧选择语言和素材即可开始练习。
 
 ## 练习方式
 
-- **输入法跟打**。用 Windows 当前的输入法连打、选字，确认上屏后核对正误。中文拼音提示随输入和退格更新。
+- **输入法跟打**。用系统当前的输入法连打、选字，确认上屏后核对正误。中文拼音提示随输入和退格更新。
 - **键位练习**。跟着原文下方的键位逐个按键，也可以打开屏幕键盘查看下一键。
 - **读音与译文**。日文汉字上方显示假名，韩文显示罗马字读音。素材包含译文时，会和对应句子一起显示。
 - **素材库**。按语言、分类和内容浏览，支持整篇或分段练习。可导入 TXT 原文或 JSON 素材包，练习时查看速度和准确率。
@@ -22,7 +22,13 @@ ReiboType 是一款面向简体中文、英语、日语和韩语的 Windows 打�
 
 ## 本地数据
 
-练习逻辑在本机运行。导入的素材保存在 `%LOCALAPPDATA%\QiaoZi\articles.json`，屏幕键盘和分段练习偏好也保存在同一目录。在线素材功能读取 [GitHub 上的目录和练习](materials)，并将下载结果存到 `%LOCALAPPDATA%\QiaoZi\OnlineMaterials`。应用不会上传本地素材、跟打内容或练习成绩。系统及第三方输入法的数据处理由各自的设置决定。
+练习逻辑在本机运行。Windows 版将导入素材保存在 `%LOCALAPPDATA%\QiaoZi\articles.json`，屏幕键盘和分段练习偏好也保存在同一目录。在线素材功能读取 [GitHub 上的目录和练习](materials)，并将下载结果存到 `%LOCALAPPDATA%\QiaoZi\OnlineMaterials`。macOS 版使用应用专属的 WebKit 存储保存导入素材、在线缓存和偏好。应用不会上传本地素材、跟打内容或练习成绩。系统及第三方输入法的数据处理由各自的设置决定。
+
+## macOS 版（Apple 芯片）
+
+支持 M 系列芯片和 macOS 14 及以上版本。应用内置四种语言的日常练习和读音词表，可离线使用。
+
+从源码构建需要 Xcode 命令行工具和 Node.js（22.18 及以上的 22.x，或 24.12 及以上版本）。在仓库根目录运行 `./macos/build.sh`，应用和 ZIP 会生成在 `macos/build/`。
 
 ## 从源码构建 Windows 版
 

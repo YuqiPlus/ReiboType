@@ -10,6 +10,6 @@ document.head.append(favicon)
 
 createApp(App).mount('#app')
 
-if (import.meta.env.PROD && import.meta.env.MODE !== 'macos' && 'serviceWorker' in navigator) {
+if (import.meta.env.PROD && !['macos', 'android'].includes(import.meta.env.MODE) && 'serviceWorker' in navigator) {
   navigator.serviceWorker.register(new URL('sw.js', document.baseURI)).catch(() => {})
 }

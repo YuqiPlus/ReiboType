@@ -33,7 +33,7 @@ export default defineConfig(({ mode }) => ({
   base: './',
   plugins: [vue(), {
     name: 'reibotype-offline',
-    apply: (_config, { command }) => command === 'build' && mode !== 'macos',
+    apply: (_config, { command }) => command === 'build' && !['macos', 'android'].includes(mode),
     enforce: 'post',
     generateBundle: {
       order: 'post',
@@ -53,5 +53,15 @@ export default defineConfig(({ mode }) => ({
   build: {
     assetsInlineLimit: 0,
     ...(mode === 'macos' && { target: 'safari17' }),
+    ...(mode === 'android' && {
+      target: 'chrome103',
+      rolldownOptions: {
+        output: {
+          // Android's asset merger expands .gz and strips its suffix.
+          assetFileNames: asset => asset.names.some(name => name.endsWith('.gz'))
+            ? 'assets/[name]-[hash].bin' : 'assets/[name]-[hash][extname]',
+        },
+      },
+    }),
   },
 }))

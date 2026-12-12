@@ -1,0 +1,66 @@
+plugins {
+    id 'com.android.application' version '9.3.0'
+}
+
+def repo = rootProject.layout.projectDirectory.dir('..')
+def web = repo.dir('web')
+def npm = System.getProperty('os.name').startsWith('Windows') ? ['cmd', '/d', '/c', 'npm.cmd'] : ['npm']
+
+def installWeb = tasks.register('installWebDependencies', Exec) {
+    workingDir web
+    commandLine(npm + ['ci', '--include=dev', '--engine-strict', '--no-audit', '--no-fund'])
+    inputs.files(web.file('package.json'), web.file('package-lock.json'))
+    outputs.dir(web.dir('node_modules'))
+}
+
+def site = layout.buildDirectory.dir('generated/site')
+def buildWeb = tasks.register('buildWeb', Exec) {
+    dependsOn installWeb
+    workingDir web
+    commandLine(npm + ['run', 'build', '--', '--mode', 'android',
+                       '--outDir', site.get().asFile.absolutePath, '--emptyOutDir'])
+    inputs.files(fileTree(web) {
+        exclude 'node_modules/**', 'dist/**', '.vite/**'
+    })
+    inputs.files(repo.dir('assets'), repo.dir('materials'), repo.file('material-template.json'))
+    inputs.property('materialBaseUrl', providers.environmentVariable('VITE_MATERIAL_BASE_URL').orElse(''))
+    outputs.dir(site)
+}
+
+abstract class BundleWebAssets extends Sync {
+    @OutputDirectory abstract DirectoryProperty getAssetsDirectory()
+}
+
+android {
+    namespace = 'com.yuqiplus.reibotype'
+    compileSdk = 37
+    enableKotlin = false
+
+    defaultConfig {
+        applicationId = 'com.yuqiplus.reibotype'
+        minSdk = 26
+        targetSdk = 37
+        versionCode = 1
+        versionName = '0.2.0'
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        def bundleAssets = tasks.register("bundle${variant.name.capitalize()}WebAssets", BundleWebAssets) {
+            into(assetsDirectory)
+            from(buildWeb) { into 'site' }
+            from(repo.file('LICENSE')) { into 'licenses' }
+            from(web.file('node_modules/vue/LICENSE')) {
+                into 'licenses'
+                rename { 'Vue.LICENSE.txt' }
+            }
+        }
+        variant.sources.assets.addGeneratedSourceDirectory(bundleAssets) { it.assetsDirectory }
+    }
+}

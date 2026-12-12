@@ -1,5 +1,5 @@
 <script setup>
-import { computed, onMounted, ref, shallowRef, watch } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, ref, shallowRef, watch } from 'vue'
 import PracticePanel from './PracticePanel.vue'
 import {
   builtIn, cachedKeys, defaultProxy, fetchArticle, importFile, languages, normalizeProxy, readCatalog,
@@ -34,7 +34,10 @@ const refreshing = ref(false)
 const fileInput = ref(null)
 const proxyDialog = ref(null)
 const proxyError = ref('')
+const licenses = ref(null)
 let navigation = 0
+let articleScroll = 0
+let categoryScroll = 0
 
 watch([language, mode, split, showKeyboard, proxy], () => {
   try {
@@ -93,6 +96,7 @@ function chooseScope(value) {
 
 function openCategory(value) {
   clearPending()
+  categoryScroll = window.scrollY
   category.value = value
   query.value = ''
   jumpTop()
@@ -100,10 +104,28 @@ function openCategory(value) {
 
 function backToLibrary() {
   clearPending()
-  if (article.value) article.value = null
-  else category.value = ''
-  query.value = ''
-  jumpTop()
+  const position = article.value ? articleScroll : categoryScroll
+  if (article.value) {
+    article.value = null
+  } else {
+    category.value = ''
+    query.value = ''
+  }
+  nextTick(() => window.scrollTo(0, position))
+}
+
+function androidBack() {
+  if (proxyDialog.value?.open) proxyDialog.value.close()
+  else if (article.value) backToLibrary()
+  else if (licenses.value?.open) licenses.value.open = false
+  else if (pending.value) clearPending()
+  else if (query.value) query.value = ''
+  else if (category.value) backToLibrary()
+  else if (scope.value !== 'all') {
+    chooseScope('all')
+    jumpTop()
+  } else return false
+  return true
 }
 
 async function updateCatalog(showConfirmation = false) {
@@ -122,15 +144,20 @@ async function updateCatalog(showConfirmation = false) {
 }
 
 onMounted(async () => {
+  if (import.meta.env.MODE === 'android') window.reiboTypeBack = androidBack
   const [loadedCatalog, loadedImports, keys] = await Promise.all([readCatalog(), readImports(), cachedKeys()])
   catalog.value = loadedCatalog
   imports.value = loadedImports
   downloaded.value = new Set(keys)
   if (!loadedCatalog.length) await updateCatalog()
 })
+onUnmounted(() => {
+  if (window.reiboTypeBack === androidBack) delete window.reiboTypeBack
+})
 
 async function openEntry(item) {
   clearPending()
+  articleScroll = window.scrollY
   const request = navigation
   if (item.lines) {
     article.value = item
@@ -186,7 +213,7 @@ function saveProxy() {
 </script>
 
 <template>
-  <div class="layout">
+  <div class="layout" :class="{ 'practicing': article }">
     <aside class="sidebar">
       <button class="brand" type="button" aria-label="ReiboType 素材库" @click="chooseLanguage(language)">
         <img :src="logo" width="40" height="40" alt="">
@@ -202,7 +229,7 @@ function saveProxy() {
       </nav>
       <div class="sidebar-bottom">
         <a :href="template" download="material-template.json">素材导入模板 <span aria-hidden="true">↓</span></a>
-        <details>
+        <details ref="licenses">
           <summary>词表许可</summary>
           <a :href="pinyinLicense" target="_blank" rel="noopener">拼音词表</a>
           <a :href="japaneseLicense" target="_blank" rel="noopener">日语词表</a>
@@ -234,7 +261,7 @@ function saveProxy() {
             <div class="hero-content">
               <span class="hero-kicker"><span></span> 快速开始</span>
               <h1>{{ languageInfo.name }}打字练习</h1>
-              <p>从《{{ demo.title }}》开始，或在下方挑一篇喜欢的素材。</p>
+              <p>《{{ demo.title }}》 · {{ demo.lines.length }} 句</p>
               <button class="primary" type="button" @click="openEntry(demo)">开始练习 <span aria-hidden="true">→</span></button>
             </div>
             <div class="hero-keys" aria-hidden="true"><span>R</span><span>E</span><span>I</span></div>
@@ -245,7 +272,8 @@ function saveProxy() {
               <div>
                 <h1 v-if="category || scope !== 'all' || query.trim()">{{ category || '练习素材' }}</h1>
                 <h2 v-else>练习素材</h2>
-                <p>{{ category ? matching.length + ' 篇素材' : '按语言和分类浏览，点开一篇开始跟打。' }}</p>
+                <p v-if="category">{{ matching.length }} 篇素材</p>
+                <p v-else class="library-description">按语言和分类浏览，点开一篇开始跟打。</p>
               </div>
               <div class="library-actions">
                 <button class="secondary" type="button" :disabled="refreshing" @click="updateCatalog(true)">

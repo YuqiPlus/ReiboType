@@ -12,6 +12,8 @@ const props = defineProps({
 })
 const emit = defineEmits(['update:split', 'update:mode', 'update:showKeyboard'])
 const textarea = ref(null)
+const sourceBox = ref(null)
+const optionsOpen = ref(false)
 const dictionary = shallowRef(null)
 const notice = ref('')
 const busy = ref(true)
@@ -72,7 +74,7 @@ onMounted(async () => {
   }
   finally {
     busy.value = false
-    nextTick(() => textarea.value?.focus())
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) nextTick(() => textarea.value?.focus())
   }
 })
 
@@ -106,6 +108,20 @@ function reset(position = 0) {
 
 watch(() => [props.split, props.mode], () => reset())
 
+// Keep the active character in view in the phone's scrollable passage.
+// Scrolling only this element leaves the system keyboard and input field in place.
+watch([part, line, keyPosition, () => units.value.length], () => {
+  const box = sourceBox.value
+  if (!box || box.scrollHeight <= box.clientHeight) return
+  const active = box.querySelector('.source-char.current')?.closest('.word')
+  if (!active) return
+  const bounds = box.getBoundingClientRect()
+  const word = active.getBoundingClientRect()
+  const padding = 6
+  if (word.top < bounds.top + padding) box.scrollTop += word.top - bounds.top - padding
+  else if (word.bottom > bounds.bottom - padding) box.scrollTop += word.bottom - bounds.bottom + padding
+}, { flush: 'post' })
+
 function move(step) {
   const index = line.value + step
   if (composing.value || index < 0 || index >= lines.value.length) return
@@ -115,9 +131,29 @@ function move(step) {
   textarea.value?.focus()
 }
 
+function typeKey(key) {
+  if (!nextKey.value) return
+  startClock()
+  wrongKey.value = key !== nextKey.value
+  if (wrongKey.value) missedKeys.value++
+  else keyPosition.value++
+}
+
+function syncKeyField(field) {
+  const accepted = guide.value.keys.slice(0, keyPosition.value)
+  if (field.value !== accepted) field.value = accepted
+}
+
 function applyInput(field) {
   if (keyMode.value) {
-    field.value = ''
+    // Android keyboards can replace a composing word without emitting printable keydown events.
+    const text = field.value
+    let unchanged = 0
+    while (unchanged < keyPosition.value && text[unchanged] === guide.value.keys[unchanged]) unchanged++
+    keyPosition.value = unchanged
+    wrongKey.value = false
+    for (const key of text.slice(unchanged)) typeKey(key)
+    syncKeyField(field)
     return
   }
   if (field.value) startClock()
@@ -125,7 +161,15 @@ function applyInput(field) {
 }
 
 function onInput(event) {
-  if (!event.isComposing && !composing.value) applyInput(event.target)
+  if (keyMode.value || (!event.isComposing && !composing.value)) applyInput(event.target)
+}
+
+function beforeInput(event) {
+  if (event.isComposing || composing.value || !event.cancelable) return
+  if (event.inputType === 'insertLineBreak' || event.inputType === 'insertParagraph') {
+    event.preventDefault()
+    if (complete.value) move(1)
+  }
 }
 
 function compositionStart() {
@@ -158,6 +202,7 @@ function compositionEnd(event) {
 function handleKey(event) {
   const letter = keyboardValue(event)
   if (keyMode.value) {
+    if (event.isComposing || event.keyCode === 229) return
     if (event.ctrlKey || event.metaKey || event.altKey || event.key === 'Tab') return
     if (event.key === 'Enter' && complete.value) {
       event.preventDefault()
@@ -168,16 +213,14 @@ function handleKey(event) {
       event.preventDefault()
       keyPosition.value = Math.max(0, keyPosition.value - 1)
       wrongKey.value = false
+      syncKeyField(event.target)
       return
     }
     const key = event.key.length === 1 ? event.key : letter
     if (!key) return
     event.preventDefault()
-    if (complete.value || !nextKey.value) return
-    startClock()
-    wrongKey.value = key !== nextKey.value
-    if (wrongKey.value) missedKeys.value++
-    else keyPosition.value++
+    typeKey(key)
+    syncKeyField(event.target)
     return
   }
   if (composing.value || event.isComposing || event.keyCode === 229) {
@@ -224,7 +267,9 @@ function hintClass(index, group) {
         <h1>{{ article.title }}</h1>
         <p>{{ languages[article.language].name }} <span aria-hidden="true">/</span> {{ article.category }}</p>
       </div>
-      <div class="practice-options">
+      <button class="secondary practice-toggle" type="button" aria-controls="practice-options"
+        :aria-expanded="optionsOpen" @click="optionsOpen = !optionsOpen">练习设置</button>
+      <div id="practice-options" class="practice-options" :class="{ expanded: optionsOpen }">
         <label class="select-option">
           <span>输入模式</span>
           <select :value="mode" aria-label="输入模式" @change="emit('update:mode', $event.target.value)">
@@ -253,7 +298,7 @@ function hintClass(index, group) {
         <span class="line-count">第 {{ line + 1 }} / {{ lines.length }} 句</span>
       </div>
       <p v-if="notice" role="status">{{ notice }}</p>
-      <div class="source" :class="['source-' + article.language]" :lang="languages[article.language].code">
+      <div ref="sourceBox" class="source" :class="['source-' + article.language]" :lang="languages[article.language].code">
         <span v-for="(block, i) in blocks" :key="i" class="word">
           <span v-for="group in block" :key="group.start" class="glyph"
             :class="{ 'word-space': /^\s+$/u.test(guide.chars[group.start]) }">
@@ -280,7 +325,7 @@ function hintClass(index, group) {
       </div>
       <textarea id="typing-input" ref="textarea" :disabled="busy" rows="2" spellcheck="false" autocomplete="off"
         autocapitalize="off" :placeholder="keyMode ? '在这里按下提示键位' : '在这里用你的输入法跟打'"
-        @input="onInput" @keydown="handleKey" @compositionstart="compositionStart"
+        @beforeinput="beforeInput" @input="onInput" @keydown="handleKey" @compositionstart="compositionStart"
         @compositionupdate="compositionUpdate" @compositionend="compositionEnd" @paste.prevent></textarea>
       <div class="entry-actions">
         <div class="next-key"><span>下一键</span><kbd>{{ highlights.label }}</kbd></div>

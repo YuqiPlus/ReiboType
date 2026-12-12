@@ -4,7 +4,7 @@
 
 <h1 align="center">ReiboType</h1>
 
-ReiboType 是一款支持 Windows、macOS 和浏览器的打字练习工具。你可以用熟悉的输入法练习简体中文、英语、日语和韩语，也可以跟着原文下方的提示练键位。
+ReiboType 是一款支持 Android、Windows、macOS 和浏览器的打字练习工具。你可以用熟悉的输入法练习简体中文、英语、日语和韩语，也可以跟着原文下方的提示练键位。
 
 **[下载 Windows 安装版 v0.2.0](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-windows-setup.exe)** · [Windows 便携版](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-windows.zip) · [下载 macOS 版 v0.2.0（Apple 芯片）](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-macos-arm64.zip) · [发布说明](https://github.com/YuqiPlus/ReiboType/releases/tag/v0.2.0) · [素材导入模板](material-template.json)
 
@@ -23,6 +23,19 @@ Windows 用户双击下载的安装程序后按向导操作，安装完成后可
 ## 本地数据
 
 练习逻辑在本机运行。Windows 版将导入素材保存在 `%LOCALAPPDATA%\QiaoZi\articles.json`，屏幕键盘和分段练习偏好也保存在同一目录。在线素材功能读取 [GitHub 上的目录和练习](materials)，并将下载结果存到 `%LOCALAPPDATA%\QiaoZi\OnlineMaterials`。macOS 版使用应用专属的 WebKit 存储保存导入素材、在线缓存和偏好。应用不会上传本地素材、跟打内容或练习成绩。系统及第三方输入法的数据处理由各自的设置决定。
+
+## Android 手机版
+
+支持 Android 8.0 及以上版本，请保持 Android System WebView 或提供 WebView 的 Chrome 为较新版本。首次启动即可离线练习四种语言的内置素材。跟打时使用手机输入法，选字上屏后核对原文。切到键位练习后，可以用英文键盘输入提示的按键。点「导入素材」可从系统文件选择器打开 TXT 或 JSON。导入素材、已下载的在线练习和偏好保存在应用本地，清除应用数据会移除这些内容。
+
+从源码构建需要 JDK 17 或更高版本、Android SDK Platform 37，以及 Node.js 22.18 及以上的 22.x 或 24.12 及以上版本。用 Android Studio 打开 [android/](android/)，或在仓库根目录运行以下命令。Gradle 会通过 npm 安装依赖，并将练习页面、词表和内置素材一起打包。
+
+```sh
+cd android
+./gradlew assembleDebug
+```
+
+Windows 上使用 `gradlew.bat assembleDebug`。可安装的调试包在 `android/app/build/outputs/apk/debug/app-debug.apk`。连接已启用 USB 调试的手机后，在 `android/` 中运行 `./gradlew installDebug` 即可安装。
 
 ## macOS 版（Apple 芯片）
 

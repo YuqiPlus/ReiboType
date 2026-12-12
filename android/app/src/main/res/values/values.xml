@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReiboType</string>
+    <string name="pinyin_license">拼音词表许可</string>
+    <string name="japanese_license">日语词表许可</string>
+    <string name="read_failed">无法读取词表许可。</string>
+    <string name="picker_unavailable">无法打开系统文件选择器。</string>
+    <string name="template_saved">素材模板已保存。</string>
+    <string name="save_failed">无法保存模板，请重新选择保存位置。</string>
+    <string name="update_webview">请更新 Android System WebView 或 Chrome 后重新打开 ReiboType。</string>
+    <color name="forest">#13271D</color>
+    <color name="canvas">#F4F6EE</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#366544</item>
+        <item name="android:statusBarColor">@color/forest</item>
+        <item name="android:navigationBarColor">@color/forest</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/canvas</item>
+    </style>
+</resources>

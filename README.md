@@ -6,7 +6,7 @@
 
 ReiboType 是一款支持 Android、Windows、macOS 和浏览器的打字练习工具。你可以用熟悉的输入法练习简体中文、英语、日语和韩语，也可以跟着原文下方的提示练键位。
 
-**[下载 Windows 安装版 v0.2.0](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-windows-setup.exe)** · [Windows 便携版](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-windows.zip) · [下载 macOS 版 v0.2.0（Apple 芯片）](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-macos-arm64.zip) · [发布说明](https://github.com/YuqiPlus/ReiboType/releases/tag/v0.2.0) · [素材导入模板](material-template.json)
+**[下载 Windows 安装版 v0.2.0](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-windows-setup.exe)** · [Windows 便携版](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-windows.zip) · [下载 macOS 版 v0.2.0（Apple 芯片）](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-macos-arm64.zip) · [下载 Android 版 v0.2.0（APK）](https://github.com/YuqiPlus/ReiboType/releases/download/v0.2.0/ReiboType-v0.2.0-android.apk) · [发布说明](https://github.com/YuqiPlus/ReiboType/releases/tag/v0.2.0) · [素材导入模板](material-template.json)
 
 Windows 用户双击下载的安装程序后按向导操作，安装完成后可从开始菜单启动。便携版解压 ZIP 后双击 `ReiboType.exe`。打开软件后，从左侧选择语言和素材即可开始练习。
 
